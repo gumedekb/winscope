@@ -6024,10 +6024,10 @@
     "matches": 15
   },
   "AC Milan|Genoa": {
-    "t1_win_rate": 0.6316,
-    "t2_win_rate": 0.1053,
-    "draw_rate": 0.2632,
-    "matches": 19
+    "t1_win_rate": 0.65,
+    "t2_win_rate": 0.1,
+    "draw_rate": 0.25,
+    "matches": 20
   },
   "Dundee|Partick": {
     "t1_win_rate": 0.2857,

@@ -1,8 +1,8 @@
 {
-  "model_version": "3.1-club",
-  "trained_at": "2026-09-02 23:31 UTC",
-  "data_range": "2016-08-05 -> 2026-09-02",
-  "n_matches": 38224,
+  "model_version": "3.2-club-odds",
+  "trained_at": "2026-12-03 12:10 UTC",
+  "data_range": "2016-08-05 -> 2026-12-02",
+  "n_matches": 39364,
   "warmup_seasons": [
     "2016/17",
     "2017/18"
@@ -12,15 +12,15 @@
     "2026/27"
   ],
   "test_metrics": {
-    "accuracy": 0.5108,
-    "log_loss": 0.9935,
-    "brier": 0.1977,
-    "n": 4080
+    "accuracy": 0.5243,
+    "log_loss": 0.985,
+    "brier": 0.1957,
+    "n": 5220
   },
-  "best_iteration": 261,
+  "best_iteration": 220,
   "n_seeds": 5,
   "refit_on_all": true,
-  "use_odds": false,
+  "use_odds": true,
   "elo": {
     "initial": 1000.0,
     "k": 20.0,
@@ -57,7 +57,10 @@
     "away_form_corners_for_10",
     "home_form_corners_against_10",
     "away_form_corners_against_10",
-    "sot_diff_10"
+    "sot_diff_10",
+    "odds_p_home",
+    "odds_p_draw",
+    "odds_p_away"
   ],
   "classes": [
     "away_win",
@@ -145,9 +148,9 @@
     "ppg_diff_10",
     "venue_ppg_diff",
     "sot_diff_10",
-    "league_code"
-  ],
-  "stores_refreshed_at": "2026-12-03 12:04 UTC",
-  "stores_data_range": "2016-08-05 -> 2026-12-02",
-  "stores_n_matches": 39363
+    "league_code",
+    "odds_p_home",
+    "odds_p_draw",
+    "odds_p_away"
+  ]
 }

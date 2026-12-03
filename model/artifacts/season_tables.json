@@ -813,9 +813,9 @@
     "season": "2026/27",
     "table": {
       "AC Milan": {
-        "pts": 52,
-        "gd": 28,
-        "played": 21
+        "pts": 55,
+        "gd": 32,
+        "played": 22
       },
       "Monza": {
         "pts": 10,
@@ -824,8 +824,8 @@
       },
       "Genoa": {
         "pts": 16,
-        "gd": -7,
-        "played": 13
+        "gd": -11,
+        "played": 14
       },
       "Napoli": {
         "pts": 19,

@@ -79,5 +79,8 @@
   "ppg_diff_10",
   "venue_ppg_diff",
   "sot_diff_10",
-  "league_code"
+  "league_code",
+  "odds_p_home",
+  "odds_p_draw",
+  "odds_p_away"
 ]
