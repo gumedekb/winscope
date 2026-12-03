@@ -27,7 +27,9 @@ from ingest.env import offline
 from leagues import REGISTRY, SEASON_CODES
 
 BASE = "https://www.football-data.co.uk/mmz4281"          # /{season}/{div}.csv
+EXTRA_BASE = "https://www.football-data.co.uk/new"         # /{CODE}.csv, all seasons
 UNSORTED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "unsorted")
+UNSORTED_EXTRA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "unsorted_extra")
 UA = "winscope-etl/1.0 (+https://github.com)"
 
 
@@ -52,6 +54,20 @@ def fetch(season: str, div: str) -> bytes | None:
     # is the site's "no such season yet" page, not data.
     if b"HomeTeam" not in r.content[:2048]:
         print(f"  ! {div} {season}: not a match CSV (season not started?)")
+        return None
+    return r.content
+
+
+def fetch_extra(code: str) -> bytes | None:
+    """One "extra leagues" country file (every season) -> bytes, or None."""
+    url = f"{EXTRA_BASE}/{code}.csv"
+    try:
+        r = requests.get(url, timeout=60, headers={"User-Agent": UA})
+    except requests.RequestException as exc:
+        print(f"  ! {code}: {exc}")
+        return None
+    if r.status_code != 200 or b"Home" not in r.content[:2048]:
+        print(f"  ! {code}: HTTP {r.status_code} / not a match CSV")
         return None
     return r.content
 
@@ -88,6 +104,25 @@ def main(argv=None) -> int:
             f.write(content)
         rows = max(content.count(b"\n") - 1, 0)
         print(f"  + {lg.name:<22} {os.path.basename(path)}  ~{rows} rows")
+        changed += 1
+
+    # Extra leagues: one file per country holds every season, so the whole file
+    # is re-downloaded; it only changes when the site adds new results.
+    os.makedirs(UNSORTED_EXTRA, exist_ok=True)
+    for lg in REGISTRY:
+        if not lg.fduk_extra:
+            continue
+        content = fetch_extra(lg.fduk_extra)
+        if content is None:
+            failed += 1
+            continue
+        path = os.path.join(UNSORTED_EXTRA, f"{lg.fduk_extra}.csv")
+        if os.path.exists(path) and open(path, "rb").read() == content:
+            unchanged += 1
+            continue
+        with open(path, "wb") as f:
+            f.write(content)
+        print(f"  + {lg.name:<22} {os.path.basename(path)}  (extra league, all seasons)")
         changed += 1
 
     print(f"\nfootball-data.co.uk {season}: {changed} updated · {unchanged} unchanged · {failed} unavailable")

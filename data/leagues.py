@@ -9,6 +9,8 @@ Source id columns:
   fdo_code    football-data.org v4 competition code (free tier = 13 competitions)
   tsdb_id     TheSportsDB league id                 (free key, heavily result-capped)
   of_code     openfootball football.json league code (free, no key, no limit)
+  fduk_extra  football-data.co.uk "extra leagues" file code (data/unsorted_extra/,
+              one file per country, all seasons; parsed by ingest/extra.py)
 """
 from dataclasses import dataclass
 from typing import Optional
@@ -23,6 +25,7 @@ class League:
     fdo_code: Optional[str]
     tsdb_id: Optional[str]
     of_code: Optional[str]
+    fduk_extra: Optional[str] = None
 
 
 REGISTRY = [
@@ -40,6 +43,22 @@ REGISTRY = [
     # Betway Premiership = the sponsored name of the South African Premier Soccer League.
     # Absent from football-data.co.uk -> API-only. This is the gap the API stage fills.
     League("Betway Premiership",    "South Africa",  None,  288, None,  "4802", None),
+
+    # ---- added Dec 2026: the leagues Betway Tote pools keep using -----------
+    # Second tiers + Belgium: same football-data.co.uk CSV layout as the above.
+    League("Jupiler Pro League",    "Belgium",       "B1",  144, None,  "4338", None),
+    League("2. Bundesliga",         "Germany",       "D2",   79, None,  "4399", None),
+    League("Serie B",               "Italy",         "I2",  136, None,  "4394", None),
+    League("Segunda Division",      "Spain",         "SP2", 141, None,  "4400", None),
+    League("Ligue 2",               "France",        "F2",   62, None,  "4401", None),
+    League("League Two",            "England",       "E3",   42, None,  "4397", None),
+    # "Extra leagues": results + closing odds only (no shots/corners), one file per
+    # country. Norway, Ireland and MLS play calendar-year seasons (Mar-Nov).
+    League("Swiss Super League",    "Switzerland",   None,  207, None,  "4675", None, "SWZ"),
+    League("Danish Superliga",      "Denmark",       None,  119, None,  "4340", None, "DNK"),
+    League("Eliteserien",           "Norway",        None,  103, None,  "4358", None, "NOR"),
+    League("League of Ireland",     "Ireland",       None,  357, None,  "4643", None, "IRL"),
+    League("MLS",                   "USA",           None,  253, None,  "4346", None, "USA"),
 ]
 
 # ---- lookups -------------------------------------------------------------
@@ -48,6 +67,7 @@ BY_NAME = {lg.name: lg for lg in REGISTRY}
 BY_AF_ID = {lg.af_id: lg for lg in REGISTRY if lg.af_id}
 BY_FDO_CODE = {lg.fdo_code: lg for lg in REGISTRY if lg.fdo_code}
 BY_TSDB_ID = {lg.tsdb_id: lg for lg in REGISTRY if lg.tsdb_id}
+BY_EXTRA = {lg.fduk_extra: lg for lg in REGISTRY if lg.fduk_extra}
 
 # The one league we actively pull *history* for from the APIs (everything else is
 # already covered by the local football-data.co.uk dump).

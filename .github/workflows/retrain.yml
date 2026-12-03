@@ -176,6 +176,7 @@ jobs:
           git config user.email "bot@winscope.local"
           git add data/output/model_data.csv data/output/.manifest.json data/output/conflicts.csv || true
           git add data/unsorted/*.csv || true
+          git add data/unsorted_extra/*.csv || true
           if [ "$ACCEPTED" = "true" ]; then
             git add model/artifacts
           else

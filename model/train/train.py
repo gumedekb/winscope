@@ -25,6 +25,11 @@ What the two modes touch in model/artifacts/:
              otherwise nothing is copied and the run reports it. The held-out
              seasons roll forward over time, so this is a sanity gate against
              a broken dataset, not a precise A/B.
+             When the league set changes (leagues added), the new model is
+             judged only on held-out rows from leagues the deployed model also
+             covers — otherwise harder new leagues (second tiers, MLS) drag the
+             all-rows number down and a model that is better where it overlaps
+             would be rejected. Same leagues = the old all-rows comparison.
 
 Exit codes: 0 = done (a rejected full retrain also exits 0, with accepted=false
 in $GITHUB_OUTPUT, so the workflow can skip the commit without failing the
@@ -37,6 +42,8 @@ import re
 import shutil
 import sys
 import tempfile
+
+import numpy as np
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -121,18 +128,51 @@ def run_stores(cells: dict[int, str], ns: dict) -> None:
     github_output(accepted="true", summary=summary)
 
 
+def common_league_accuracy(ns: dict, leagues: set) -> tuple[float | None, int]:
+    """Accuracy of the new ensemble on held-out rows from `leagues` only."""
+    try:
+        test_leagues = ns["df"].loc[ns["is_test"], "league"].to_numpy()
+        pred, y = np.asarray(ns["pred_te"]), np.asarray(ns["y_te"])
+    except KeyError:
+        return None, 0
+    mask = np.isin(test_leagues, list(leagues))
+    if not mask.any() or len(mask) != len(y):
+        return None, 0
+    return float((pred[mask] == y[mask]).mean()), int(mask.sum())
+
+
 def run_full(cells: dict[int, str], ns: dict, out_dir: str) -> bool:
     """Every cell, into out_dir; copy into artifacts/ only if the gate passes."""
     run_cells(cells, sorted(cells), ns)
 
-    new_meta = load_json(os.path.join(out_dir, "model_metadata.json"))
+    new_meta_path = os.path.join(out_dir, "model_metadata.json")
+    new_meta = load_json(new_meta_path)
     new_acc = float(new_meta["test_metrics"]["accuracy"])
     old_path = os.path.join(ARTIFACTS, "model_metadata.json")
     old_acc = float(load_json(old_path)["test_metrics"]["accuracy"]) if os.path.exists(old_path) else None
 
     line = (f"held-out accuracy {new_acc:.4f} on {new_meta['test_seasons']} "
             f"(log-loss {new_meta['test_metrics']['log_loss']:.4f}, best iteration {new_meta['best_iteration']})")
-    if old_acc is not None and new_acc < old_acc + MIN_ACCURACY_DELTA:
+
+    # Like-for-like gate when the league set changed (see module docstring).
+    gate_acc, gate_basis = new_acc, "all held-out rows"
+    old_map_path = os.path.join(ARTIFACTS, "league_map.json")
+    old_leagues = set(load_json(old_map_path)) if os.path.exists(old_map_path) else set()
+    new_leagues = set(load_json(os.path.join(out_dir, "league_map.json")))
+    added = sorted(new_leagues - old_leagues)
+    if old_leagues and new_leagues != old_leagues:
+        common_acc, n_common = common_league_accuracy(ns, old_leagues)
+        if common_acc is not None:
+            gate_acc = common_acc
+            gate_basis = f"{n_common:,} held-out rows from the {len(old_leagues & new_leagues)} leagues both models cover"
+            line += f"; {common_acc:.4f} on {gate_basis}"
+        if added:
+            line += f"; new leagues: {', '.join(added)}"
+    new_meta["gate"] = {"accuracy": round(gate_acc, 4), "basis": gate_basis,
+                        "deployed_accuracy": old_acc, "added_leagues": added}
+    dump(out_dir, "model_metadata.json", new_meta)
+
+    if old_acc is not None and gate_acc < old_acc + MIN_ACCURACY_DELTA:
         summary = f"REJECTED — {line} vs deployed {old_acc:.4f}; kept the deployed model"
         print(f"\n{summary}")
         github_output(accepted="false", summary=summary)

@@ -62,6 +62,7 @@ def parse(path: str) -> pd.DataFrame:
         out["outcome"] = raw["FTR"].astype(str).str.strip().map(schema.OUTCOME)
     else:
         out["outcome"] = pd.NA
+    out["outcome"] = out["outcome"].astype(object)   # pandas>=2.3 refuses NA into float64
     # Derive the outcome from the score when FTR is blank/garbled.
     missing = out["outcome"].isna()
     if missing.any():

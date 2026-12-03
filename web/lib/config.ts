@@ -34,6 +34,19 @@ export const LEAGUES: LeagueConfig[] = [
   { name: 'Liga Portugal',        country: 'Portugal' },
   { name: 'Scottish Premiership', country: 'Scotland' },
   { name: 'Betway Premiership',   country: 'South Africa' },
+  // Added Dec 2026 (see data/leagues.py): second tiers, Belgium and the
+  // football-data.co.uk "extra leagues" that keep turning up in Tote pools.
+  { name: 'Jupiler Pro League',   country: 'Belgium' },
+  { name: '2. Bundesliga',        country: 'Germany' },
+  { name: 'Serie B',              country: 'Italy' },
+  { name: 'Segunda Division',     country: 'Spain' },
+  { name: 'Ligue 2',              country: 'France' },
+  { name: 'League Two',           country: 'England' },
+  { name: 'Swiss Super League',   country: 'Switzerland' },
+  { name: 'Danish Superliga',     country: 'Denmark' },
+  { name: 'Eliteserien',          country: 'Norway' },
+  { name: 'League of Ireland',    country: 'Ireland' },
+  { name: 'MLS',                  country: 'USA' },
 ];
 
 export const COUNTRY_BY_LEAGUE: Record<string, string> = Object.fromEntries(

@@ -27,14 +27,16 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from clean.normalize import align_to_vocabulary, normalize             # noqa: E402
-from ingest import (audit, canonical, consolidate, fduk,   # noqa: E402
-                    footystats, report, schema)
+from ingest import (audit, canonical, consolidate, extra,   # noqa: E402
+                    fduk, footystats, report, schema)
 from ingest.env import DATA_DIR, load_env                               # noqa: E402
 from ingest.manifest import Manifest, discover                          # noqa: E402
 from ingest.seasons import current_season_start_year                    # noqa: E402
 from leagues import TARGET_SEASONS                                      # noqa: E402
 
 SRC_DIR = os.path.join(DATA_DIR, "unsorted")
+# football-data.co.uk "extra leagues" (one file per country; ingest/extra.py).
+EXTRA_DIR = os.path.join(DATA_DIR, "unsorted_extra")
 OUT_DIR = os.path.join(DATA_DIR, "output")
 MODEL_DATA = os.path.join(OUT_DIR, "model_data.csv")
 FIXTURES = os.path.join(OUT_DIR, "fixtures.csv")
@@ -85,6 +87,29 @@ def ingest_files(full_rescan: bool = False, with_footystats: bool = False,
             league = rows["league"].iloc[0] if not rows.empty else "—"
             print(f"  + {name:<48} {len(rows):>5} rows  {league} "
                   f"{seasons[0] if seasons else ''}")
+
+    # Extra-league files live in their own folder (different layout). Same
+    # manifest, keyed "extra/<file>" so names can never collide with unsorted/.
+    for name, path, digest, size in discover(EXTRA_DIR):
+        key = f"extra/{name}"
+        stats["seen"] += 1
+        if not full_rescan and not manifest.is_new_or_changed(key, digest):
+            stats["skipped"] += 1
+            continue
+        if not extra.looks_like_extra(path):
+            stats["unrecognised"].append(f"{key} (not a registered extra league)")
+            continue
+        rows = extra.parse(path)
+        manifest.record(key, digest, size, len(rows))
+        stats["parsed"] += 1
+        stats["rows"] += len(rows)
+        if not rows.empty:
+            frames.append(rows)
+        if verbose:
+            seasons = sorted(rows["season"].dropna().unique()) if not rows.empty else []
+            league = rows["league"].iloc[0] if not rows.empty else "—"
+            span = f"{seasons[0]}..{seasons[-1]}" if seasons else ""
+            print(f"  + {key:<48} {len(rows):>5} rows  {league} {span}")
 
     manifest.save()
     combined = pd.concat(frames, ignore_index=True) if frames else schema.empty()
