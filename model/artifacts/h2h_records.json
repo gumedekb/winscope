@@ -504,10 +504,10 @@
     "matches": 15
   },
   "Aberdeen|Heart of Midlothian": {
-    "t1_win_rate": 0.4516,
-    "t2_win_rate": 0.3226,
-    "draw_rate": 0.2258,
-    "matches": 31
+    "t1_win_rate": 0.4375,
+    "t2_win_rate": 0.3438,
+    "draw_rate": 0.2188,
+    "matches": 32
   },
   "Dundee|Rangers": {
     "t1_win_rate": 0.087,
@@ -708,10 +708,10 @@
     "matches": 4
   },
   "Bradford|MK Dons": {
-    "t1_win_rate": 0.75,
+    "t1_win_rate": 0.6,
     "t2_win_rate": 0.0,
-    "draw_rate": 0.25,
-    "matches": 4
+    "draw_rate": 0.4,
+    "matches": 5
   },
   "Northampton|Oldham": {
     "t1_win_rate": 0.0,
@@ -1176,10 +1176,10 @@
     "matches": 19
   },
   "Real Madrid|Real Sociedad": {
-    "t1_win_rate": 0.7143,
-    "t2_win_rate": 0.1429,
-    "draw_rate": 0.1429,
-    "matches": 21
+    "t1_win_rate": 0.7273,
+    "t2_win_rate": 0.1364,
+    "draw_rate": 0.1364,
+    "matches": 22
   },
   "Athletic Club|Sp Gijon": {
     "t1_win_rate": 0.5,
@@ -3276,10 +3276,10 @@
     "matches": 19
   },
   "Atletico Madrid|Barcelona": {
-    "t1_win_rate": 0.1429,
-    "t2_win_rate": 0.619,
-    "draw_rate": 0.2381,
-    "matches": 21
+    "t1_win_rate": 0.1364,
+    "t2_win_rate": 0.6364,
+    "draw_rate": 0.2273,
+    "matches": 22
   },
   "Celta Vigo|Sp Gijon": {
     "t1_win_rate": 0.5,
@@ -4512,10 +4512,10 @@
     "matches": 2
   },
   "Celtic|Dundee": {
-    "t1_win_rate": 0.8696,
-    "t2_win_rate": 0.0435,
-    "draw_rate": 0.087,
-    "matches": 23
+    "t1_win_rate": 0.875,
+    "t2_win_rate": 0.0417,
+    "draw_rate": 0.0833,
+    "matches": 24
   },
   "Hamilton|Inverness C": {
     "t1_win_rate": 0.25,
@@ -4908,10 +4908,10 @@
     "matches": 14
   },
   "Burton|Wigan Athletic": {
-    "t1_win_rate": 0.1667,
-    "t2_win_rate": 0.4167,
-    "draw_rate": 0.4167,
-    "matches": 12
+    "t1_win_rate": 0.1538,
+    "t2_win_rate": 0.3846,
+    "draw_rate": 0.4615,
+    "matches": 13
   },
   "AZ Alkmaar|Vitesse": {
     "t1_win_rate": 0.4667,
@@ -8040,10 +8040,10 @@
     "matches": 6
   },
   "Liverpool|Sunderland": {
-    "t1_win_rate": 0.5,
+    "t1_win_rate": 0.6,
     "t2_win_rate": 0.0,
-    "draw_rate": 0.5,
-    "matches": 4
+    "draw_rate": 0.4,
+    "matches": 5
   },
   "Crystal Palace|Swansea City": {
     "t1_win_rate": 0.0,
@@ -9774,10 +9774,10 @@
     "matches": 2
   },
   "Chelsea|Crystal Palace": {
-    "t1_win_rate": 0.75,
-    "t2_win_rate": 0.1,
-    "draw_rate": 0.15,
-    "matches": 20
+    "t1_win_rate": 0.7619,
+    "t2_win_rate": 0.0952,
+    "draw_rate": 0.1429,
+    "matches": 21
   },
   "Middlesbrough|Swansea City": {
     "t1_win_rate": 0.5263,
@@ -10698,10 +10698,10 @@
     "matches": 6
   },
   "AC Milan|Cagliari": {
-    "t1_win_rate": 0.6842,
-    "t2_win_rate": 0.1053,
-    "draw_rate": 0.2105,
-    "matches": 19
+    "t1_win_rate": 0.7,
+    "t2_win_rate": 0.1,
+    "draw_rate": 0.2,
+    "matches": 20
   },
   "Atalanta|Chievo": {
     "t1_win_rate": 0.6667,
@@ -11910,10 +11910,10 @@
     "matches": 2
   },
   "Bournemouth|Brighton & Hove Albion": {
-    "t1_win_rate": 0.4286,
-    "t2_win_rate": 0.4286,
-    "draw_rate": 0.1429,
-    "matches": 14
+    "t1_win_rate": 0.4,
+    "t2_win_rate": 0.4,
+    "draw_rate": 0.2,
+    "matches": 15
   },
   "VfB Stuttgart|VfL Wolfsburg": {
     "t1_win_rate": 0.4375,
@@ -13002,10 +13002,10 @@
     "matches": 2
   },
   "Hull City|Nottingham Forest": {
-    "t1_win_rate": 0.25,
-    "t2_win_rate": 0.625,
-    "draw_rate": 0.125,
-    "matches": 8
+    "t1_win_rate": 0.2222,
+    "t2_win_rate": 0.5556,
+    "draw_rate": 0.2222,
+    "matches": 9
   },
   "Middlesbrough|Reading": {
     "t1_win_rate": 0.75,
@@ -13176,10 +13176,10 @@
     "matches": 2
   },
   "Hibernian|Kilmarnock": {
-    "t1_win_rate": 0.4815,
-    "t2_win_rate": 0.1852,
-    "draw_rate": 0.3333,
-    "matches": 27
+    "t1_win_rate": 0.5,
+    "t2_win_rate": 0.1786,
+    "draw_rate": 0.3214,
+    "matches": 28
   },
   "Getafe|Real Betis": {
     "t1_win_rate": 0.3158,
@@ -13428,10 +13428,10 @@
     "matches": 8
   },
   "Manchester United|Newcastle United": {
-    "t1_win_rate": 0.5,
-    "t2_win_rate": 0.3889,
-    "draw_rate": 0.1111,
-    "matches": 18
+    "t1_win_rate": 0.4737,
+    "t2_win_rate": 0.4211,
+    "draw_rate": 0.1053,
+    "matches": 19
   },
   "Hannover|Werder Bremen": {
     "t1_win_rate": 0.25,
@@ -13692,10 +13692,10 @@
     "matches": 4
   },
   "Espanyol|Getafe": {
-    "t1_win_rate": 0.4286,
-    "t2_win_rate": 0.3571,
-    "draw_rate": 0.2143,
-    "matches": 14
+    "t1_win_rate": 0.4,
+    "t2_win_rate": 0.3333,
+    "draw_rate": 0.2667,
+    "matches": 15
   },
   "Atalanta|Benevento": {
     "t1_win_rate": 1.0,
@@ -15397,9 +15397,9 @@
   },
   "Blackpool|Luton Town": {
     "t1_win_rate": 0.0,
-    "t2_win_rate": 0.5,
-    "draw_rate": 0.5,
-    "matches": 8
+    "t2_win_rate": 0.5556,
+    "draw_rate": 0.4444,
+    "matches": 9
   },
   "Portsmouth|Wycombe Wanderers": {
     "t1_win_rate": 0.5,
@@ -16254,10 +16254,10 @@
     "matches": 2
   },
   "St Johnstone|St Mirren": {
-    "t1_win_rate": 0.3333,
-    "t2_win_rate": 0.375,
-    "draw_rate": 0.2917,
-    "matches": 24
+    "t1_win_rate": 0.32,
+    "t2_win_rate": 0.4,
+    "draw_rate": 0.28,
+    "matches": 25
   },
   "Atalanta|Parma": {
     "t1_win_rate": 0.7273,
@@ -16950,10 +16950,10 @@
     "matches": 2
   },
   "Barnsley|Wycombe Wanderers": {
-    "t1_win_rate": 0.5,
-    "t2_win_rate": 0.3333,
-    "draw_rate": 0.1667,
-    "matches": 12
+    "t1_win_rate": 0.4615,
+    "t2_win_rate": 0.3077,
+    "draw_rate": 0.2308,
+    "matches": 13
   },
   "Cardiff City|Southampton": {
     "t1_win_rate": 0.75,
@@ -17658,10 +17658,10 @@
     "matches": 2
   },
   "Aston Villa|Everton": {
-    "t1_win_rate": 0.6429,
-    "t2_win_rate": 0.0714,
-    "draw_rate": 0.2857,
-    "matches": 14
+    "t1_win_rate": 0.6667,
+    "t2_win_rate": 0.0667,
+    "draw_rate": 0.2667,
+    "matches": 15
   },
   "FC Augsburg|Union Berlin": {
     "t1_win_rate": 0.4,
@@ -18372,10 +18372,10 @@
     "matches": 10
   },
   "Atalanta|Lecce": {
-    "t1_win_rate": 0.7,
-    "t2_win_rate": 0.2,
-    "draw_rate": 0.1,
-    "matches": 10
+    "t1_win_rate": 0.7273,
+    "t2_win_rate": 0.1818,
+    "draw_rate": 0.0909,
+    "matches": 11
   },
   "Blackpool|Bolton Wanderers": {
     "t1_win_rate": 0.375,
@@ -19122,10 +19122,10 @@
     "matches": 14
   },
   "Coventry City|Ipswich Town": {
-    "t1_win_rate": 0.1667,
-    "t2_win_rate": 0.6667,
-    "draw_rate": 0.1667,
-    "matches": 6
+    "t1_win_rate": 0.2857,
+    "t2_win_rate": 0.5714,
+    "draw_rate": 0.1429,
+    "matches": 7
   },
   "Accrington|Tranmere": {
     "t1_win_rate": 0.0,
@@ -19236,10 +19236,10 @@
     "matches": 1
   },
   "Benfica|Famalicao": {
-    "t1_win_rate": 0.6429,
-    "t2_win_rate": 0.1429,
-    "draw_rate": 0.2143,
-    "matches": 14
+    "t1_win_rate": 0.6667,
+    "t2_win_rate": 0.1333,
+    "draw_rate": 0.2,
+    "matches": 15
   },
   "Brest|Nice": {
     "t1_win_rate": 0.2,
@@ -19584,10 +19584,10 @@
     "matches": 8
   },
   "Dundee United|Rangers": {
-    "t1_win_rate": 0.0556,
-    "t2_win_rate": 0.6667,
-    "draw_rate": 0.2778,
-    "matches": 18
+    "t1_win_rate": 0.0526,
+    "t2_win_rate": 0.6842,
+    "draw_rate": 0.2632,
+    "matches": 19
   },
   "Lens|Lorient": {
     "t1_win_rate": 0.5455,
@@ -19800,10 +19800,10 @@
     "matches": 6
   },
   "Leeds United|Manchester City": {
-    "t1_win_rate": 0.125,
-    "t2_win_rate": 0.75,
-    "draw_rate": 0.125,
-    "matches": 8
+    "t1_win_rate": 0.1111,
+    "t2_win_rate": 0.7778,
+    "draw_rate": 0.1111,
+    "matches": 9
   },
   "Cadiz|Granada": {
     "t1_win_rate": 0.3333,
@@ -21198,10 +21198,10 @@
     "matches": 2
   },
   "Arsenal|Brentford": {
-    "t1_win_rate": 0.6,
-    "t2_win_rate": 0.1,
-    "draw_rate": 0.3,
-    "matches": 10
+    "t1_win_rate": 0.5455,
+    "t2_win_rate": 0.0909,
+    "draw_rate": 0.3636,
+    "matches": 11
   },
   "Greuther Furth|VfB Stuttgart": {
     "t1_win_rate": 0.0,
@@ -21882,10 +21882,10 @@
     "matches": 2
   },
   "Oxford United|Sheffield Wednesday": {
-    "t1_win_rate": 0.625,
-    "t2_win_rate": 0.125,
-    "draw_rate": 0.25,
-    "matches": 8
+    "t1_win_rate": 0.6667,
+    "t2_win_rate": 0.1111,
+    "draw_rate": 0.2222,
+    "matches": 9
   },
   "Morecambe|Wycombe Wanderers": {
     "t1_win_rate": 0.5,
@@ -24606,10 +24606,10 @@
     "matches": 6
   },
   "Braga|Casa Pia": {
-    "t1_win_rate": 0.625,
-    "t2_win_rate": 0.375,
-    "draw_rate": 0.0,
-    "matches": 8
+    "t1_win_rate": 0.5556,
+    "t2_win_rate": 0.3333,
+    "draw_rate": 0.1111,
+    "matches": 9
   },
   "Hellas Verona|Monza": {
     "t1_win_rate": 0.1667,
@@ -25572,10 +25572,10 @@
     "matches": 2
   },
   "Leyton Orient|Peterborough United": {
-    "t1_win_rate": 0.1667,
-    "t2_win_rate": 0.3333,
-    "draw_rate": 0.5,
-    "matches": 6
+    "t1_win_rate": 0.2857,
+    "t2_win_rate": 0.2857,
+    "draw_rate": 0.4286,
+    "matches": 7
   },
   "Charlton Athletic|Stevenage": {
     "t1_win_rate": 0.25,
@@ -26814,10 +26814,10 @@
     "matches": 2
   },
   "Huddersfield Town|Stevenage": {
-    "t1_win_rate": 0.75,
-    "t2_win_rate": 0.25,
+    "t1_win_rate": 0.8,
+    "t2_win_rate": 0.2,
     "draw_rate": 0.0,
-    "matches": 4
+    "matches": 5
   },
   "Burton|Mansfield Town": {
     "t1_win_rate": 0.2,
@@ -26952,10 +26952,10 @@
     "matches": 2
   },
   "Mansfield Town|Stockport County": {
-    "t1_win_rate": 0.5,
-    "t2_win_rate": 0.25,
-    "draw_rate": 0.25,
-    "matches": 4
+    "t1_win_rate": 0.4,
+    "t2_win_rate": 0.4,
+    "draw_rate": 0.2,
+    "matches": 5
   },
   "Peterborough United|Wrexham": {
     "t1_win_rate": 0.0,
@@ -28794,10 +28794,10 @@
     "matches": 3
   },
   "Falkirk|Motherwell": {
-    "t1_win_rate": 0.6,
+    "t1_win_rate": 0.5,
     "t2_win_rate": 0.0,
-    "draw_rate": 0.4,
-    "matches": 5
+    "draw_rate": 0.5,
+    "matches": 6
   },
   "Hellas Verona|Pisa": {
     "t1_win_rate": 0.0,
@@ -28866,10 +28866,10 @@
     "matches": 2
   },
   "Doncaster|Reading": {
-    "t1_win_rate": 0.5,
+    "t1_win_rate": 0.6667,
     "t2_win_rate": 0.0,
-    "draw_rate": 0.5,
-    "matches": 2
+    "draw_rate": 0.3333,
+    "matches": 3
   },
   "Bradford|Stevenage": {
     "t1_win_rate": 0.3333,
@@ -30789,6 +30789,24 @@
     "t1_win_rate": 1.0,
     "t2_win_rate": 0.0,
     "draw_rate": 0.0,
+    "matches": 1
+  },
+  "Cambridge|Leicester City": {
+    "t1_win_rate": 1.0,
+    "t2_win_rate": 0.0,
+    "draw_rate": 0.0,
+    "matches": 1
+  },
+  "Notts County|Wimbledon": {
+    "t1_win_rate": 0.0,
+    "t2_win_rate": 0.0,
+    "draw_rate": 1.0,
+    "matches": 1
+  },
+  "Bromley|Plymouth Argyle": {
+    "t1_win_rate": 0.0,
+    "t2_win_rate": 0.0,
+    "draw_rate": 1.0,
     "matches": 1
   }
 }
