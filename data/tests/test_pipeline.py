@@ -606,13 +606,15 @@ class TestTursoSink(unittest.TestCase):
     """The mapping and the SQL contract — no connection is opened (see the
     module guards); `Turso()` itself is never constructed here."""
 
-    def _fixture(self, status, home=None, away=None, minute=None):
+    def _fixture(self, status, home=None, away=None, minute=None,
+                 odds=(1.50, 4.00, 6.00)):
         return pd.DataFrame([{
             "kickoff_utc": "2026-09-02T17:30:00+00:00", "status": status,
             "minute": minute, "league": "Betway Premiership",
             "country": "South Africa", "season": "2026/27",
             "home_team": "Mamelodi Sundowns", "away_team": "Milford",
             "home_score": home, "away_score": away, "venue": "Loftus",
+            "odds_home": odds[0], "odds_draw": odds[1], "odds_away": odds[2],
             "source": "API-Football", "source_match_id": "123", "fetched_at": None}])
 
     def test_status_grouping(self):
@@ -703,8 +705,15 @@ class TestTursoSink(unittest.TestCase):
 
     def test_finished_at_only_stamped_for_finished_rows(self):
         from sinks.turso import to_rows
-        self.assertIsNone(to_rows(self._fixture("NS"))[0][1][19])
-        self.assertIsNotNone(to_rows(self._fixture("FT", 0, 0))[0][1][19])
+        self.assertIsNone(to_rows(self._fixture("NS"))[0][1][22])
+        self.assertIsNotNone(to_rows(self._fixture("FT", 0, 0))[0][1][22])
+
+    def test_prematch_odds_carried_to_upsert(self):
+        """The three 1X2 decimal odds land in the UPSERT args as floats, so the
+        web app can de-vig a market for leagues The Odds API does not carry."""
+        from sinks.turso import to_rows
+        args = to_rows(self._fixture("NS", odds=(2.10, 3.30, 3.50)))[0][1]
+        self.assertEqual((args[17], args[18], args[19]), (2.10, 3.30, 3.50))
 
     def test_draw_and_away_win_encoding(self):
         from sinks.turso import to_rows

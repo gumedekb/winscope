@@ -29,6 +29,10 @@ export interface FixtureRow {
   away_score: number | null;
   outcome: number | null;      // 1 home, 2 draw, 3 away — null until finished
   venue: string | null;
+  // Pre-match 1X2 decimal odds, when a source carries them (BetExplorer does).
+  odds_home?: number | null;
+  odds_draw?: number | null;
+  odds_away?: number | null;
   source: string | null;
   updated_at: string;
   finished_at: string | null;
@@ -100,6 +104,9 @@ const toFixture = (r: Record<string, unknown>): FixtureRow => ({
   away_score: num(r.away_score),
   outcome: num(r.outcome),
   venue: r.venue ? String(r.venue) : null,
+  odds_home: num(r.odds_home),
+  odds_draw: num(r.odds_draw),
+  odds_away: num(r.odds_away),
   source: r.source ? String(r.source) : null,
   updated_at: String(r.updated_at ?? ''),
   finished_at: r.finished_at ? String(r.finished_at) : null,

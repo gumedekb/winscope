@@ -251,13 +251,40 @@ export async function getMarketForFixtures(fixtures: FixtureRow[]): Promise<Map<
       if (hits.length === 1) out.set(f.match_key, hits[0].probs);
     }
   }
+
+  // Fallback: any fixture The Odds API did not price (a league it does not carry
+  // — notably SA PSL — or a club it did not match, or a day the budget was spent)
+  // uses the pre-match odds the ETL scraped onto the fixture itself. This is the
+  // ONLY market the orphan leagues get. The de-vig matches the API path exactly.
+  for (const f of fixtures) {
+    if (out.has(f.match_key)) continue;
+    const fb = fixtureOddsMarket(f);
+    if (fb) out.set(f.match_key, fb);
+  }
   return out;
 }
 
-/** One fixture — the detail view. */
-export async function getMarketProbs(homeTeam: string, awayTeam: string, league: string, kickoffUtc: string): Promise<Market | null> {
+/** A fixture's own stored 1X2 decimal odds -> a de-vigged Market, or null. */
+function fixtureOddsMarket(f: FixtureRow): Market | null {
+  const h = Number(f.odds_home), d = Number(f.odds_draw), a = Number(f.odds_away);
+  if (!(h > 1) || !(d > 1) || !(a > 1)) return null;
+  const dv = devig([{ name: 'home', price: h }, { name: 'draw', price: d }, { name: 'away', price: a }]);
+  if (!dv) return null;
+  const by = Object.fromEntries(dv.map((o) => [o.name, o.p]));
+  return { home: by.home, draw: by.draw, away: by.away, books: 1 };
+}
+
+/**
+ * One fixture — the detail view. `odds` are the fixture's own scraped 1X2
+ * decimal odds, used as the fallback market when The Odds API carries none.
+ */
+export async function getMarketProbs(
+  homeTeam: string, awayTeam: string, league: string, kickoffUtc: string,
+  odds?: { home?: number | null; draw?: number | null; away?: number | null },
+): Promise<Market | null> {
   const m = await getMarketForFixtures([{
     match_key: '_', home_team: homeTeam, away_team: awayTeam, league, kickoff_utc: kickoffUtc,
+    odds_home: odds?.home ?? null, odds_draw: odds?.draw ?? null, odds_away: odds?.away ?? null,
   } as FixtureRow]);
   return m.get('_') ?? null;
 }

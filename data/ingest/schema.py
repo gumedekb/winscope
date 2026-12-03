@@ -56,6 +56,10 @@ def is_finished(status) -> bool:
 FIXTURE_COLUMNS = [
     "kickoff_utc", "status", "minute", "league", "country", "season",
     "home_team", "away_team", "home_score", "away_score", "venue",
+    # Pre-match 1X2 decimal odds, when a source carries them (BetExplorer does;
+    # the APIs leave them blank). The web app de-vigs these into a market
+    # consensus for leagues The Odds API does not cover — notably SA PSL.
+    "odds_home", "odds_draw", "odds_away",
     "source", "source_match_id", "fetched_at",
 ]
 

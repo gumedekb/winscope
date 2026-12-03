@@ -40,10 +40,26 @@ UTC = ZoneInfo("UTC")
 # The leagues this fills. Keyed by our canonical league name (leagues.py) so the
 # country is taken from the one registry; the value is the BetExplorer slug. Add
 # a line to cover another league — every pool league BetExplorer carries works.
+_BE = "https://www.betexplorer.com/football"
 FIXTURE_URLS = {
-    "League One":           "https://www.betexplorer.com/football/england/league-one/fixtures/",
-    "Scottish Premiership": "https://www.betexplorer.com/football/scotland/premiership/fixtures/",
-    "Betway Premiership":   "https://www.betexplorer.com/football/south-africa/betway-premiership/fixtures/",
+    # The original orphans — no free fixture feed reaches them.
+    "League One":           f"{_BE}/england/league-one/fixtures/",
+    "Scottish Premiership": f"{_BE}/scotland/premiership/fixtures/",
+    "Betway Premiership":   f"{_BE}/south-africa/betway-premiership/fixtures/",
+    # The leagues added Dec 2026. Same story: football-data.org does not carry
+    # them and the free API plans cannot serve the current season. Slugs verified
+    # live (Spain is 'laliga2'; Ireland/MLS resolve but sit empty off-season).
+    "Jupiler Pro League":   f"{_BE}/belgium/jupiler-pro-league/fixtures/",
+    "2. Bundesliga":        f"{_BE}/germany/2-bundesliga/fixtures/",
+    "Serie B":              f"{_BE}/italy/serie-b/fixtures/",
+    "Segunda Division":     f"{_BE}/spain/laliga2/fixtures/",
+    "Ligue 2":              f"{_BE}/france/ligue-2/fixtures/",
+    "League Two":           f"{_BE}/england/league-two/fixtures/",
+    "Swiss Super League":   f"{_BE}/switzerland/super-league/fixtures/",
+    "Danish Superliga":     f"{_BE}/denmark/superliga/fixtures/",
+    "Eliteserien":          f"{_BE}/norway/eliteserien/fixtures/",
+    "League of Ireland":    f"{_BE}/ireland/premier-division/fixtures/",
+    "MLS":                  f"{_BE}/usa/mls/fixtures/",
 }
 
 _ROW = re.compile(r"<tr[^>]*>(.*?)</tr>", re.DOTALL)
@@ -53,6 +69,8 @@ _MATCH_LINK = re.compile(
 _DATETIME = re.compile(r'table-main__datetime"[^>]*>(.*?)</td>', re.DOTALL)
 _TIME = re.compile(r"(\d{1,2}):(\d{2})")
 _DMY = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})?")
+# Pre-match 1X2 odds, in table order: home, draw, away.
+_ODD = re.compile(r'data-odd="([0-9.]+)"')
 
 
 def _teams(link_html: str) -> tuple[str, str] | None:
@@ -125,6 +143,12 @@ def parse_fixtures(html: str, league: str, country: str,
         if not teams or kickoff is None:
             continue
         match_id = link.group(1).rstrip("/").split("/")[-1]
+        # Three decimal odds in table order (1, X, 2). A page lists them only
+        # once a book has priced the game; anything else is left blank.
+        odds = _ODD.findall(row)
+        home_odd, draw_odd, away_odd = (
+            (float(odds[0]), float(odds[1]), float(odds[2]))
+            if len(odds) >= 3 else (None, None, None))
         records.append({
             "kickoff_utc": kickoff,
             "status": "NS",
@@ -137,6 +161,9 @@ def parse_fixtures(html: str, league: str, country: str,
             "home_score": None,
             "away_score": None,
             "venue": None,
+            "odds_home": home_odd,
+            "odds_draw": draw_odd,
+            "odds_away": away_odd,
             "source": SOURCE,
             "source_match_id": match_id,
         })

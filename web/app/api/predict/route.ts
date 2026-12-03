@@ -46,7 +46,11 @@ export async function POST(request: Request) {
     const league = String(fixture.league);
     // Fetched first so the model can consume it (odds-trained model) and so the
     // track record has the pre-match snapshot.
-    const market = await getMarketProbs(homeTeam, awayTeam, league, String(fixture.kickoff_utc));
+    const market = await getMarketProbs(homeTeam, awayTeam, league, String(fixture.kickoff_utc), {
+      home: fixture.odds_home as number | null,
+      draw: fixture.odds_draw as number | null,
+      away: fixture.odds_away as number | null,
+    });
 
     // --- model probabilities (cached unless forced) ---------------------
     const stored = await getPredictions([matchKey]);

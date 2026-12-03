@@ -56,6 +56,9 @@ SCHEMA_SQL = [
         away_score      INTEGER,
         outcome         INTEGER,            -- 1 home, 2 draw, 3 away; NULL until FT
         venue           TEXT,
+        odds_home       REAL,               -- pre-match 1X2 decimal odds, when a
+        odds_draw       REAL,               -- source carries them (BetExplorer);
+        odds_away       REAL,               -- the web app de-vigs them to a market
         source          TEXT,
         source_match_id TEXT,
         first_seen_at   TEXT NOT NULL,
@@ -69,13 +72,19 @@ SCHEMA_SQL = [
     f"CREATE INDEX IF NOT EXISTS idx_{TABLE}_finished ON {TABLE}(finished_at)",
 ]
 
+# Columns added after the table first shipped. ensure_schema() adds any that a
+# pre-existing live table is missing (CREATE TABLE IF NOT EXISTS never alters an
+# existing one), so a deploy needs no manual migration.
+ADDED_COLUMNS = [("odds_home", "REAL"), ("odds_draw", "REAL"), ("odds_away", "REAL")]
+
 UPSERT_SQL = f"""
 INSERT INTO {TABLE} (
     match_key, kickoff_utc, status, status_group, progress, minute,
     league, country, season, home_team, away_team,
     home_score, away_score, outcome, venue, source, source_match_id,
+    odds_home, odds_draw, odds_away,
     first_seen_at, updated_at, finished_at
-) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
 ON CONFLICT(match_key) DO UPDATE SET
     kickoff_utc     = excluded.kickoff_utc,
     status          = excluded.status,
@@ -89,6 +98,11 @@ ON CONFLICT(match_key) DO UPDATE SET
     away_score      = COALESCE(excluded.away_score, {TABLE}.away_score),
     outcome         = COALESCE(excluded.outcome,  {TABLE}.outcome),
     venue           = COALESCE(excluded.venue,    {TABLE}.venue),
+    -- odds are pre-match: keep the first ones seen, never wiped by a later
+    -- source (a livescore update carries none).
+    odds_home       = COALESCE({TABLE}.odds_home, excluded.odds_home),
+    odds_draw       = COALESCE({TABLE}.odds_draw, excluded.odds_draw),
+    odds_away       = COALESCE({TABLE}.odds_away, excluded.odds_away),
     source          = excluded.source,
     source_match_id = COALESCE(excluded.source_match_id, {TABLE}.source_match_id),
     updated_at      = excluded.updated_at,
@@ -224,6 +238,13 @@ class Turso:
     def ensure_schema(self) -> None:
         self._pipeline([{"type": "execute", "stmt": {"sql": sql}}
                         for sql in SCHEMA_SQL])
+        # Add any column a table created before it existed is still missing.
+        existing = {r["name"] for r in self.rows(f"PRAGMA table_info({TABLE})")}
+        missing = [(c, d) for c, d in ADDED_COLUMNS if c not in existing]
+        if missing:
+            self._pipeline([{"type": "execute", "stmt": {
+                "sql": f"ALTER TABLE {TABLE} ADD COLUMN {col} {decl}"}}
+                for col, decl in missing])
 
     def rows(self, sql: str, args: list | None = None) -> list[dict]:
         """Query -> list of dicts with real Python types.
@@ -256,6 +277,15 @@ def _int_or_none(value):
         return None
     try:
         return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def _float_or_none(value):
+    if value is None or pd.isna(value):
+        return None
+    try:
+        return float(value)
     except (TypeError, ValueError):
         return None
 
@@ -301,6 +331,9 @@ def to_rows(fixtures: pd.DataFrame) -> list[tuple]:
             getattr(row, "venue", None),
             getattr(row, "source", None),
             getattr(row, "source_match_id", None),
+            _float_or_none(getattr(row, "odds_home", None)),
+            _float_or_none(getattr(row, "odds_draw", None)),
+            _float_or_none(getattr(row, "odds_away", None)),
             now,                                  # first_seen_at (insert only)
             now,                                  # updated_at
             now if group == "finished" else None,  # finished_at, stamped once
