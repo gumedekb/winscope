@@ -13,8 +13,9 @@ interface Props {
 }
 
 /**
- * League chips. Eleven leagues and a couple of hundred fixtures is far too much
- * to scroll, and the Betway Tote is usually built from one or two competitions.
+ * League chips. With 20+ leagues a horizontal scroll hid half of them behind a
+ * slider, so the row wraps instead: every league is visible at once, overflowing
+ * onto as many lines as it needs.
  */
 export const LeagueFilter: React.FC<Props> = ({ leagues, active, counts, onChange, edge = {} }) => {
   const total = Object.values(counts).reduce((a, b) => a + b, 0);
@@ -45,7 +46,7 @@ export const LeagueFilter: React.FC<Props> = ({ leagues, active, counts, onChang
   };
 
   return (
-    <div className="flex gap-2 overflow-x-auto pb-2 -mx-1 px-1 scrollbar-thin" role="group" aria-label="Filter by league">
+    <div className="flex flex-wrap gap-2 pb-2" role="group" aria-label="Filter by league">
       {chip('all', 'All leagues', total)}
       {leagues.map((l) => chip(l, l, counts[l] ?? 0))}
     </div>
