@@ -681,8 +681,13 @@ dump("model_metadata.json", {
 })
 
 zip_path = "winscope_model_artifacts.zip"
+# with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
+#     for name in sorted(os.listdir(OUT_DIR)):
+#         z.write(os.path.join(OUT_DIR, name), name)
 with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
     for name in sorted(os.listdir(OUT_DIR)):
+        if name == os.path.basename(zip_path):
+            continue  # zip lives in OUT_DIR on CI; don't zip it into itself
         z.write(os.path.join(OUT_DIR, name), name)
 print("wrote", zip_path, f"({os.path.getsize(zip_path) / 1e6:.1f} MB):", sorted(os.listdir(OUT_DIR)))
 
