@@ -11,6 +11,7 @@ name: WinScope ETL
 #   api-football      5 requests/pass (1 status + 1 live=all + 3 dates)  90/day CAP
 #   football-data.org 2 requests/pass (15-day window, 10-day max slice)  no daily cap
 #   thesportsdb      23 requests/pass (livescore + next/past x 11)       no daily cap
+#   betexplorer       3 requests/pass (one /fixtures/ page per orphan)   no daily cap
 #
 # WHY ONE LONG JOB, AND NOT ONE JOB PER TICK
 # ------------------------------------------
@@ -31,7 +32,9 @@ name: WinScope ETL
 #   fast — every pass, on the UNCAPPED providers. Costs API-Football nothing.
 #          football-data.org carries live scores for the big European leagues on
 #          a 5-minute cache TTL, and TheSportsDB's livescore.php is one global
-#          request that also reports a match clock.
+#          request that also reports a match clock. BetExplorer scrapes the one
+#          /fixtures/ page per orphan league (League One, Scotland, SA PSL) —
+#          the only free source of their UPCOMING fixtures.
 #   full — adds API-Football, at most once an hour and only from FULL_FROM_HOUR
 #          UTC on: 14 x 5 = 70 of the 90, leaving 20 for manual dispatch. The
 #          window is what keeps it inside the cap — round the clock it would be
@@ -200,7 +203,7 @@ jobs:
             hour=$(( 10#$(date -u +%H) ))
             if [ "$UNCAPPED" = '1' ] || [ "$SECONDS" -lt "$next_full" ] \
                || [ "$hour" -lt "$FULL_FROM_HOUR" ]; then
-              providers='football-data,thesportsdb'
+              providers='football-data,thesportsdb,betexplorer'
             else
               providers='all'
               next_full=$(( SECONDS + FULL_EVERY_MINUTES * 60 ))

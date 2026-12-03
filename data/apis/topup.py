@@ -20,10 +20,13 @@ from clean.normalize import canon_team
 from ingest.clock import utc_today
 from ingest import schema
 from leagues import SA_LEAGUE
+from scrapers import betexplorer_fixtures
 
-# Which source wins when two of them report the same fixture.
+# Which source wins when two of them report the same fixture. BetExplorer is
+# last: it only ever fills the leagues the keyed feeds cannot reach (League One,
+# Scotland, SA PSL), and must never override a match an API already carries.
 FIXTURE_PRIORITY = {api_football.SOURCE: 0, football_data_org.SOURCE: 1,
-                    thesportsdb.SOURCE: 2}
+                    thesportsdb.SOURCE: 2, betexplorer_fixtures.SOURCE: 3}
 
 
 # Selectable providers, in the order run() works through them.
@@ -32,7 +35,8 @@ FIXTURE_PRIORITY = {api_football.SOURCE: 0, football_data_org.SOURCE: 1,
 # the only one with a daily cap (100, and we stop at 90), so a frequent job can
 # name just the uncapped providers and cost it nothing, while a slower job takes
 # the full set. See .github/workflows/etl.yml.
-PROVIDERS = ("api-football", "football-data", "thesportsdb", "openfootball")
+PROVIDERS = ("api-football", "football-data", "thesportsdb", "betexplorer",
+             "openfootball")
 
 
 def resolve_providers(selected=None) -> set:
@@ -198,6 +202,24 @@ def run(sa_history: bool = True, fixtures: bool = True,
             res.quota.append(sess.status_line())
         except (RuntimeError, ValueError) as exc:
             _log(res.notes, verbose, "[thesportsdb]", [f"skipped: {exc}"])
+
+    # -- BetExplorer: upcoming fixtures for the leagues no free feed reaches -
+    # Free, uncapped, HTML only — the fallback for League One, Scotland and SA
+    # PSL, whose fixtures neither football-data.org nor the free API plans serve.
+    # Lowest fixture priority, so it only fills what the keyed feeds leave empty.
+    if "betexplorer" in use and fixtures:
+        if verbose:
+            print("  BetExplorer (fixtures)")
+        try:
+            rows, notes = betexplorer_fixtures.collect(
+                lookahead_days=lookahead_days, force=force, verbose=verbose)
+            _log(res.notes, verbose, "[betexplorer]", notes)
+            if not rows.empty:
+                fix_frames.append(rows)
+        except (RuntimeError, ValueError) as exc:
+            _log(res.notes, verbose, "[betexplorer]", [f"skipped: {exc}"])
+    elif "betexplorer" not in use and fixtures:
+        _log(res.notes, verbose, "[betexplorer]", ["not selected — skipped"])
 
     # -- openfootball: gap-fill or cross-check, never a bulk merge ----------
     if openfootball_seasons and "openfootball" in use:
