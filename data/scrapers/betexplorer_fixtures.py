@@ -200,14 +200,24 @@ def collect(fetcher: PoliteFetcher | None = None, leagues=None,
             continue
         country = BY_NAME[name].country if name in BY_NAME else None
         try:
-            html = fetcher.get(url, force=force)
+            # Re-fetch a page older than 3h: its "Today"/"Tomorrow" rows go
+            # stale as the day turns, and a permanently cached copy would keep
+            # dating matches to whenever it was first downloaded.
+            html = fetcher.get(url, force=force, max_age=3 * 3600)
         except Disallowed as exc:
             notes.append(f"{name}: refused by robots.txt: {exc}")
             continue
         except Exception as exc:                 # network / HTTP — contained
             notes.append(f"{name}: fetch failed: {exc}")
             continue
-        rows = parse_fixtures(html, name, country)
+        # Anchor relative dates to when this page was DOWNLOADED, not to now: a
+        # copy served from cache was fetched earlier, and resolving "Tomorrow"
+        # against the parse time would push every such row a day into the future
+        # (the ghost rows reap_ghost_fixtures then has to clean up).
+        fetched = fetcher.cached_at(url)
+        now_prague = (fetched.astimezone(PRAGUE) if fetched
+                      else datetime.now(PRAGUE))
+        rows = parse_fixtures(html, name, country, now_prague=now_prague)
         if cutoff is not None and not rows.empty:
             rows = rows[pd.to_datetime(rows["kickoff_utc"], utc=True) <= cutoff]
         if not rows.empty:

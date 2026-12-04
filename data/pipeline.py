@@ -173,6 +173,9 @@ def push_to_turso(fixtures: pd.DataFrame, args) -> None:
         # finish is not in this frame at all, so nothing but an explicit sweep
         # will ever touch it again.
         turso.reap_stranded()
+        # And clear any BetExplorer fixtures left a day late by the old relative-
+        # date drift: same (home, away) already present one day earlier.
+        turso.reap_ghost_fixtures()
     except turso.TursoError as exc:
         # A database hiccup must not lose the run's work: the CSVs are written.
         print(f"  ! Turso push failed: {exc}")

@@ -412,6 +412,45 @@ def reap_stranded(client: Turso | None = None, hours: int = STALE_AFTER_HOURS,
     return reaped
 
 
+def reap_ghost_fixtures(client: Turso | None = None, verbose: bool = True) -> int:
+    """Delete BetExplorer ghost rows: a real match written a day too late.
+
+    Until the fixtures scraper resolved "Today"/"Tomorrow" against the moment
+    its page was downloaded, a page served from cache the next day read those
+    labels against the parse time and shifted every relative row a day forward,
+    writing the match a second time under tomorrow's date. The scraper is fixed
+    now, but the ghosts it already left sit in the table under their own
+    match_key and no feed will ever revisit that fake date to correct them.
+
+    The tell is unmistakable and safe to act on: a BetExplorer fixture whose
+    exact (home, away) pair also appears one calendar day earlier. No side hosts
+    the same opponent on consecutive days, so the later row is the artefact and
+    the earlier one is the real match — kept. These are DELETED, not parked at
+    'off' like `reap_stranded`: an 'off' row still sits in the future and so
+    still shows on the board, and there is no genuine result coming to upsert it
+    away. Finished rows are never touched — a ghost is always 'scheduled' (or
+    'off' once its fake date passes), because a result only ever lands on the
+    real match's key, never the ghost's.
+    """
+    client = client or Turso()
+    client.ensure_schema()
+    result = client.execute(
+        f"""DELETE FROM {TABLE}
+             WHERE source = 'betexplorer'
+               AND status_group <> 'finished'
+               AND EXISTS (
+                     SELECT 1 FROM {TABLE} AS earlier
+                      WHERE earlier.home_team = {TABLE}.home_team
+                        AND earlier.away_team = {TABLE}.away_team
+                        AND substr(earlier.kickoff_utc, 1, 10) =
+                            date(substr({TABLE}.kickoff_utc, 1, 10), '-1 day'))""")
+    removed = int((result or {}).get("affected_row_count") or 0)
+    if verbose and removed:
+        print(f"  removed {removed} BetExplorer ghost row(s) — same fixture "
+              f"already present one day earlier (scraper date drift)")
+    return removed
+
+
 def counts(client: Turso) -> dict:
     rows = client.rows(
         f"SELECT status_group, COUNT(*) AS n FROM {TABLE} GROUP BY status_group")

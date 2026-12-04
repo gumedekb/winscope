@@ -14,6 +14,7 @@ import os
 import re
 import time
 import urllib.robotparser
+from datetime import datetime, timezone
 from urllib.parse import urlparse
 
 import requests
@@ -134,12 +135,39 @@ class PoliteFetcher:
         digest = hashlib.sha1(url.encode("utf-8")).hexdigest()[:16]
         return os.path.join(CACHE_DIR, host, f"{digest}.html")
 
-    def get(self, url: str, force: bool = False) -> str:
+    def cached_at(self, url: str) -> datetime | None:
+        """When the on-disk cache for `url` was last written (UTC), or None.
+
+        That is the moment the page was downloaded — call it right after `get`
+        to learn how fresh the returned HTML is. A scraper that resolves
+        relative dates ("Today", "Tomorrow") must anchor them to THIS time, not
+        to when the parse runs, or a page served from cache dates its matches to
+        the wrong day.
+        """
+        path = self._cache_path(url)
+        if not os.path.exists(path):
+            return None
+        return datetime.fromtimestamp(os.path.getmtime(path), tz=timezone.utc)
+
+    def get(self, url: str, force: bool = False,
+            max_age: float | None = None) -> str:
+        """Fetch `url`, caching the page on disk.
+
+        A cached copy is reused unless `force` is set — or, when `max_age`
+        (seconds) is given, unless that copy is older than `max_age`, in which
+        case the page is re-fetched. The default `max_age=None` keeps the cache
+        permanent, which is what the one-off results backfills want; the live
+        fixture scrape passes a few hours, so a page's "Today"/"Tomorrow" never
+        drifts more than that from the moment it was downloaded (see
+        `cached_at`).
+        """
         if not self.allowed(url):
             raise Disallowed(f"robots.txt disallows {url}")
 
         path = self._cache_path(url)
-        if not force and os.path.exists(path):
+        if not force and os.path.exists(path) and (
+                max_age is None
+                or time.time() - os.path.getmtime(path) <= max_age):
             self.from_cache += 1
             with open(path, encoding="utf-8", errors="replace") as fh:
                 return fh.read()

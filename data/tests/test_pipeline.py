@@ -911,6 +911,90 @@ class TestScraperParsers(unittest.TestCase):
         self.assertEqual(_key('Sheffield Utd'), _key('Sheffield United'))
         self.assertNotEqual(_key('Sheffield United'), _key('Sheffield Wednesday'))
 
+    FIXTURE_ROWS = (
+        '<tr><td class="table-main__datetime">Today 18:30</td>'
+        '<td class="h-text-left"><a href="/match/aaa/" class="in-match">'
+        '<span>Celtic</span> - <span>Rangers</span></a></td></tr>'
+        '<tr><td class="table-main__datetime">Tomorrow 15:00</td>'
+        '<td class="h-text-left"><a href="/match/bbb/" class="in-match">'
+        '<span>Hearts</span> - <span>Hibernian</span></a></td></tr>'
+    )
+
+    def test_today_tomorrow_resolve_against_page_fetch_time_not_parse_time(self):
+        """The ghost-row fix: a page downloaded on day X dates its "Today" to X,
+        however many days later the parse actually runs."""
+        from datetime import datetime
+        from scrapers.betexplorer_fixtures import parse_fixtures, PRAGUE
+        fetched = datetime(2026, 12, 10, 9, 0, tzinfo=PRAGUE)  # NOT today
+        df = parse_fixtures(self.FIXTURE_ROWS, 'Scottish Premiership', 'Scotland',
+                            now_prague=fetched)
+        days = sorted(pd.Timestamp(k).tz_convert(PRAGUE).date().isoformat()
+                      for k in df['kickoff_utc'])
+        self.assertEqual(days, ['2026-12-10', '2026-12-11'],
+                         'Today/Tomorrow must anchor to the fetch date, not now')
+
+
+class TestFetcherCacheFreshness(unittest.TestCase):
+    """PoliteFetcher.get(max_age=...) re-fetches a stale cache; cached_at reports
+    when the on-disk copy was written. The fixture scrape leans on both so a
+    cached page's relative dates never drift (see the ghost-row test)."""
+
+    def _fetcher(self, tmp):
+        from scrapers.base import PoliteFetcher
+        f = PoliteFetcher(verbose=False)
+        f.allowed = lambda url: True                       # no robots network
+        path = os.path.join(tmp, 'page.html')
+        f._cache_path = lambda url: path
+        calls = []
+
+        class _Resp:
+            def __init__(self, text):
+                self.text, self.ok = text, True
+
+            def raise_for_status(self):
+                pass
+
+        def fake_get(url, **kw):
+            calls.append(url)
+            return _Resp('<html>FRESH</html>')
+
+        f.session.get = fake_get
+        return f, path, calls
+
+    def test_cached_copy_within_max_age_is_served(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            f, path, calls = self._fetcher(tmp)
+            with open(path, 'w') as fh:
+                fh.write('<html>OLD</html>')
+            html = f.get('https://x/y', max_age=3600)
+            self.assertEqual(html, '<html>OLD</html>')
+            self.assertEqual(calls, [])                    # no re-fetch
+            self.assertEqual(f.from_cache, 1)
+
+    def test_cached_copy_older_than_max_age_is_refetched(self):
+        import tempfile, time as _t
+        with tempfile.TemporaryDirectory() as tmp:
+            f, path, calls = self._fetcher(tmp)
+            with open(path, 'w') as fh:
+                fh.write('<html>OLD</html>')
+            old = _t.time() - 4 * 3600
+            os.utime(path, (old, old))
+            html = f.get('https://x/y', max_age=3 * 3600)
+            self.assertEqual(html, '<html>FRESH</html>')
+            self.assertEqual(len(calls), 1)                # one re-fetch
+            age = _t.time() - f.cached_at('https://x/y').timestamp()
+            self.assertLess(age, 60)                       # cache rewritten now
+
+    def test_cached_at_none_before_write_set_after(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            f, path, calls = self._fetcher(tmp)
+            self.assertIsNone(f.cached_at('https://x/y'))
+            f.get('https://x/y')                           # permanent cache
+            self.assertIsNotNone(f.cached_at('https://x/y'))
+            self.assertEqual(len(calls), 1)
+
 
 class TestCanonicalCsvIngest(unittest.TestCase):
     """Scraper output lands in unsorted/ in our own schema, so the pipeline needs
