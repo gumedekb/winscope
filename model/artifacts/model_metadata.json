@@ -170,5 +170,8 @@
       "Serie B",
       "Swiss Super League"
     ]
-  }
+  },
+  "stores_refreshed_at": "2026-12-07 13:18 UTC",
+  "stores_data_range": "2016-03-04 -> 2026-12-06",
+  "stores_n_matches": 77601
 }
