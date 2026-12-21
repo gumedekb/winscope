@@ -79,8 +79,8 @@
       },
       "Charlotte": {
         "pts": 63,
-        "gd": 19,
-        "played": 37
+        "gd": 17,
+        "played": 38
       },
       "Austin": {
         "pts": 34,
@@ -138,9 +138,9 @@
         "played": 36
       },
       "New England Revolution": {
-        "pts": 67,
-        "gd": 11,
-        "played": 38
+        "pts": 70,
+        "gd": 12,
+        "played": 40
       },
       "Orlando City": {
         "pts": 46,
@@ -183,9 +183,9 @@
         "played": 34
       },
       "Vancouver Whitecaps": {
-        "pts": 76,
-        "gd": 47,
-        "played": 38
+        "pts": 79,
+        "gd": 48,
+        "played": 39
       },
       "Real Salt Lake": {
         "pts": 46,
@@ -219,13 +219,13 @@
     "table": {
       "HamKam": {
         "pts": 32,
-        "gd": -17,
-        "played": 29
+        "gd": -20,
+        "played": 30
       },
       "Viking": {
-        "pts": 71,
-        "gd": 51,
-        "played": 30
+        "pts": 74,
+        "gd": 54,
+        "played": 31
       },
       "Molde": {
         "pts": 45,
@@ -289,22 +289,27 @@
       },
       "Sarpsborg 08": {
         "pts": 34,
-        "gd": -13,
-        "played": 30
+        "gd": -14,
+        "played": 31
       },
       "Bodo/Glimt": {
-        "pts": 71,
-        "gd": 51,
-        "played": 29
+        "pts": 74,
+        "gd": 52,
+        "played": 30
       },
       "Hamarkameratene": {
-        "pts": 1,
+        "pts": 2,
         "gd": -3,
-        "played": 2
+        "played": 3
       },
       "Bod\u00f8/Glimt": {
         "pts": 3,
         "gd": 1,
+        "played": 1
+      },
+      "Kongsvinger": {
+        "pts": 1,
+        "gd": 0,
         "played": 1
       }
     }
@@ -379,28 +384,28 @@
     "table": {
       "Lausanne": {
         "pts": 10,
-        "gd": -11,
-        "played": 16
-      },
-      "Grasshoppers": {
-        "pts": 15,
         "gd": -15,
         "played": 17
       },
-      "Luzern": {
+      "Grasshoppers": {
         "pts": 18,
-        "gd": -5,
-        "played": 16
+        "gd": -14,
+        "played": 18
+      },
+      "Luzern": {
+        "pts": 21,
+        "gd": -4,
+        "played": 18
       },
       "Thun": {
         "pts": 18,
-        "gd": -10,
-        "played": 17
+        "gd": -11,
+        "played": 18
       },
       "Servette": {
         "pts": 19,
-        "gd": -1,
-        "played": 16
+        "gd": -4,
+        "played": 18
       },
       "Basel": {
         "pts": 16,
@@ -408,19 +413,19 @@
         "played": 17
       },
       "Lugano": {
-        "pts": 42,
+        "pts": 43,
         "gd": 23,
-        "played": 17
+        "played": 18
       },
       "Vaduz": {
-        "pts": 15,
+        "pts": 16,
         "gd": -5,
-        "played": 17
+        "played": 18
       },
       "St. Gallen": {
-        "pts": 26,
+        "pts": 27,
         "gd": 1,
-        "played": 17
+        "played": 18
       },
       "Zurich": {
         "pts": 25,
@@ -428,19 +433,19 @@
         "played": 17
       },
       "Young Boys": {
-        "pts": 40,
-        "gd": 23,
-        "played": 17
+        "pts": 46,
+        "gd": 28,
+        "played": 19
       },
       "Sion": {
-        "pts": 34,
-        "gd": 13,
-        "played": 18
+        "pts": 37,
+        "gd": 14,
+        "played": 19
       },
       "Lausanne-Sport": {
-        "pts": 1,
+        "pts": 2,
         "gd": -4,
-        "played": 2
+        "played": 3
       }
     }
   },
@@ -448,104 +453,104 @@
     "season": "2026/27",
     "table": {
       "Club Brugge": {
-        "pts": 31,
-        "gd": 20,
-        "played": 13
+        "pts": 34,
+        "gd": 21,
+        "played": 14
       },
       "Kortrijk": {
-        "pts": 5,
-        "gd": -20,
-        "played": 13
+        "pts": 6,
+        "gd": -24,
+        "played": 15
       },
       "St Truiden": {
-        "pts": 13,
+        "pts": 14,
         "gd": 0,
-        "played": 13
+        "played": 14
       },
       "Lommel": {
-        "pts": 16,
+        "pts": 18,
         "gd": 0,
-        "played": 13
+        "played": 15
       },
       "Standard": {
         "pts": 21,
-        "gd": 3,
-        "played": 14
+        "gd": 1,
+        "played": 15
       },
       "Cercle Brugge": {
-        "pts": 15,
+        "pts": 17,
         "gd": -8,
-        "played": 14
+        "played": 16
       },
       "Westerlo": {
-        "pts": 14,
+        "pts": 17,
         "gd": -7,
-        "played": 13
+        "played": 15
       },
       "St. Gilloise": {
-        "pts": 35,
-        "gd": 26,
-        "played": 13
+        "pts": 38,
+        "gd": 30,
+        "played": 14
       },
       "Anderlecht": {
-        "pts": 26,
-        "gd": 4,
-        "played": 13
+        "pts": 32,
+        "gd": 9,
+        "played": 15
       },
       "RAAL La Louviere": {
-        "pts": 11,
+        "pts": 12,
         "gd": -12,
-        "played": 14
+        "played": 15
       },
       "Antwerp": {
-        "pts": 13,
-        "gd": -7,
-        "played": 14
+        "pts": 16,
+        "gd": -6,
+        "played": 15
       },
       "Beveren": {
-        "pts": 17,
+        "pts": 18,
         "gd": -6,
-        "played": 14
+        "played": 15
       },
       "Charleroi": {
         "pts": 29,
-        "gd": 13,
-        "played": 13
+        "gd": 9,
+        "played": 15
       },
       "Oud-Heverlee Leuven": {
         "pts": 16,
-        "gd": -4,
-        "played": 14
+        "gd": -5,
+        "played": 15
       },
       "Gent": {
-        "pts": 29,
-        "gd": 11,
-        "played": 14
+        "pts": 30,
+        "gd": 10,
+        "played": 16
       },
       "Mechelen": {
-        "pts": 12,
-        "gd": -17,
-        "played": 14
+        "pts": 13,
+        "gd": -21,
+        "played": 16
       },
       "Waregem": {
-        "pts": 18,
+        "pts": 19,
         "gd": -4,
-        "played": 14
+        "played": 15
       },
       "Genk": {
-        "pts": 19,
-        "gd": 4,
-        "played": 14
+        "pts": 22,
+        "gd": 5,
+        "played": 15
       },
       "Sint-Truiden": {
-        "pts": 1,
-        "gd": 0,
-        "played": 1
+        "pts": 4,
+        "gd": 4,
+        "played": 2
       },
       "Union Saint-Gilloise": {
-        "pts": 3,
+        "pts": 4,
         "gd": 4,
-        "played": 1
+        "played": 2
       }
     }
   },
@@ -579,8 +584,8 @@
       },
       "Grenoble": {
         "pts": 11,
-        "gd": -11,
-        "played": 14
+        "gd": -12,
+        "played": 15
       },
       "Metz": {
         "pts": 23,
@@ -593,9 +598,9 @@
         "played": 15
       },
       "Montpellier": {
-        "pts": 25,
+        "pts": 26,
         "gd": 8,
-        "played": 14
+        "played": 15
       },
       "Dijon": {
         "pts": 22,
@@ -608,14 +613,14 @@
         "played": 15
       },
       "Red Star": {
-        "pts": 20,
-        "gd": -3,
-        "played": 14
+        "pts": 23,
+        "gd": -2,
+        "played": 15
       },
       "Pau": {
-        "pts": 20,
+        "pts": 21,
         "gd": 1,
-        "played": 14
+        "played": 15
       },
       "Annecy": {
         "pts": 21,
@@ -633,14 +638,14 @@
         "played": 15
       },
       "Sochaux": {
-        "pts": 12,
+        "pts": 13,
         "gd": -8,
-        "played": 14
+        "played": 15
       },
       "Saint Etienne": {
-        "pts": 32,
+        "pts": 33,
         "gd": 15,
-        "played": 14
+        "played": 15
       }
     }
   },
@@ -648,94 +653,94 @@
     "season": "2026/27",
     "table": {
       "Bochum": {
-        "pts": 20,
-        "gd": 0,
-        "played": 14
+        "pts": 23,
+        "gd": 1,
+        "played": 16
       },
       "Hertha": {
-        "pts": 38,
-        "gd": 24,
-        "played": 14
+        "pts": 42,
+        "gd": 27,
+        "played": 16
       },
       "Darmstadt": {
-        "pts": 15,
-        "gd": -11,
-        "played": 14
+        "pts": 19,
+        "gd": -9,
+        "played": 16
       },
       "Holstein Kiel": {
-        "pts": 14,
-        "gd": -2,
-        "played": 14
+        "pts": 17,
+        "gd": 1,
+        "played": 16
       },
       "Heidenheim": {
-        "pts": 19,
-        "gd": -2,
-        "played": 14
+        "pts": 22,
+        "gd": -3,
+        "played": 16
       },
       "Osnabruck": {
-        "pts": 12,
+        "pts": 14,
         "gd": -6,
-        "played": 14
+        "played": 16
       },
       "Karlsruhe": {
         "pts": 12,
-        "gd": -14,
-        "played": 14
+        "gd": -17,
+        "played": 16
       },
       "Bielefeld": {
-        "pts": 19,
+        "pts": 21,
         "gd": 1,
-        "played": 14
+        "played": 16
       },
       "Magdeburg": {
-        "pts": 29,
-        "gd": 16,
-        "played": 14
+        "pts": 33,
+        "gd": 17,
+        "played": 16
       },
       "Braunschweig": {
-        "pts": 15,
-        "gd": -2,
-        "played": 14
-      },
-      "VfL Wolfsburg": {
-        "pts": 23,
-        "gd": 10,
-        "played": 14
-      },
-      "Kaiserslautern": {
-        "pts": 25,
-        "gd": 1,
-        "played": 14
-      },
-      "Cottbus": {
-        "pts": 14,
-        "gd": -9,
-        "played": 15
-      },
-      "Hannover": {
-        "pts": 19,
-        "gd": -4,
-        "played": 14
-      },
-      "Nurnberg": {
-        "pts": 24,
-        "gd": 8,
-        "played": 14
-      },
-      "Dresden": {
-        "pts": 19,
-        "gd": -1,
-        "played": 15
-      },
-      "St Pauli": {
         "pts": 18,
         "gd": -1,
-        "played": 14
+        "played": 16
+      },
+      "VfL Wolfsburg": {
+        "pts": 27,
+        "gd": 12,
+        "played": 16
+      },
+      "Kaiserslautern": {
+        "pts": 26,
+        "gd": -1,
+        "played": 16
+      },
+      "Cottbus": {
+        "pts": 17,
+        "gd": -8,
+        "played": 16
+      },
+      "Hannover": {
+        "pts": 22,
+        "gd": -6,
+        "played": 16
+      },
+      "Nurnberg": {
+        "pts": 26,
+        "gd": 8,
+        "played": 16
+      },
+      "Dresden": {
+        "pts": 22,
+        "gd": 0,
+        "played": 16
+      },
+      "St Pauli": {
+        "pts": 19,
+        "gd": -4,
+        "played": 16
       },
       "Greuther Furth": {
         "pts": 13,
-        "gd": -8,
-        "played": 14
+        "gd": -12,
+        "played": 16
       }
     }
   },
@@ -744,123 +749,123 @@
     "table": {
       "Wolverhampton Wanderers": {
         "pts": 42,
-        "gd": 16,
-        "played": 21
+        "gd": 14,
+        "played": 22
       },
       "Blackburn Rovers": {
         "pts": 29,
-        "gd": -2,
-        "played": 21
+        "gd": -3,
+        "played": 22
       },
       "Bolton Wanderers": {
         "pts": 30,
-        "gd": -5,
-        "played": 21
+        "gd": -6,
+        "played": 22
       },
       "Preston North End": {
-        "pts": 14,
+        "pts": 15,
         "gd": -16,
-        "played": 21
+        "played": 22
       },
       "Bristol City": {
         "pts": 19,
-        "gd": -18,
-        "played": 21
+        "gd": -21,
+        "played": 22
       },
       "Millwall": {
-        "pts": 23,
+        "pts": 24,
         "gd": -6,
-        "played": 21
+        "played": 22
       },
       "Charlton Athletic": {
-        "pts": 24,
+        "pts": 25,
         "gd": -9,
-        "played": 21
+        "played": 22
       },
       "Derby County": {
-        "pts": 18,
+        "pts": 19,
         "gd": -17,
-        "played": 21
+        "played": 22
       },
       "Middlesbrough": {
-        "pts": 42,
-        "gd": 16,
-        "played": 21
+        "pts": 45,
+        "gd": 17,
+        "played": 22
       },
       "Lincoln City": {
-        "pts": 20,
+        "pts": 21,
         "gd": -15,
-        "played": 21
+        "played": 22
       },
       "Norwich City": {
-        "pts": 29,
-        "gd": 9,
-        "played": 21
+        "pts": 32,
+        "gd": 11,
+        "played": 22
       },
       "West Bromwich Albion": {
-        "pts": 39,
-        "gd": 12,
-        "played": 21
+        "pts": 42,
+        "gd": 14,
+        "played": 22
       },
       "Portsmouth": {
         "pts": 29,
-        "gd": 0,
-        "played": 21
+        "gd": -1,
+        "played": 22
       },
       "Queens Park Rangers": {
         "pts": 32,
-        "gd": 6,
-        "played": 21
+        "gd": 5,
+        "played": 22
       },
       "Sheffield United": {
         "pts": 32,
-        "gd": 9,
-        "played": 21
+        "gd": 7,
+        "played": 22
       },
       "Birmingham City": {
         "pts": 36,
-        "gd": 13,
-        "played": 21
+        "gd": 11,
+        "played": 22
       },
       "Stoke City": {
-        "pts": 41,
+        "pts": 42,
         "gd": 7,
-        "played": 21
+        "played": 22
       },
       "Swansea City": {
-        "pts": 34,
+        "pts": 35,
         "gd": 7,
-        "played": 21
+        "played": 22
       },
       "Burnley": {
-        "pts": 16,
+        "pts": 17,
         "gd": -13,
-        "played": 21
+        "played": 22
       },
       "West Ham United": {
-        "pts": 31,
-        "gd": 14,
-        "played": 21
+        "pts": 34,
+        "gd": 16,
+        "played": 22
       },
       "Watford": {
-        "pts": 17,
-        "gd": -17,
-        "played": 21
+        "pts": 20,
+        "gd": -16,
+        "played": 22
       },
       "Southampton": {
-        "pts": 36,
-        "gd": 12,
-        "played": 21
+        "pts": 39,
+        "gd": 13,
+        "played": 22
       },
       "Cardiff City": {
-        "pts": 25,
-        "gd": -4,
-        "played": 21
+        "pts": 28,
+        "gd": -1,
+        "played": 22
       },
       "Wrexham": {
-        "pts": 29,
-        "gd": 1,
-        "played": 21
+        "pts": 32,
+        "gd": 2,
+        "played": 22
       }
     }
   },
@@ -869,93 +874,93 @@
     "table": {
       "Cambuur": {
         "pts": 19,
-        "gd": -3,
-        "played": 16
+        "gd": -4,
+        "played": 17
       },
       "Excelsior": {
         "pts": 20,
-        "gd": -9,
-        "played": 15
-      },
-      "AZ Alkmaar": {
-        "pts": 27,
-        "gd": 10,
-        "played": 16
-      },
-      "ADO Den Haag": {
-        "pts": 10,
-        "gd": -13,
-        "played": 15
-      },
-      "Go Ahead Eagles": {
-        "pts": 20,
-        "gd": -10,
-        "played": 16
-      },
-      "Willem II": {
-        "pts": 8,
-        "gd": -29,
-        "played": 16
-      },
-      "Nijmegen": {
-        "pts": 20,
-        "gd": -1,
-        "played": 16
-      },
-      "Telstar": {
-        "pts": 11,
-        "gd": -13,
-        "played": 16
-      },
-      "PSV": {
-        "pts": 38,
-        "gd": 36,
-        "played": 16
-      },
-      "Fortuna Sittard": {
-        "pts": 24,
-        "gd": -1,
-        "played": 16
-      },
-      "Groningen": {
-        "pts": 20,
-        "gd": 0,
-        "played": 16
-      },
-      "Utrecht": {
-        "pts": 18,
-        "gd": -16,
-        "played": 16
-      },
-      "Heerenveen": {
-        "pts": 33,
-        "gd": 15,
-        "played": 16
-      },
-      "Twente": {
-        "pts": 30,
-        "gd": 19,
-        "played": 15
-      },
-      "Sparta Rotterdam": {
-        "pts": 13,
-        "gd": -15,
-        "played": 15
-      },
-      "Feyenoord": {
-        "pts": 26,
-        "gd": 16,
-        "played": 16
-      },
-      "Zwolle": {
-        "pts": 17,
         "gd": -11,
         "played": 16
       },
-      "Ajax": {
-        "pts": 35,
-        "gd": 25,
+      "AZ Alkmaar": {
+        "pts": 30,
+        "gd": 12,
+        "played": 17
+      },
+      "ADO Den Haag": {
+        "pts": 10,
+        "gd": -16,
         "played": 16
+      },
+      "Go Ahead Eagles": {
+        "pts": 21,
+        "gd": -10,
+        "played": 17
+      },
+      "Willem II": {
+        "pts": 8,
+        "gd": -31,
+        "played": 17
+      },
+      "Nijmegen": {
+        "pts": 23,
+        "gd": 2,
+        "played": 17
+      },
+      "Telstar": {
+        "pts": 14,
+        "gd": -11,
+        "played": 17
+      },
+      "PSV": {
+        "pts": 41,
+        "gd": 37,
+        "played": 17
+      },
+      "Fortuna Sittard": {
+        "pts": 24,
+        "gd": -2,
+        "played": 17
+      },
+      "Groningen": {
+        "pts": 23,
+        "gd": 1,
+        "played": 17
+      },
+      "Utrecht": {
+        "pts": 19,
+        "gd": -16,
+        "played": 17
+      },
+      "Heerenveen": {
+        "pts": 34,
+        "gd": 15,
+        "played": 17
+      },
+      "Twente": {
+        "pts": 33,
+        "gd": 22,
+        "played": 16
+      },
+      "Sparta Rotterdam": {
+        "pts": 16,
+        "gd": -14,
+        "played": 16
+      },
+      "Feyenoord": {
+        "pts": 26,
+        "gd": 13,
+        "played": 17
+      },
+      "Zwolle": {
+        "pts": 17,
+        "gd": -12,
+        "played": 17
+      },
+      "Ajax": {
+        "pts": 36,
+        "gd": 25,
+        "played": 17
       }
     }
   },
@@ -963,124 +968,124 @@
     "season": "2026/27",
     "table": {
       "Barnsley": {
-        "pts": 10,
-        "gd": -17,
-        "played": 17
+        "pts": 12,
+        "gd": -18,
+        "played": 20
       },
       "Bromley": {
-        "pts": 14,
-        "gd": -22,
-        "played": 17
+        "pts": 15,
+        "gd": -23,
+        "played": 19
       },
       "Blackpool": {
         "pts": 14,
-        "gd": -8,
-        "played": 17
+        "gd": -11,
+        "played": 19
       },
       "Wycombe Wanderers": {
-        "pts": 21,
+        "pts": 24,
         "gd": -3,
-        "played": 17
+        "played": 19
       },
       "Bradford": {
-        "pts": 28,
-        "gd": 5,
-        "played": 17
+        "pts": 34,
+        "gd": 7,
+        "played": 19
       },
       "Peterborough United": {
-        "pts": 14,
-        "gd": -12,
-        "played": 17
+        "pts": 16,
+        "gd": -15,
+        "played": 20
       },
       "Burton": {
-        "pts": 21,
-        "gd": -5,
-        "played": 18
+        "pts": 24,
+        "gd": -7,
+        "played": 20
       },
       "Stevenage": {
-        "pts": 21,
-        "gd": 4,
-        "played": 16
-      },
-      "Cambridge": {
-        "pts": 27,
-        "gd": 1,
-        "played": 17
-      },
-      "Wigan Athletic": {
-        "pts": 19,
-        "gd": -9,
+        "pts": 22,
+        "gd": 3,
         "played": 18
       },
+      "Cambridge": {
+        "pts": 30,
+        "gd": -1,
+        "played": 19
+      },
+      "Wigan Athletic": {
+        "pts": 23,
+        "gd": -7,
+        "played": 20
+      },
       "Huddersfield Town": {
-        "pts": 35,
-        "gd": 17,
-        "played": 17
+        "pts": 41,
+        "gd": 19,
+        "played": 19
       },
       "Wimbledon": {
         "pts": 20,
-        "gd": -12,
-        "played": 17
+        "gd": -14,
+        "played": 19
       },
       "Leyton Orient": {
         "pts": 26,
-        "gd": 10,
-        "played": 16
-      },
-      "Sheffield Wednesday": {
-        "pts": 27,
         "gd": 8,
         "played": 18
       },
+      "Sheffield Wednesday": {
+        "pts": 28,
+        "gd": 6,
+        "played": 20
+      },
       "Mansfield Town": {
-        "pts": 20,
-        "gd": -1,
-        "played": 16
+        "pts": 21,
+        "gd": -2,
+        "played": 18
       },
       "Doncaster": {
-        "pts": 16,
-        "gd": -8,
-        "played": 16
+        "pts": 23,
+        "gd": -6,
+        "played": 19
       },
       "Notts County": {
-        "pts": 16,
-        "gd": -2,
-        "played": 15
+        "pts": 25,
+        "gd": 3,
+        "played": 18
       },
       "Leicester City": {
-        "pts": 26,
-        "gd": 2,
-        "played": 17
+        "pts": 29,
+        "gd": 3,
+        "played": 19
       },
       "Oxford United": {
-        "pts": 34,
-        "gd": 13,
-        "played": 17
+        "pts": 40,
+        "gd": 15,
+        "played": 20
       },
       "MK Dons": {
-        "pts": 24,
-        "gd": 6,
-        "played": 17
+        "pts": 28,
+        "gd": 7,
+        "played": 20
       },
       "Plymouth Argyle": {
-        "pts": 25,
-        "gd": -3,
-        "played": 18
+        "pts": 26,
+        "gd": -4,
+        "played": 20
       },
       "Stockport County": {
-        "pts": 35,
-        "gd": 18,
-        "played": 18
+        "pts": 39,
+        "gd": 20,
+        "played": 20
       },
       "Reading": {
-        "pts": 25,
-        "gd": 9,
-        "played": 18
+        "pts": 31,
+        "gd": 13,
+        "played": 20
       },
       "Luton Town": {
-        "pts": 31,
-        "gd": 9,
-        "played": 17
+        "pts": 32,
+        "gd": 7,
+        "played": 19
       }
     }
   },
@@ -1088,99 +1093,99 @@
     "season": "2026/27",
     "table": {
       "Accrington": {
-        "pts": 21,
-        "gd": 0,
-        "played": 19
+        "pts": 27,
+        "gd": 4,
+        "played": 21
       },
       "Colchester": {
-        "pts": 18,
-        "gd": -6,
-        "played": 17
+        "pts": 21,
+        "gd": -7,
+        "played": 20
       },
       "Barnet": {
-        "pts": 36,
-        "gd": 14,
-        "played": 18
+        "pts": 40,
+        "gd": 15,
+        "played": 20
       },
       "Salford": {
-        "pts": 36,
-        "gd": 9,
-        "played": 19
+        "pts": 40,
+        "gd": 10,
+        "played": 21
       },
       "Cheltenham": {
-        "pts": 24,
-        "gd": -5,
-        "played": 18
+        "pts": 27,
+        "gd": -4,
+        "played": 20
       },
       "Rotherham United": {
         "pts": 16,
-        "gd": -5,
-        "played": 17
+        "gd": -9,
+        "played": 19
       },
       "Chesterfield": {
-        "pts": 31,
-        "gd": 10,
-        "played": 19
+        "pts": 34,
+        "gd": 9,
+        "played": 21
       },
       "Fleetwood Town": {
-        "pts": 24,
-        "gd": 1,
-        "played": 18
+        "pts": 30,
+        "gd": 4,
+        "played": 20
       },
       "Crawley Town": {
-        "pts": 17,
-        "gd": -11,
-        "played": 18
+        "pts": 18,
+        "gd": -14,
+        "played": 20
       },
       "Crewe": {
-        "pts": 28,
-        "gd": 1,
-        "played": 19
+        "pts": 29,
+        "gd": -1,
+        "played": 21
       },
       "Gillingham": {
-        "pts": 28,
-        "gd": 1,
-        "played": 19
+        "pts": 31,
+        "gd": 0,
+        "played": 21
       },
       "Walsall": {
-        "pts": 30,
-        "gd": 12,
-        "played": 18
+        "pts": 33,
+        "gd": 13,
+        "played": 20
       },
       "Grimsby": {
-        "pts": 30,
-        "gd": 10,
-        "played": 19
+        "pts": 31,
+        "gd": 9,
+        "played": 21
       },
       "Exeter": {
-        "pts": 24,
-        "gd": 1,
-        "played": 19
+        "pts": 28,
+        "gd": 2,
+        "played": 21
       },
       "Newport County": {
-        "pts": 23,
+        "pts": 25,
         "gd": 3,
-        "played": 19
+        "played": 21
       },
       "Rochdale": {
-        "pts": 21,
+        "pts": 24,
         "gd": -11,
-        "played": 19
+        "played": 21
       },
       "Northampton": {
-        "pts": 20,
-        "gd": -4,
-        "played": 19
+        "pts": 21,
+        "gd": -5,
+        "played": 21
       },
       "Swindon": {
-        "pts": 22,
-        "gd": -8,
-        "played": 19
+        "pts": 23,
+        "gd": -10,
+        "played": 21
       },
       "Oldham": {
-        "pts": 20,
-        "gd": -8,
-        "played": 19
+        "pts": 24,
+        "gd": -6,
+        "played": 21
       },
       "Portsmouth": {
         "pts": 25,
@@ -1188,29 +1193,29 @@
         "played": 17
       },
       "Port Vale": {
-        "pts": 25,
-        "gd": 1,
-        "played": 17
+        "pts": 31,
+        "gd": 3,
+        "played": 20
       },
       "Tranmere": {
-        "pts": 29,
-        "gd": 5,
-        "played": 19
+        "pts": 33,
+        "gd": 7,
+        "played": 21
       },
       "Shrewsbury Town": {
-        "pts": 21,
+        "pts": 24,
         "gd": -12,
-        "played": 18
+        "played": 20
       },
       "York": {
-        "pts": 30,
-        "gd": 8,
-        "played": 19
+        "pts": 33,
+        "gd": 9,
+        "played": 21
       },
       "Bristol Rvs": {
         "pts": 20,
-        "gd": -7,
-        "played": 18
+        "gd": -10,
+        "played": 20
       }
     }
   },
@@ -1218,64 +1223,64 @@
     "season": "2026/27",
     "table": {
       "Dundee United": {
-        "pts": 30,
-        "gd": -1,
-        "played": 19
+        "pts": 33,
+        "gd": -4,
+        "played": 22
       },
       "Rangers": {
-        "pts": 42,
-        "gd": 19,
-        "played": 17
+        "pts": 45,
+        "gd": 22,
+        "played": 18
       },
       "Aberdeen": {
-        "pts": 17,
-        "gd": -7,
-        "played": 17
+        "pts": 18,
+        "gd": -10,
+        "played": 19
       },
       "Heart of Midlothian": {
-        "pts": 32,
+        "pts": 35,
         "gd": 22,
-        "played": 16
+        "played": 18
       },
       "Falkirk": {
-        "pts": 25,
+        "pts": 27,
         "gd": 4,
-        "played": 18
+        "played": 20
       },
       "St Mirren": {
-        "pts": 17,
-        "gd": -18,
-        "played": 17
+        "pts": 21,
+        "gd": -16,
+        "played": 19
       },
       "Hibernian": {
-        "pts": 17,
+        "pts": 18,
         "gd": -8,
-        "played": 17
+        "played": 18
       },
       "Motherwell": {
-        "pts": 17,
-        "gd": -6,
-        "played": 18
+        "pts": 20,
+        "gd": -7,
+        "played": 20
       },
       "St Johnstone": {
-        "pts": 21,
+        "pts": 22,
         "gd": -6,
-        "played": 18
+        "played": 19
       },
       "Kilmarnock": {
-        "pts": 15,
-        "gd": -15,
-        "played": 17
+        "pts": 18,
+        "gd": -14,
+        "played": 19
       },
       "Celtic": {
-        "pts": 40,
-        "gd": 25,
-        "played": 17
+        "pts": 43,
+        "gd": 28,
+        "played": 18
       },
       "Dundee": {
         "pts": 20,
-        "gd": -9,
-        "played": 17
+        "gd": -11,
+        "played": 18
       }
     }
   },
@@ -1293,9 +1298,9 @@
         "played": 14
       },
       "Estrela": {
-        "pts": 14,
+        "pts": 15,
         "gd": -5,
-        "played": 14
+        "played": 15
       },
       "Sporting CP": {
         "pts": 30,
@@ -1303,29 +1308,29 @@
         "played": 14
       },
       "Maritimo": {
-        "pts": 8,
+        "pts": 9,
         "gd": -15,
-        "played": 13
+        "played": 14
       },
       "Casa Pia": {
-        "pts": 10,
+        "pts": 11,
         "gd": -15,
-        "played": 14
+        "played": 15
       },
       "Vitoria Guimaraes": {
-        "pts": 14,
+        "pts": 15,
         "gd": 0,
-        "played": 14
+        "played": 15
       },
       "Arouca": {
-        "pts": 22,
+        "pts": 23,
         "gd": 4,
-        "played": 14
+        "played": 15
       },
       "Benfica": {
-        "pts": 34,
-        "gd": 28,
-        "played": 13
+        "pts": 37,
+        "gd": 29,
+        "played": 14
       },
       "Acad\u00e9mico de Viseu": {
         "pts": 21,
@@ -1339,13 +1344,13 @@
       },
       "Alverca": {
         "pts": 18,
-        "gd": 1,
-        "played": 14
+        "gd": 0,
+        "played": 15
       },
       "Gil Vicente": {
-        "pts": 21,
-        "gd": 0,
-        "played": 14
+        "pts": 24,
+        "gd": 1,
+        "played": 15
       },
       "Rio Ave": {
         "pts": 12,
@@ -1353,24 +1358,24 @@
         "played": 14
       },
       "Moreirense": {
-        "pts": 15,
+        "pts": 16,
         "gd": -9,
-        "played": 14
+        "played": 15
       },
       "Braga": {
         "pts": 21,
-        "gd": 3,
-        "played": 13
+        "gd": 2,
+        "played": 14
       },
       "Santa Clara": {
-        "pts": 25,
+        "pts": 26,
         "gd": 8,
-        "played": 14
+        "played": 15
       },
       "Nacional": {
-        "pts": 16,
+        "pts": 17,
         "gd": -10,
-        "played": 14
+        "played": 15
       }
     }
   },
@@ -1473,69 +1478,69 @@
     "season": "2026/27",
     "table": {
       "Arsenal": {
-        "pts": 34,
-        "gd": 13,
-        "played": 15
+        "pts": 37,
+        "gd": 14,
+        "played": 16
       },
       "Coventry City": {
-        "pts": 15,
+        "pts": 16,
         "gd": -17,
-        "played": 15
+        "played": 16
       },
       "Brentford": {
         "pts": 25,
-        "gd": 15,
-        "played": 15
+        "gd": 12,
+        "played": 16
       },
       "Tottenham Hotspur": {
         "pts": 20,
-        "gd": 3,
-        "played": 14
+        "gd": 0,
+        "played": 16
       },
       "Everton": {
         "pts": 18,
-        "gd": -4,
-        "played": 15
+        "gd": -5,
+        "played": 16
       },
       "Crystal Palace": {
-        "pts": 11,
+        "pts": 12,
         "gd": -16,
-        "played": 15
+        "played": 16
       },
       "Hull City": {
-        "pts": 21,
-        "gd": 5,
-        "played": 14
+        "pts": 24,
+        "gd": 6,
+        "played": 16
       },
       "Manchester United": {
         "pts": 11,
-        "gd": -13,
-        "played": 15
+        "gd": -14,
+        "played": 16
       },
       "Ipswich Town": {
         "pts": 12,
-        "gd": -13,
-        "played": 15
+        "gd": -17,
+        "played": 16
       },
       "Sunderland": {
-        "pts": 13,
+        "pts": 14,
         "gd": -11,
-        "played": 15
+        "played": 16
       },
       "Nottingham Forest": {
-        "pts": 15,
-        "gd": -5,
-        "played": 15
+        "pts": 18,
+        "gd": -4,
+        "played": 16
       },
       "Leeds United": {
-        "pts": 24,
-        "gd": 7,
-        "played": 15
+        "pts": 27,
+        "gd": 10,
+        "played": 16
       },
       "Brighton & Hove Albion": {
-        "pts": 27,
-        "gd": 17,
-        "played": 15
+        "pts": 30,
+        "gd": 21,
+        "played": 16
       },
       "Aston Villa": {
         "pts": 22,
@@ -1543,29 +1548,29 @@
         "played": 15
       },
       "Manchester City": {
-        "pts": 28,
-        "gd": 10,
-        "played": 15
+        "pts": 31,
+        "gd": 11,
+        "played": 16
       },
       "Bournemouth": {
-        "pts": 22,
+        "pts": 23,
         "gd": 0,
-        "played": 15
+        "played": 16
       },
       "Newcastle United": {
-        "pts": 22,
-        "gd": 1,
-        "played": 15
+        "pts": 25,
+        "gd": 4,
+        "played": 16
       },
       "Liverpool": {
-        "pts": 26,
-        "gd": 6,
-        "played": 15
+        "pts": 29,
+        "gd": 7,
+        "played": 16
       },
       "Fulham": {
         "pts": 13,
-        "gd": -5,
-        "played": 15
+        "gd": -8,
+        "played": 16
       },
       "Chelsea": {
         "pts": 23,
@@ -1578,64 +1583,64 @@
     "season": "2026/27",
     "table": {
       "Deportivo Alaves": {
-        "pts": 21,
-        "gd": 1,
-        "played": 16
+        "pts": 24,
+        "gd": 3,
+        "played": 17
       },
       "Getafe": {
-        "pts": 13,
-        "gd": -18,
-        "played": 16
-      },
-      "Sevilla": {
-        "pts": 26,
-        "gd": 5,
-        "played": 16
-      },
-      "Rayo Vallecano": {
-        "pts": 18,
+        "pts": 16,
         "gd": -17,
         "played": 17
       },
+      "Sevilla": {
+        "pts": 29,
+        "gd": 9,
+        "played": 17
+      },
+      "Rayo Vallecano": {
+        "pts": 21,
+        "gd": -16,
+        "played": 18
+      },
       "Espanyol": {
-        "pts": 17,
-        "gd": 0,
-        "played": 15
+        "pts": 21,
+        "gd": 2,
+        "played": 17
       },
       "Levante": {
         "pts": 13,
-        "gd": -8,
-        "played": 16
+        "gd": -9,
+        "played": 17
       },
       "Real Racing Club de Santander": {
         "pts": 21,
-        "gd": -11,
-        "played": 16
+        "gd": -15,
+        "played": 17
       },
       "Villarreal": {
-        "pts": 24,
-        "gd": 6,
-        "played": 16
+        "pts": 27,
+        "gd": 8,
+        "played": 17
       },
       "Deportivo La Coruna": {
         "pts": 19,
-        "gd": -4,
-        "played": 16
+        "gd": -7,
+        "played": 17
       },
       "Elche": {
         "pts": 12,
-        "gd": -9,
-        "played": 16
+        "gd": -11,
+        "played": 17
       },
       "Atletico Madrid": {
-        "pts": 35,
-        "gd": 15,
-        "played": 17
+        "pts": 38,
+        "gd": 17,
+        "played": 18
       },
       "Malaga": {
         "pts": 5,
-        "gd": -27,
-        "played": 16
+        "gd": -28,
+        "played": 17
       },
       "Real Betis": {
         "pts": 31,
@@ -1644,8 +1649,8 @@
       },
       "Real Sociedad": {
         "pts": 25,
-        "gd": -6,
-        "played": 17
+        "gd": -9,
+        "played": 18
       },
       "Athletic Club": {
         "pts": 27,
@@ -1653,29 +1658,29 @@
         "played": 17
       },
       "Real Madrid": {
-        "pts": 40,
-        "gd": 30,
-        "played": 17
+        "pts": 43,
+        "gd": 33,
+        "played": 18
       },
       "Valencia": {
         "pts": 17,
-        "gd": -8,
-        "played": 16
+        "gd": -10,
+        "played": 17
       },
       "Celta Vigo": {
-        "pts": 13,
-        "gd": -5,
-        "played": 15
+        "pts": 14,
+        "gd": -7,
+        "played": 17
       },
       "Barcelona": {
-        "pts": 48,
-        "gd": 50,
-        "played": 17
+        "pts": 51,
+        "gd": 53,
+        "played": 18
       },
       "Osasuna": {
         "pts": 19,
-        "gd": -13,
-        "played": 16
+        "gd": -15,
+        "played": 17
       }
     }
   },
@@ -1683,119 +1688,119 @@
     "season": "2026/27",
     "table": {
       "Sociedad B": {
-        "pts": 16,
+        "pts": 17,
         "gd": -11,
-        "played": 18
+        "played": 19
       },
       "Castellon": {
-        "pts": 43,
-        "gd": 28,
-        "played": 18
+        "pts": 46,
+        "gd": 29,
+        "played": 19
       },
       "Andorra": {
-        "pts": 17,
-        "gd": -9,
-        "played": 17
+        "pts": 23,
+        "gd": -7,
+        "played": 19
       },
       "Ceuta": {
-        "pts": 6,
-        "gd": -25,
-        "played": 17
+        "pts": 7,
+        "gd": -27,
+        "played": 19
       },
       "Cadiz": {
-        "pts": 14,
-        "gd": -2,
-        "played": 17
+        "pts": 15,
+        "gd": -3,
+        "played": 19
       },
       "Celta B": {
-        "pts": 15,
+        "pts": 16,
         "gd": -8,
-        "played": 17
+        "played": 18
       },
       "Mallorca": {
-        "pts": 31,
+        "pts": 32,
         "gd": 9,
-        "played": 18
+        "played": 19
       },
       "Valladolid": {
-        "pts": 22,
-        "gd": 1,
-        "played": 17
+        "pts": 28,
+        "gd": 4,
+        "played": 19
       },
       "Oviedo": {
-        "pts": 25,
+        "pts": 26,
         "gd": -1,
-        "played": 18
+        "played": 19
       },
       "Granada": {
-        "pts": 32,
-        "gd": 7,
-        "played": 18
+        "pts": 33,
+        "gd": 6,
+        "played": 20
       },
       "Burgos": {
-        "pts": 30,
-        "gd": 1,
-        "played": 18
+        "pts": 33,
+        "gd": 3,
+        "played": 19
       },
       "Cordoba": {
-        "pts": 29,
+        "pts": 30,
         "gd": 5,
-        "played": 18
+        "played": 19
       },
       "Eibar": {
-        "pts": 28,
-        "gd": 7,
-        "played": 17
+        "pts": 32,
+        "gd": 9,
+        "played": 19
       },
       "Tenerife": {
-        "pts": 23,
-        "gd": -2,
-        "played": 17
+        "pts": 24,
+        "gd": -3,
+        "played": 19
       },
       "Girona": {
-        "pts": 30,
-        "gd": 13,
-        "played": 17
+        "pts": 31,
+        "gd": 11,
+        "played": 19
       },
       "Leganes": {
-        "pts": 19,
-        "gd": -10,
-        "played": 17
+        "pts": 20,
+        "gd": -13,
+        "played": 19
       },
       "Las Palmas": {
-        "pts": 27,
-        "gd": -1,
-        "played": 18
+        "pts": 28,
+        "gd": -2,
+        "played": 20
       },
       "Albacete": {
-        "pts": 18,
+        "pts": 19,
         "gd": -7,
-        "played": 18
+        "played": 19
       },
       "Almeria": {
         "pts": 39,
-        "gd": 15,
-        "played": 18
+        "gd": 13,
+        "played": 19
       },
       "Eldense": {
         "pts": 21,
-        "gd": -5,
-        "played": 17
+        "gd": -6,
+        "played": 18
       },
       "Sp Gijon": {
-        "pts": 24,
+        "pts": 25,
         "gd": -4,
-        "played": 17
+        "played": 18
       },
       "Sabadell": {
-        "pts": 21,
-        "gd": -1,
-        "played": 17
+        "pts": 25,
+        "gd": 0,
+        "played": 19
       },
       "Sporting de Gij\u00f3n": {
-        "pts": 1,
-        "gd": 0,
-        "played": 1
+        "pts": 4,
+        "gd": 3,
+        "played": 2
       },
       "Celta Fortuna": {
         "pts": 1,
@@ -1808,104 +1813,104 @@
     "season": "2026/27",
     "table": {
       "AC Milan": {
-        "pts": 59,
+        "pts": 60,
         "gd": 33,
-        "played": 24
+        "played": 25
       },
       "Monza": {
-        "pts": 13,
-        "gd": -10,
-        "played": 15
+        "pts": 19,
+        "gd": -8,
+        "played": 17
       },
       "Genoa": {
         "pts": 17,
-        "gd": -11,
-        "played": 15
+        "gd": -16,
+        "played": 17
       },
       "Napoli": {
-        "pts": 20,
+        "pts": 21,
         "gd": 3,
-        "played": 16
+        "played": 17
       },
       "Inter Milan": {
-        "pts": 34,
-        "gd": 19,
-        "played": 15
+        "pts": 37,
+        "gd": 23,
+        "played": 16
       },
       "Parma": {
         "pts": 11,
-        "gd": -18,
-        "played": 16
+        "gd": -21,
+        "played": 17
       },
       "Cagliari": {
         "pts": 17,
-        "gd": -11,
-        "played": 16
+        "gd": -12,
+        "played": 17
       },
       "Udinese": {
-        "pts": 9,
-        "gd": -19,
-        "played": 16
+        "pts": 12,
+        "gd": -17,
+        "played": 17
       },
       "Como": {
-        "pts": 32,
+        "pts": 33,
         "gd": 12,
-        "played": 15
-      },
-      "Atalanta": {
-        "pts": 19,
-        "gd": -2,
-        "played": 14
-      },
-      "Sassuolo": {
-        "pts": 12,
-        "gd": -15,
-        "played": 15
-      },
-      "Frosinone": {
-        "pts": 27,
-        "gd": 9,
-        "played": 15
-      },
-      "Juventus": {
-        "pts": 24,
-        "gd": 8,
-        "played": 14
-      },
-      "Torino": {
-        "pts": 16,
-        "gd": -4,
-        "played": 15
-      },
-      "Venezia": {
-        "pts": 11,
-        "gd": -16,
-        "played": 15
-      },
-      "Lecce": {
-        "pts": 13,
-        "gd": -14,
-        "played": 15
-      },
-      "AS Roma": {
-        "pts": 34,
-        "gd": 27,
         "played": 16
       },
-      "Fiorentina": {
-        "pts": 12,
+      "Atalanta": {
+        "pts": 23,
+        "gd": 1,
+        "played": 16
+      },
+      "Sassuolo": {
+        "pts": 15,
         "gd": -12,
         "played": 16
       },
-      "Bologna": {
-        "pts": 22,
-        "gd": 0,
+      "Frosinone": {
+        "pts": 27,
+        "gd": 5,
         "played": 16
       },
+      "Juventus": {
+        "pts": 27,
+        "gd": 10,
+        "played": 16
+      },
+      "Torino": {
+        "pts": 19,
+        "gd": -3,
+        "played": 16
+      },
+      "Venezia": {
+        "pts": 11,
+        "gd": -17,
+        "played": 16
+      },
+      "Lecce": {
+        "pts": 13,
+        "gd": -18,
+        "played": 16
+      },
+      "AS Roma": {
+        "pts": 34,
+        "gd": 24,
+        "played": 17
+      },
+      "Fiorentina": {
+        "pts": 12,
+        "gd": -14,
+        "played": 17
+      },
+      "Bologna": {
+        "pts": 25,
+        "gd": 2,
+        "played": 17
+      },
       "Lazio": {
-        "pts": 39,
-        "gd": 21,
-        "played": 15
+        "pts": 42,
+        "gd": 25,
+        "played": 16
       }
     }
   },
@@ -1913,94 +1918,94 @@
     "season": "2026/27",
     "table": {
       "Bayern Munchen": {
-        "pts": 26,
-        "gd": 19,
-        "played": 13
+        "pts": 29,
+        "gd": 21,
+        "played": 14
       },
       "VfB Stuttgart": {
         "pts": 17,
-        "gd": -2,
-        "played": 13
+        "gd": -3,
+        "played": 14
       },
       "07 Elversberg": {
-        "pts": 19,
+        "pts": 20,
         "gd": -1,
-        "played": 13
+        "played": 14
       },
       "Bayer Leverkusen": {
-        "pts": 28,
-        "gd": 13,
-        "played": 13
+        "pts": 31,
+        "gd": 16,
+        "played": 14
       },
       "1. FC Koln": {
-        "pts": 16,
+        "pts": 17,
         "gd": 2,
-        "played": 13
+        "played": 14
       },
       "1899 Hoffenheim": {
-        "pts": 16,
-        "gd": -4,
-        "played": 13
+        "pts": 19,
+        "gd": 0,
+        "played": 14
       },
       "Borussia Dortmund": {
         "pts": 30,
-        "gd": 12,
-        "played": 13
+        "gd": 10,
+        "played": 14
       },
       "Hamburg": {
-        "pts": 16,
+        "pts": 17,
         "gd": -15,
-        "played": 13
+        "played": 14
       },
       "Mainz 05": {
-        "pts": 16,
+        "pts": 17,
         "gd": -3,
-        "played": 13
+        "played": 14
       },
       "Paderborn": {
         "pts": 13,
-        "gd": -4,
-        "played": 13
+        "gd": -5,
+        "played": 14
       },
       "RB Leipzig": {
-        "pts": 22,
-        "gd": 13,
-        "played": 13
+        "pts": 25,
+        "gd": 15,
+        "played": 14
       },
       "Borussia Monchengladbach": {
         "pts": 6,
-        "gd": -16,
-        "played": 13
+        "gd": -17,
+        "played": 14
       },
       "Union Berlin": {
         "pts": 7,
-        "gd": -21,
-        "played": 13
+        "gd": -25,
+        "played": 14
       },
       "Eintracht Frankfurt": {
         "pts": 20,
-        "gd": -3,
-        "played": 13
+        "gd": -6,
+        "played": 14
       },
       "FC Augsburg": {
-        "pts": 18,
-        "gd": 6,
-        "played": 13
+        "pts": 21,
+        "gd": 7,
+        "played": 14
       },
       "Schalke 04": {
-        "pts": 10,
-        "gd": -12,
-        "played": 13
+        "pts": 13,
+        "gd": -11,
+        "played": 14
       },
       "SC Freiburg": {
-        "pts": 27,
-        "gd": 14,
-        "played": 13
+        "pts": 30,
+        "gd": 15,
+        "played": 14
       },
       "Werder Bremen": {
         "pts": 19,
-        "gd": 2,
-        "played": 13
+        "gd": 0,
+        "played": 14
       }
     }
   },
@@ -2009,103 +2014,103 @@
     "table": {
       "Vicenza": {
         "pts": 12,
-        "gd": -15,
-        "played": 17
+        "gd": -16,
+        "played": 18
       },
       "Catanzaro": {
-        "pts": 19,
+        "pts": 20,
         "gd": -6,
-        "played": 17
+        "played": 18
       },
       "Avellino": {
-        "pts": 26,
+        "pts": 27,
         "gd": 8,
-        "played": 17
+        "played": 18
       },
       "Arezzo": {
-        "pts": 18,
-        "gd": -15,
-        "played": 16
+        "pts": 22,
+        "gd": -14,
+        "played": 18
       },
       "Benevento": {
-        "pts": 22,
-        "gd": 5,
-        "played": 16
+        "pts": 26,
+        "gd": 8,
+        "played": 18
       },
       "Modena": {
-        "pts": 36,
-        "gd": 18,
-        "played": 17
+        "pts": 39,
+        "gd": 20,
+        "played": 18
       },
       "Carrarese": {
-        "pts": 25,
+        "pts": 27,
         "gd": 3,
-        "played": 16
+        "played": 18
       },
       "Mantova": {
-        "pts": 29,
-        "gd": 9,
-        "played": 16
+        "pts": 33,
+        "gd": 10,
+        "played": 18
       },
       "Empoli": {
-        "pts": 11,
-        "gd": -16,
-        "played": 17
+        "pts": 14,
+        "gd": -14,
+        "played": 18
       },
       "Cremonese": {
-        "pts": 20,
+        "pts": 22,
         "gd": 1,
-        "played": 16
+        "played": 18
       },
       "Sudtirol": {
-        "pts": 22,
-        "gd": -1,
-        "played": 16
+        "pts": 28,
+        "gd": 1,
+        "played": 18
       },
       "Virtus Entella": {
         "pts": 14,
-        "gd": -7,
-        "played": 16
+        "gd": -13,
+        "played": 18
       },
       "Cesena": {
         "pts": 22,
-        "gd": 1,
-        "played": 16
+        "gd": -2,
+        "played": 18
       },
       "Sampdoria": {
         "pts": 23,
-        "gd": -5,
-        "played": 17
+        "gd": -7,
+        "played": 18
       },
       "Hellas Verona": {
-        "pts": 21,
-        "gd": 4,
-        "played": 16
+        "pts": 22,
+        "gd": 3,
+        "played": 18
       },
       "Ascoli": {
-        "pts": 26,
-        "gd": 8,
-        "played": 16
+        "pts": 27,
+        "gd": 6,
+        "played": 18
       },
       "Palermo": {
-        "pts": 35,
-        "gd": 16,
-        "played": 16
+        "pts": 41,
+        "gd": 22,
+        "played": 18
       },
       "Juve Stabia": {
-        "pts": 20,
+        "pts": 23,
         "gd": -4,
-        "played": 16
+        "played": 18
       },
       "Pisa": {
-        "pts": 23,
-        "gd": 3,
-        "played": 16
+        "pts": 24,
+        "gd": 0,
+        "played": 18
       },
       "Padova": {
-        "pts": 17,
-        "gd": -7,
-        "played": 16
+        "pts": 20,
+        "gd": -6,
+        "played": 18
       }
     }
   },
@@ -2113,9 +2118,9 @@
     "season": "2026/27",
     "table": {
       "Golden Arrows": {
-        "pts": 11,
-        "gd": 4,
-        "played": 7
+        "pts": 17,
+        "gd": 7,
+        "played": 9
       },
       "Chippa United": {
         "pts": 8,
@@ -2124,13 +2129,13 @@
       },
       "Kruger United": {
         "pts": 4,
-        "gd": -16,
-        "played": 9
+        "gd": -17,
+        "played": 10
       },
       "Kaizer Chiefs": {
-        "pts": 17,
+        "pts": 18,
         "gd": 6,
-        "played": 9
+        "played": 10
       },
       "Orlando Pirates": {
         "pts": 31,
@@ -2138,14 +2143,14 @@
         "played": 11
       },
       "Milford": {
-        "pts": 12,
-        "gd": 1,
-        "played": 9
+        "pts": 15,
+        "gd": 2,
+        "played": 10
       },
       "Sekhukhune United": {
         "pts": 11,
-        "gd": -3,
-        "played": 8
+        "gd": -5,
+        "played": 9
       },
       "Durban City": {
         "pts": 8,
@@ -2158,29 +2163,29 @@
         "played": 9
       },
       "AmaZulu": {
-        "pts": 19,
-        "gd": 4,
-        "played": 8
+        "pts": 22,
+        "gd": 5,
+        "played": 9
       },
       "Richards Bay": {
-        "pts": 3,
-        "gd": -10,
-        "played": 8
+        "pts": 6,
+        "gd": -8,
+        "played": 9
       },
       "Polokwane City": {
         "pts": 7,
-        "gd": -3,
-        "played": 8
+        "gd": -4,
+        "played": 9
       },
       "Siwelele": {
         "pts": 3,
-        "gd": -4,
-        "played": 6
+        "gd": -6,
+        "played": 7
       },
       "TS Galaxy": {
         "pts": 6,
-        "gd": -5,
-        "played": 8
+        "gd": -6,
+        "played": 9
       },
       "Mamelodi Sundowns": {
         "pts": 20,
@@ -2188,9 +2193,9 @@
         "played": 8
       },
       "Marumo Gallants": {
-        "pts": 5,
+        "pts": 6,
         "gd": -7,
-        "played": 8
+        "played": 9
       }
     }
   }

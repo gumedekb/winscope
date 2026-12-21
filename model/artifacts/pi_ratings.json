@@ -68,8 +68,8 @@
     "away": -0.3372
   },
   "New England Revolution": {
-    "home": 0.1925,
-    "away": -0.2078
+    "home": 0.2521,
+    "away": -0.1589
   },
   "New York Red Bulls": {
     "home": 0.04,
@@ -104,8 +104,8 @@
     "away": -0.6518
   },
   "Vancouver Whitecaps": {
-    "home": 1.0369,
-    "away": 0.5729
+    "home": 1.0229,
+    "away": 0.5632
   },
   "Montreal": {
     "home": -0.4992,
@@ -144,8 +144,8 @@
     "away": 0.5531
   },
   "Bodo/Glimt": {
-    "home": 1.5925,
-    "away": 1.3073
+    "home": 1.551,
+    "away": 1.2782
   },
   "Sogndal": {
     "home": -0.1098,
@@ -160,8 +160,8 @@
     "away": 0.3554
   },
   "Sarpsborg 08": {
-    "home": 0.0964,
-    "away": -0.1433
+    "home": 0.1249,
+    "away": -0.1026
   },
   "Haugesund": {
     "home": -0.6078,
@@ -188,8 +188,8 @@
     "away": -0.3029
   },
   "Viking": {
-    "home": 1.5003,
-    "away": 1.094
+    "home": 1.524,
+    "away": 1.1106
   },
   "Odense": {
     "home": 0.2092,
@@ -248,52 +248,52 @@
     "away": -0.1296
   },
   "Lugano": {
-    "home": 0.8653,
-    "away": 0.6541
+    "home": 0.8439,
+    "away": 0.6235
   },
   "Luzern": {
-    "home": 0.3087,
-    "away": 0.0781
+    "home": 0.3297,
+    "away": 0.0726
   },
   "St. Gallen": {
-    "home": 0.5502,
-    "away": 0.2774
+    "home": 0.5429,
+    "away": 0.2669
   },
   "Young Boys": {
-    "home": 1.1148,
-    "away": 0.4689
+    "home": 1.1904,
+    "away": 0.5367
   },
   "Basel": {
     "home": 0.2811,
     "away": 0.0582
   },
   "Sion": {
-    "home": 0.5044,
-    "away": 0.3967
+    "home": 0.5239,
+    "away": 0.4245
   },
   "Grasshoppers": {
-    "home": -0.3293,
-    "away": -0.5798
+    "home": -0.2898,
+    "away": -0.5521
   },
   "Lausanne": {
-    "home": -0.2391,
-    "away": -0.3643
+    "home": -0.2784,
+    "away": -0.4205
   },
   "Thun": {
-    "home": 0.2343,
-    "away": 0.1518
+    "home": 0.2065,
+    "away": 0.1323
   },
   "Vaduz": {
-    "home": -0.344,
-    "away": -0.359
+    "home": -0.3134,
+    "away": -0.3376
   },
   "Mechelen": {
-    "home": 0.1041,
-    "away": -0.2767
+    "home": 0.0545,
+    "away": -0.3047
   },
   "Club Brugge": {
-    "home": 1.4239,
-    "away": 1.1763
+    "home": 1.393,
+    "away": 1.1547
   },
   "Ajaccio GFCO": {
     "home": -0.3635,
@@ -348,8 +348,8 @@
     "away": 0.0331
   },
   "Sochaux": {
-    "home": -0.0811,
-    "away": -0.2198
+    "home": -0.0802,
+    "away": -0.2192
   },
   "Valenciennes": {
     "home": -0.5179,
@@ -360,8 +360,8 @@
     "away": -0.4955
   },
   "Charleroi": {
-    "home": 0.6357,
-    "away": 0.4394
+    "home": 0.5603,
+    "away": 0.3569
   },
   "Waasland-Beveren": {
     "home": -0.6696,
@@ -372,56 +372,56 @@
     "away": -0.4547
   },
   "Anderlecht": {
-    "home": 0.7786,
-    "away": 0.3875
+    "home": 0.8712,
+    "away": 0.4775
   },
   "St Truiden": {
-    "home": 0.6593,
-    "away": 0.281
+    "home": 0.6721,
+    "away": 0.2992
   },
   "Lokeren": {
     "home": -0.5053,
     "away": -0.5463
   },
   "Waregem": {
-    "home": -0.0126,
-    "away": -0.1178
+    "home": -0.0061,
+    "away": -0.1085
   },
   "Eupen": {
     "home": -0.6681,
     "away": -0.9038
   },
   "Red Star": {
-    "home": -0.2494,
-    "away": -0.2018
+    "home": -0.2276,
+    "away": -0.1866
   },
   "Auxerre": {
     "home": 0.4734,
     "away": 0.1687
   },
   "Genk": {
-    "home": 0.7549,
-    "away": 0.4727
+    "home": 0.7792,
+    "away": 0.5074
   },
   "Oostende": {
     "home": -0.624,
     "away": -0.7307
   },
   "Kortrijk": {
-    "home": -0.4933,
-    "away": -0.581
+    "home": -0.5217,
+    "away": -0.6355
   },
   "Gent": {
-    "home": 0.6905,
-    "away": 0.3395
+    "home": 0.6477,
+    "away": 0.2911
   },
   "Westerlo": {
-    "home": 0.0775,
-    "away": 0.0188
+    "home": 0.1352,
+    "away": 0.0749
   },
   "Standard": {
-    "home": 0.3736,
-    "away": 0.0952
+    "home": 0.3244,
+    "away": 0.0608
   },
   "Amiens": {
     "home": -0.5612,
@@ -432,44 +432,44 @@
     "away": 0.308
   },
   "Kaiserslautern": {
-    "home": 0.0491,
-    "away": -0.384
+    "home": 0.0244,
+    "away": -0.4193
   },
   "Hannover": {
-    "home": 0.1202,
-    "away": -0.1673
+    "home": 0.1121,
+    "away": -0.2108
   },
   "Fulham": {
-    "home": 0.8465,
-    "away": 0.7746
+    "home": 0.8096,
+    "away": 0.7218
   },
   "Newcastle United": {
-    "home": 1.1067,
-    "away": 0.8112
+    "home": 1.1573,
+    "away": 0.8835
   },
   "Nijmegen": {
-    "home": 0.5584,
-    "away": 0.6168
+    "home": 0.6036,
+    "away": 0.6484
   },
   "Zwolle": {
-    "home": -0.1169,
-    "away": -0.43
+    "home": -0.0824,
+    "away": -0.3806
   },
   "Bochum": {
-    "home": 0.0528,
-    "away": -0.446
+    "home": 0.0655,
+    "away": -0.4371
   },
   "Union Berlin": {
-    "home": 0.2815,
-    "away": -0.2112
+    "home": 0.2101,
+    "away": -0.2612
   },
   "Dresden": {
-    "home": -0.175,
-    "away": -0.4952
+    "home": -0.1502,
+    "away": -0.4597
   },
   "Nurnberg": {
-    "home": -0.0213,
-    "away": -0.2052
+    "home": -0.0401,
+    "away": -0.2141
   },
   "Sandhausen": {
     "home": -0.5872,
@@ -480,248 +480,248 @@
     "away": -0.3882
   },
   "Birmingham City": {
-    "home": 0.658,
-    "away": 0.2973
+    "home": 0.606,
+    "away": 0.2609
   },
   "Cardiff City": {
-    "home": 0.3892,
-    "away": 0.1076
+    "home": 0.4326,
+    "away": 0.1696
   },
   "Blackburn Rovers": {
-    "home": 0.124,
-    "away": -0.1477
+    "home": 0.1197,
+    "away": -0.1538
   },
   "Norwich City": {
-    "home": 0.4327,
-    "away": 0.243
+    "home": 0.484,
+    "away": 0.2789
   },
   "Bristol City": {
-    "home": -0.0261,
-    "away": -0.214
+    "home": -0.0881,
+    "away": -0.2574
   },
   "Wigan Athletic": {
-    "home": -0.2488,
-    "away": -0.3879
+    "home": -0.2259,
+    "away": -0.3411
   },
   "Derby County": {
-    "home": 0.1721,
-    "away": -0.188
+    "home": 0.176,
+    "away": -0.1853
   },
   "Brighton & Hove Albion": {
-    "home": 1.2618,
-    "away": 1.099
+    "home": 1.3217,
+    "away": 1.1409
   },
   "Huddersfield Town": {
-    "home": 0.3313,
-    "away": 0.0187
+    "home": 0.3709,
+    "away": 0.0572
   },
   "Brentford": {
-    "home": 1.3174,
-    "away": 1.0715
+    "home": 1.2451,
+    "away": 1.0209
   },
   "Ipswich Town": {
-    "home": 0.6228,
-    "away": 0.3934
+    "home": 0.5809,
+    "away": 0.3335
   },
   "Barnsley": {
-    "home": -0.445,
-    "away": -0.5147
+    "home": -0.442,
+    "away": -0.5062
   },
   "Nottingham Forest": {
-    "home": 0.9282,
-    "away": 0.7358
+    "home": 0.9524,
+    "away": 0.7528
   },
   "Burton": {
-    "home": -0.2875,
-    "away": -0.4334
+    "home": -0.3224,
+    "away": -0.4379
   },
   "Reading": {
-    "home": 0.2688,
-    "away": -0.1921
+    "home": 0.3382,
+    "away": -0.1118
   },
   "Preston North End": {
-    "home": -0.1876,
-    "away": -0.344
+    "home": -0.1703,
+    "away": -0.3194
   },
   "Rotherham United": {
-    "home": -0.443,
-    "away": -0.9257
+    "home": -0.5187,
+    "away": -0.9982
   },
   "Wolverhampton Wanderers": {
-    "home": 0.6347,
-    "away": 0.5031
+    "home": 0.5988,
+    "away": 0.4519
   },
   "ADO Den Haag": {
-    "home": -0.5344,
-    "away": -0.7479
+    "home": -0.566,
+    "away": -0.793
   },
   "Go Ahead Eagles": {
-    "home": 0.3613,
-    "away": -0.0499
+    "home": 0.386,
+    "away": -0.0326
   },
   "Twente": {
-    "home": 0.9818,
-    "away": 0.6843
+    "home": 1.0285,
+    "away": 0.7511
   },
   "Excelsior": {
-    "home": -0.0448,
-    "away": -0.2831
+    "home": -0.0835,
+    "away": -0.3102
   },
   "Utrecht": {
-    "home": 0.4939,
-    "away": 0.282
+    "home": 0.4911,
+    "away": 0.28
   },
   "PSV": {
-    "home": 1.6547,
-    "away": 1.4319
+    "home": 1.6054,
+    "away": 1.3973
   },
   "Willem II": {
-    "home": -0.4989,
-    "away": -0.7087
+    "home": -0.5258,
+    "away": -0.7471
   },
   "Vitesse": {
     "home": -0.1502,
     "away": -0.3182
   },
   "Bolton Wanderers": {
-    "home": 0.3171,
-    "away": 0.0639
+    "home": 0.293,
+    "away": 0.0295
   },
   "Sheffield United": {
-    "home": 0.5232,
-    "away": 0.2545
+    "home": 0.4917,
+    "away": 0.2094
   },
   "Bradford": {
-    "home": 0.2602,
-    "away": -0.1181
+    "home": 0.2844,
+    "away": -0.0878
   },
   "Port Vale": {
-    "home": -0.4399,
-    "away": -0.6846
+    "home": -0.3993,
+    "away": -0.6544
   },
   "Bury": {
     "home": 0.1907,
     "away": -0.0654
   },
   "Charlton Athletic": {
-    "home": 0.0881,
-    "away": -0.2852
+    "home": 0.1043,
+    "away": -0.2621
   },
   "Millwall": {
-    "home": 0.4521,
-    "away": 0.164
+    "home": 0.429,
+    "away": 0.1478
   },
   "Oldham": {
-    "home": -0.4912,
-    "away": -0.6863
+    "home": -0.44,
+    "away": -0.6458
   },
   "Northampton": {
-    "home": -0.6189,
-    "away": -0.8857
+    "home": -0.6166,
+    "away": -0.8854
   },
   "Fleetwood Town": {
-    "home": -0.4931,
-    "away": -0.6339
+    "home": -0.42,
+    "away": -0.5635
   },
   "Oxford United": {
-    "home": 0.3258,
-    "away": -0.044
+    "home": 0.3573,
+    "away": -0.0276
   },
   "Chesterfield": {
-    "home": -0.0067,
-    "away": -0.2588
+    "home": -0.0174,
+    "away": -0.2937
   },
   "Rochdale": {
-    "home": -0.6161,
-    "away": -0.8313
+    "home": -0.6016,
+    "away": -0.8276
   },
   "Peterborough United": {
-    "home": -0.1979,
-    "away": -0.6364
+    "home": -0.2606,
+    "away": -0.6705
   },
   "Scunthorpe": {
     "home": -1.065,
     "away": -1.2529
   },
   "Bristol Rvs": {
-    "home": -0.4636,
-    "away": -0.824
+    "home": -0.5368,
+    "away": -0.8873
   },
   "Shrewsbury Town": {
-    "home": -0.831,
-    "away": -1.0174
+    "home": -0.8225,
+    "away": -0.9858
   },
   "MK Dons": {
-    "home": 0.083,
-    "away": -0.0433
+    "home": 0.1038,
+    "away": -0.0575
   },
   "Southend": {
     "home": -0.5601,
     "away": -0.714
   },
   "Gillingham": {
-    "home": -0.6611,
-    "away": -0.7536
+    "home": -0.6675,
+    "away": -0.781
   },
   "Swindon": {
-    "home": -0.4734,
-    "away": -0.6728
+    "home": -0.5201,
+    "away": -0.7293
   },
   "Coventry City": {
-    "home": 0.7785,
-    "away": 0.4108
+    "home": 0.8006,
+    "away": 0.4424
   },
   "Walsall": {
-    "home": -0.2711,
-    "away": -0.3713
+    "home": -0.2872,
+    "away": -0.3576
   },
   "Wimbledon": {
-    "home": -0.3934,
-    "away": -0.6451
+    "home": -0.4213,
+    "away": -0.6676
   },
   "Accrington": {
-    "home": -0.5274,
-    "away": -0.8356
+    "home": -0.4339,
+    "away": -0.7412
   },
   "Doncaster": {
-    "home": -0.1839,
-    "away": -0.4481
+    "home": -0.1287,
+    "away": -0.3876
   },
   "Blackpool": {
-    "home": -0.0796,
-    "away": -0.3927
+    "home": -0.1461,
+    "away": -0.4593
   },
   "Exeter": {
-    "home": -0.2567,
-    "away": -0.5473
+    "home": -0.2469,
+    "away": -0.5426
   },
   "Cambridge": {
-    "home": 0.1292,
-    "away": -0.2212
+    "home": 0.1115,
+    "away": -0.2643
   },
   "Barnet": {
-    "home": -0.0463,
-    "away": -0.1239
+    "home": -0.0446,
+    "away": -0.1234
   },
   "Cheltenham": {
-    "home": -0.6131,
-    "away": -0.9197
+    "home": -0.5799,
+    "away": -0.9092
   },
   "Leyton Orient": {
-    "home": 0.0328,
-    "away": 0.0116
+    "home": -0.0195,
+    "away": -0.0376
   },
   "Crawley Town": {
-    "home": -0.7137,
-    "away": -0.9593
+    "home": -0.7546,
+    "away": -1.0129
   },
   "Wycombe Wanderers": {
-    "home": 0.1659,
-    "away": -0.0684
+    "home": 0.1465,
+    "away": -0.065
   },
   "Grimsby": {
-    "home": -0.142,
-    "away": -0.2363
+    "home": -0.1594,
+    "away": -0.2623
   },
   "Morecambe": {
     "home": -0.7679,
@@ -732,56 +732,56 @@
     "away": -0.7461
   },
   "Colchester": {
-    "home": -0.3511,
-    "away": -0.707
+    "home": -0.3782,
+    "away": -0.7351
   },
   "Newport County": {
-    "home": -0.4722,
-    "away": -0.8268
+    "home": -0.4767,
+    "away": -0.8265
   },
   "Mansfield Town": {
-    "home": 0.0247,
-    "away": -0.063
+    "home": -0.0033,
+    "away": -0.0788
   },
   "Plymouth Argyle": {
-    "home": 0.1547,
-    "away": -0.2461
+    "home": 0.1282,
+    "away": -0.2786
   },
   "Luton Town": {
-    "home": 0.4372,
-    "away": -0.0053
+    "home": 0.3706,
+    "away": -0.0566
   },
   "Portsmouth": {
-    "home": 0.1653,
-    "away": -0.2169
+    "home": 0.1643,
+    "away": -0.2183
   },
   "Carlisle": {
     "home": -0.6827,
     "away": -0.7993
   },
   "Stevenage": {
-    "home": 0.1387,
-    "away": -0.2671
+    "home": 0.1351,
+    "away": -0.2821
   },
   "Crewe": {
-    "home": -0.3056,
-    "away": -0.5766
+    "home": -0.3339,
+    "away": -0.6223
   },
   "Yeovil": {
     "home": -0.5951,
     "away": -0.75
   },
   "Notts County": {
-    "home": -0.0335,
-    "away": -0.2563
+    "home": 0.0627,
+    "away": -0.1387
   },
   "Kilmarnock": {
-    "home": -0.0086,
-    "away": -0.4901
+    "home": 0.0216,
+    "away": -0.48
   },
   "Motherwell": {
-    "home": 0.3578,
-    "away": 0.1688
+    "home": 0.3717,
+    "away": 0.1557
   },
   "Partick": {
     "home": -0.4166,
@@ -792,8 +792,8 @@
     "away": -0.4278
   },
   "Rangers": {
-    "home": 1.1874,
-    "away": 0.9515
+    "home": 1.2406,
+    "away": 0.9887
   },
   "Hamilton": {
     "home": -0.5134,
@@ -804,72 +804,72 @@
     "away": -0.6548
   },
   "Dundee": {
-    "home": -0.0992,
-    "away": -0.3329
+    "home": -0.1311,
+    "away": -0.3785
   },
   "Bielefeld": {
-    "home": -0.1662,
-    "away": -0.4581
+    "home": -0.1576,
+    "away": -0.4396
   },
   "Karlsruhe": {
-    "home": -0.2937,
-    "away": -0.6263
+    "home": -0.3612,
+    "away": -0.6969
   },
   "Braunschweig": {
-    "home": -0.3847,
-    "away": -0.7833
+    "home": -0.3429,
+    "away": -0.7569
   },
   "Wurzburger Kickers": {
     "home": -0.6171,
     "away": -0.7157
   },
   "Greuther Furth": {
-    "home": -0.3395,
-    "away": -0.7641
+    "home": -0.4049,
+    "away": -0.8285
   },
   "Munich 1860": {
     "home": -0.1344,
     "away": -0.2531
   },
   "Heidenheim": {
-    "home": 0.1429,
-    "away": -0.2524
+    "home": 0.1163,
+    "away": -0.2945
   },
   "Erzgebirge Aue": {
     "home": -0.701,
     "away": -0.9876
   },
   "Queens Park Rangers": {
-    "home": 0.1607,
-    "away": -0.0138
+    "home": 0.148,
+    "away": -0.0319
   },
   "Leeds United": {
-    "home": 1.2605,
-    "away": 0.9077
+    "home": 1.3132,
+    "away": 0.9447
   },
   "Sheffield Wednesday": {
-    "home": -0.2712,
-    "away": -0.5669
+    "home": -0.2897,
+    "away": -0.6
   },
   "Aston Villa": {
     "home": 1.1548,
     "away": 0.8875
   },
   "AZ Alkmaar": {
-    "home": 0.7495,
-    "away": 0.636
+    "home": 0.7765,
+    "away": 0.6747
   },
   "Heerenveen": {
-    "home": 0.7237,
-    "away": 0.4361
+    "home": 0.7257,
+    "away": 0.4389
   },
   "Groningen": {
-    "home": 0.3336,
-    "away": -0.0961
+    "home": 0.3497,
+    "away": -0.073
   },
   "Feyenoord": {
-    "home": 0.9128,
-    "away": 0.8276
+    "home": 0.846,
+    "away": 0.7809
   },
   "Roda": {
     "home": -0.4185,
@@ -880,36 +880,36 @@
     "away": -1.0598
   },
   "Sparta Rotterdam": {
-    "home": -0.077,
-    "away": -0.1403
+    "home": -0.0514,
+    "away": -0.1037
   },
   "Ajax": {
-    "home": 1.2021,
-    "away": 0.929
+    "home": 1.1848,
+    "away": 0.9043
   },
   "Heart of Midlothian": {
-    "home": 1.1751,
-    "away": 0.6556
+    "home": 1.1828,
+    "away": 0.6338
   },
   "Celtic": {
-    "home": 1.2851,
-    "away": 1.0085
+    "home": 1.3194,
+    "away": 1.0575
   },
   "St Johnstone": {
-    "home": -0.3646,
-    "away": -0.4156
+    "home": -0.3467,
+    "away": -0.39
   },
   "Aberdeen": {
-    "home": 0.1067,
-    "away": -0.4465
+    "home": 0.0714,
+    "away": -0.4611
   },
   "VfB Stuttgart": {
-    "home": 1.0253,
-    "away": 0.6401
+    "home": 1.0123,
+    "away": 0.6216
   },
   "St Pauli": {
-    "home": 0.167,
-    "away": -0.1753
+    "home": 0.0863,
+    "away": -0.2443
   },
   "Rio Ave": {
     "home": -0.1265,
@@ -936,8 +936,8 @@
     "away": -0.3555
   },
   "Moreirense": {
-    "home": 0.1502,
-    "away": -0.1205
+    "home": 0.1498,
+    "away": -0.121
   },
   "Pacos de Ferreira": {
     "home": -0.3676,
@@ -948,24 +948,24 @@
     "away": 1.2083
   },
   "Maritimo": {
-    "home": -0.2016,
-    "away": -0.6443
+    "home": -0.1861,
+    "away": -0.6221
   },
   "Tondela": {
     "home": -0.3684,
     "away": -0.5325
   },
   "Benfica": {
-    "home": 1.4632,
-    "away": 1.2979
+    "home": 1.447,
+    "away": 1.2866
   },
   "Bordeaux": {
     "home": 0.1959,
     "away": -0.1984
   },
   "Saint Etienne": {
-    "home": 0.5396,
-    "away": 0.1575
+    "home": 0.5292,
+    "away": 0.1427
   },
   "Caen": {
     "home": -0.2832,
@@ -992,76 +992,76 @@
     "away": 0.7358
   },
   "Montpellier": {
-    "home": 0.0938,
-    "away": -0.0572
+    "home": 0.0931,
+    "away": -0.058
   },
   "Angers": {
     "home": -0.054,
     "away": -0.2875
   },
   "Burnley": {
-    "home": 0.1681,
-    "away": 0.1344
+    "home": 0.1598,
+    "away": 0.1285
   },
   "Swansea City": {
-    "home": 0.4524,
-    "away": 0.1599
+    "home": 0.4277,
+    "away": 0.1427
   },
   "Crystal Palace": {
-    "home": 0.5934,
-    "away": 0.5358
+    "home": 0.5992,
+    "away": 0.544
   },
   "West Bromwich Albion": {
-    "home": 0.5521,
-    "away": 0.1609
+    "home": 0.5972,
+    "away": 0.1925
   },
   "Everton": {
-    "home": 0.942,
-    "away": 0.7216
+    "home": 0.9251,
+    "away": 0.6974
   },
   "Tottenham Hotspur": {
-    "home": 0.8659,
-    "away": 0.8007
+    "home": 0.8219,
+    "away": 0.7378
   },
   "Hull City": {
-    "home": 0.5582,
-    "away": 0.5
+    "home": 0.6261,
+    "away": 0.5572
   },
   "Leicester City": {
-    "home": 0.1031,
-    "away": 0.015
+    "home": 0.1244,
+    "away": 0.0167
   },
   "Manchester City": {
-    "home": 1.4424,
-    "away": 1.2645
+    "home": 1.4235,
+    "away": 1.2513
   },
   "Sunderland": {
-    "home": 0.6963,
-    "away": 0.5817
+    "home": 0.688,
+    "away": 0.5759
   },
   "Middlesbrough": {
-    "home": 0.7565,
-    "away": 0.5668
+    "home": 0.758,
+    "away": 0.5678
   },
   "Stoke City": {
-    "home": 0.2416,
-    "away": -0.08
+    "home": 0.2474,
+    "away": -0.0716
   },
   "Southampton": {
-    "home": 0.7201,
-    "away": 0.4404
+    "home": 0.7261,
+    "away": 0.4447
   },
   "Watford": {
-    "home": -0.0957,
-    "away": -0.5174
+    "home": -0.0613,
+    "away": -0.4933
   },
   "Boavista": {
     "home": -0.4156,
     "away": -0.5848
   },
   "Arouca": {
-    "home": 0.2787,
-    "away": 0.1568
+    "home": 0.2619,
+    "away": 0.145
   },
   "Setubal": {
     "home": -0.2179,
@@ -1072,12 +1072,12 @@
     "away": -0.4656
   },
   "Vitoria Guimaraes": {
-    "home": 0.4835,
-    "away": 0.0401
+    "home": 0.4939,
+    "away": 0.055
   },
   "Braga": {
-    "home": 0.8306,
-    "away": 0.6508
+    "home": 0.8419,
+    "away": 0.667
   },
   "Nancy": {
     "home": -0.2476,
@@ -1104,20 +1104,20 @@
     "away": 0.5686
   },
   "Arsenal": {
-    "home": 1.5194,
-    "away": 1.3255
+    "home": 1.5031,
+    "away": 1.3142
   },
   "Liverpool": {
-    "home": 1.2323,
-    "away": 1.0436
+    "home": 1.2406,
+    "away": 1.0494
   },
   "Bournemouth": {
-    "home": 1.1237,
-    "away": 0.9623
+    "home": 1.0921,
+    "away": 0.9402
   },
   "Manchester United": {
-    "home": 0.9687,
-    "away": 0.7519
+    "home": 0.9801,
+    "away": 0.7682
   },
   "Estoril": {
     "home": 0.0482,
@@ -1132,64 +1132,64 @@
     "away": 0.9607
   },
   "West Ham United": {
-    "home": 0.7122,
-    "away": 0.5517
+    "home": 0.7486,
+    "away": 0.6037
   },
   "Deportivo La Coruna": {
-    "home": 0.3101,
-    "away": 0.2208
+    "home": 0.2697,
+    "away": 0.1925
   },
   "Eibar": {
-    "home": 0.509,
-    "away": -0.057
+    "home": 0.5151,
+    "away": -0.0301
   },
   "Malaga": {
-    "home": 0.0291,
-    "away": -0.273
+    "home": 0.0206,
+    "away": -0.285
   },
   "Osasuna": {
-    "home": 0.4824,
-    "away": 0.1257
+    "home": 0.4418,
+    "away": 0.0972
   },
   "Almeria": {
-    "home": 0.7052,
-    "away": 0.1512
+    "home": 0.6391,
+    "away": 0.1049
   },
   "Cadiz": {
-    "home": -0.2926,
-    "away": -0.498
+    "home": -0.3049,
+    "away": -0.5183
   },
   "Mirandes": {
     "home": -0.089,
     "away": -0.5242
   },
   "Getafe": {
-    "home": 0.3759,
-    "away": 0.085
+    "home": 0.4022,
+    "away": 0.1033
   },
   "Barcelona": {
-    "home": 1.8487,
-    "away": 1.738
+    "home": 1.8592,
+    "away": 1.7453
   },
   "Real Betis": {
     "home": 0.9664,
     "away": 0.7369
   },
   "Granada": {
-    "home": 0.2326,
-    "away": -0.2688
+    "home": 0.2331,
+    "away": -0.2702
   },
   "Villarreal": {
-    "home": 1.1562,
-    "away": 0.9109
+    "home": 1.1846,
+    "away": 0.9515
   },
   "Sevilla": {
-    "home": 0.5819,
-    "away": 0.424
+    "home": 0.6513,
+    "away": 0.4726
   },
   "Espanyol": {
-    "home": 0.5087,
-    "away": 0.2154
+    "home": 0.548,
+    "away": 0.2716
   },
   "Chaves": {
     "home": -0.334,
@@ -1204,72 +1204,72 @@
     "away": -0.5824
   },
   "Cordoba": {
-    "home": 0.0899,
-    "away": -0.2565
+    "home": 0.0819,
+    "away": -0.268
   },
   "Tenerife": {
-    "home": -0.0247,
-    "away": -0.5974
+    "home": -0.0455,
+    "away": -0.6207
   },
   "Elche": {
-    "home": 0.4986,
-    "away": 0.104
+    "home": 0.4709,
+    "away": 0.0644
   },
   "Rayo Vallecano": {
-    "home": 0.4968,
-    "away": 0.2463
+    "home": 0.5088,
+    "away": 0.2547
   },
   "Mallorca": {
-    "home": 0.6918,
-    "away": 0.0948
+    "home": 0.6897,
+    "away": 0.0918
   },
   "Reus Deportiu": {
     "home": -0.6945,
     "away": -0.7744
   },
   "AS Roma": {
-    "home": 1.5519,
-    "away": 1.199
+    "home": 1.4761,
+    "away": 1.1459
   },
   "Udinese": {
-    "home": 0.3034,
-    "away": 0.2613
+    "home": 0.341,
+    "away": 0.315
   },
   "Juventus": {
-    "home": 1.2427,
-    "away": 0.953
+    "home": 1.2382,
+    "away": 0.9885
   },
   "Fiorentina": {
-    "home": 0.6797,
-    "away": 0.4023
+    "home": 0.6292,
+    "away": 0.367
   },
   "Atletico Madrid": {
-    "home": 1.2369,
-    "away": 0.9815
+    "home": 1.2673,
+    "away": 1.0249
   },
   "Deportivo Alaves": {
-    "home": 0.6905,
-    "away": 0.2999
+    "home": 0.7301,
+    "away": 0.3276
   },
   "Real Sociedad": {
-    "home": 0.5496,
-    "away": 0.4313
+    "home": 0.5422,
+    "away": 0.4208
   },
   "Real Madrid": {
-    "home": 1.5681,
-    "away": 1.3624
+    "home": 1.5964,
+    "away": 1.4028
   },
   "Sp Gijon": {
-    "home": 0.0996,
-    "away": -0.2882
+    "home": 0.117,
+    "away": -0.2634
   },
   "Athletic Club": {
     "home": 0.8901,
     "away": 0.5836
   },
   "Nacional": {
-    "home": -0.1345,
-    "away": -0.2616
+    "home": -0.134,
+    "away": -0.2613
   },
   "Gimnastic": {
     "home": -0.4676,
@@ -1284,44 +1284,44 @@
     "away": -0.5522
   },
   "Levante": {
-    "home": 0.4681,
-    "away": 0.1378
+    "home": 0.4497,
+    "away": 0.1116
   },
   "Sevilla B": {
     "home": -0.3841,
     "away": -0.67
   },
   "Girona": {
-    "home": 0.6563,
-    "away": 0.3015
+    "home": 0.6192,
+    "away": 0.2484
   },
   "Valladolid": {
-    "home": -0.0463,
-    "away": -0.5789
+    "home": 0.017,
+    "away": -0.5008
   },
   "Oviedo": {
-    "home": 0.212,
-    "away": -0.2838
+    "home": 0.2182,
+    "away": -0.2749
   },
   "AC Milan": {
-    "home": 1.3261,
-    "away": 1.2441
+    "home": 1.3075,
+    "away": 1.231
   },
   "Torino": {
-    "home": 0.5369,
-    "away": 0.4177
+    "home": 0.5587,
+    "away": 0.433
   },
   "Atalanta": {
-    "home": 0.8733,
-    "away": 0.9245
+    "home": 0.9326,
+    "away": 0.966
   },
   "Lazio": {
-    "home": 1.0932,
-    "away": 1.0328
+    "home": 1.1433,
+    "away": 1.1043
   },
   "Bologna": {
-    "home": 0.8322,
-    "away": 0.6601
+    "home": 0.8675,
+    "away": 0.7106
   },
   "Crotone": {
     "home": -0.3009,
@@ -1332,56 +1332,56 @@
     "away": -0.1688
   },
   "Inter Milan": {
-    "home": 1.4842,
-    "away": 1.3419
+    "home": 1.5213,
+    "away": 1.3948
   },
   "Empoli": {
-    "home": -0.413,
-    "away": -0.5583
+    "home": -0.3658,
+    "away": -0.5252
   },
   "Sampdoria": {
-    "home": -0.1644,
-    "away": -0.5749
+    "home": -0.1975,
+    "away": -0.6222
   },
   "Genoa": {
-    "home": 0.538,
-    "away": 0.3313
+    "home": 0.4459,
+    "away": 0.2388
   },
   "Cagliari": {
-    "home": 0.5078,
-    "away": 0.1525
+    "home": 0.4925,
+    "away": 0.1307
   },
   "Palermo": {
-    "home": 0.6459,
-    "away": 0.2979
+    "home": 0.729,
+    "away": 0.3672
   },
   "Sassuolo": {
-    "home": 0.474,
-    "away": 0.3047
+    "home": 0.5342,
+    "away": 0.3468
   },
   "Pescara": {
     "home": -0.427,
     "away": -0.7286
   },
   "Napoli": {
-    "home": 0.9718,
-    "away": 0.9912
+    "home": 0.9688,
+    "away": 0.9868
   },
   "Celta Vigo": {
-    "home": 0.7045,
-    "away": 0.5101
+    "home": 0.661,
+    "away": 0.4796
   },
   "Leganes": {
-    "home": -0.118,
-    "away": -0.3829
+    "home": -0.1788,
+    "away": -0.4556
   },
   "Valencia": {
-    "home": 0.6141,
-    "away": 0.2961
+    "home": 0.558,
+    "away": 0.2568
   },
   "Las Palmas": {
-    "home": 0.3241,
-    "away": -0.0299
+    "home": 0.2843,
+    "away": -0.0749
   },
   "Zaragoza": {
     "home": -0.4909,
@@ -1392,12 +1392,12 @@
     "away": -0.1794
   },
   "Bayern Munchen": {
-    "home": 1.6662,
-    "away": 1.3389
+    "home": 1.6581,
+    "away": 1.3332
   },
   "Werder Bremen": {
-    "home": 0.3431,
-    "away": 0.437
+    "home": 0.3488,
+    "away": 0.4451
   },
   "Spezia": {
     "home": -0.124,
@@ -1408,56 +1408,56 @@
     "away": -0.5496
   },
   "1. FC Koln": {
-    "home": 0.5109,
-    "away": 0.1578
+    "home": 0.5233,
+    "away": 0.1756
   },
   "Darmstadt": {
-    "home": -0.0917,
-    "away": -0.5903
+    "home": -0.0364,
+    "away": -0.5378
   },
   "Borussia Dortmund": {
-    "home": 1.3749,
-    "away": 1.0427
+    "home": 1.3437,
+    "away": 0.9982
   },
   "Mainz 05": {
-    "home": 0.6158,
-    "away": 0.4777
+    "home": 0.5981,
+    "away": 0.4652
   },
   "Borussia Monchengladbach": {
-    "home": 0.4403,
-    "away": 0.0071
+    "home": 0.4205,
+    "away": -0.0211
   },
   "Bayer Leverkusen": {
-    "home": 1.2149,
-    "away": 1.1258
+    "home": 1.2642,
+    "away": 1.1603
   },
   "Eintracht Frankfurt": {
-    "home": 0.83,
-    "away": 0.5182
+    "home": 0.7955,
+    "away": 0.4689
   },
   "Schalke 04": {
-    "home": 0.1801,
-    "away": -0.1598
+    "home": 0.2084,
+    "away": -0.14
   },
   "FC Augsburg": {
-    "home": 0.6242,
-    "away": 0.2914
+    "home": 0.6433,
+    "away": 0.3048
   },
   "VfL Wolfsburg": {
-    "home": 0.2971,
-    "away": 0.343
+    "home": 0.3005,
+    "away": 0.3658
   },
   "Hamburg": {
-    "home": 0.5589,
-    "away": 0.0887
+    "home": 0.5702,
+    "away": 0.1048
   },
   "Ingolstadt": {
     "home": -0.7324,
     "away": -0.711
   },
   "Avellino": {
-    "home": -0.0071,
-    "away": -0.3663
+    "home": 0.0002,
+    "away": -0.3559
   },
   "Brescia": {
     "home": -0.1294,
@@ -1472,24 +1472,24 @@
     "away": -0.5559
   },
   "Benevento": {
-    "home": -0.1123,
-    "away": -0.369
+    "home": -0.0427,
+    "away": -0.3145
   },
   "Spal": {
     "home": -0.3823,
     "away": -0.4937
   },
   "Frosinone": {
-    "home": 0.9062,
-    "away": 0.5512
+    "home": 0.8347,
+    "away": 0.5011
   },
   "Virtus Entella": {
-    "home": -0.4754,
-    "away": -0.832
+    "home": -0.549,
+    "away": -0.9182
   },
   "Hellas Verona": {
-    "home": -0.0066,
-    "away": -0.1062
+    "home": -0.0301,
+    "away": -0.1409
   },
   "Latina": {
     "home": -0.1981,
@@ -1500,32 +1500,32 @@
     "away": -0.4923
   },
   "Ascoli": {
-    "home": -0.0159,
-    "away": -0.2558
+    "home": -0.0585,
+    "away": -0.2812
   },
   "Vicenza": {
-    "home": -0.6371,
-    "away": -0.6695
+    "home": -0.6606,
+    "away": -0.686
   },
   "Carpi": {
     "home": -0.4895,
     "away": -0.7107
   },
   "1899 Hoffenheim": {
-    "home": 0.6595,
-    "away": 0.4946
+    "home": 0.7095,
+    "away": 0.566
   },
   "RB Leipzig": {
-    "home": 1.231,
-    "away": 0.8153
+    "home": 1.2755,
+    "away": 0.8465
   },
   "Hertha": {
-    "home": 0.2759,
-    "away": 0.1439
+    "home": 0.2932,
+    "away": 0.1884
   },
   "SC Freiburg": {
-    "home": 0.9875,
-    "away": 0.5345
+    "home": 1.006,
+    "away": 0.5474
   },
   "Novara": {
     "home": -0.2329,
@@ -1536,8 +1536,8 @@
     "away": -0.3003
   },
   "Cesena": {
-    "home": -0.1569,
-    "away": -0.5017
+    "home": -0.2131,
+    "away": -0.5661
   },
   "Perugia": {
     "home": -0.2625,
@@ -1548,8 +1548,8 @@
     "away": -0.516
   },
   "Pisa": {
-    "home": -0.0059,
-    "away": -0.272
+    "home": -0.0577,
+    "away": -0.3396
   },
   "Cobh Ramblers": {
     "home": -0.0271,
@@ -1600,8 +1600,8 @@
     "away": -0.1736
   },
   "Antwerp": {
-    "home": 0.3202,
-    "away": 0.1262
+    "home": 0.3424,
+    "away": 0.1417
   },
   "Chateauroux": {
     "home": -0.4878,
@@ -1620,20 +1620,20 @@
     "away": -0.3955
   },
   "Holstein Kiel": {
-    "home": -0.2609,
-    "away": -0.2749
+    "home": -0.2086,
+    "away": -0.2542
   },
   "Forest Green": {
     "home": -0.959,
     "away": -0.8415
   },
   "Lincoln City": {
-    "home": 0.4359,
-    "away": 0.2703
+    "home": 0.4332,
+    "away": 0.2664
   },
   "Hibernian": {
-    "home": 0.4172,
-    "away": 0.2447
+    "home": 0.3916,
+    "away": 0.2267
   },
   "Aves": {
     "home": -0.7087,
@@ -1664,20 +1664,20 @@
     "away": -0.2221
   },
   "Albacete": {
-    "home": 0.0083,
-    "away": -0.2469
+    "home": 0.0114,
+    "away": -0.2447
   },
   "Parma": {
-    "home": 0.2615,
-    "away": 0.2188
+    "home": 0.2194,
+    "away": 0.1586
   },
   "Cremonese": {
-    "home": 0.0534,
-    "away": 0.0263
+    "home": 0.0388,
+    "away": 0.0152
   },
   "Venezia": {
-    "home": 0.5607,
-    "away": 0.3102
+    "home": 0.5201,
+    "away": 0.2817
   },
   "Foggia": {
     "home": -0.0782,
@@ -1704,20 +1704,20 @@
     "away": -0.4947
   },
   "Grenoble": {
-    "home": -0.2879,
-    "away": -0.6127
+    "home": -0.3031,
+    "away": -0.6344
   },
   "Beziers": {
     "home": -0.2205,
     "away": -0.2467
   },
   "Cercle Brugge": {
-    "home": 0.1616,
-    "away": 0.0008
+    "home": 0.1537,
+    "away": -0.0038
   },
   "Tranmere": {
-    "home": -0.4737,
-    "away": -0.8279
+    "home": -0.4091,
+    "away": -0.7755
   },
   "Macclesfield": {
     "home": -0.4457,
@@ -1728,20 +1728,20 @@
     "away": -0.7768
   },
   "St Mirren": {
-    "home": -0.2441,
-    "away": -0.3941
+    "home": -0.1933,
+    "away": -0.3303
   },
   "Paderborn": {
-    "home": 0.2572,
-    "away": 0.166
+    "home": 0.2438,
+    "away": 0.1469
   },
   "Magdeburg": {
-    "home": 0.0441,
-    "away": 0.0094
+    "home": 0.0589,
+    "away": 0.0368
   },
   "Fortuna Sittard": {
-    "home": 0.1498,
-    "away": -0.1525
+    "home": 0.1131,
+    "away": -0.1782
   },
   "Emmen": {
     "home": -0.3259,
@@ -1752,8 +1752,8 @@
     "away": -0.4509
   },
   "Santa Clara": {
-    "home": 0.4541,
-    "away": 0.2559
+    "home": 0.4393,
+    "away": 0.2455
   },
   "Extremadura UD": {
     "home": -0.3532,
@@ -1768,12 +1768,12 @@
     "away": -0.7143
   },
   "Padova": {
-    "home": -0.4406,
-    "away": -0.5122
+    "home": -0.4071,
+    "away": -0.5
   },
   "Lecce": {
-    "home": -0.0103,
-    "away": -0.0301
+    "home": -0.0632,
+    "away": -0.0671
   },
   "Livorno": {
     "home": -0.7841,
@@ -1800,8 +1800,8 @@
     "away": 0.0132
   },
   "Servette": {
-    "home": 0.4529,
-    "away": 0.2054
+    "home": 0.3896,
+    "away": 0.1363
   },
   "Chambly": {
     "home": -0.3801,
@@ -1812,8 +1812,8 @@
     "away": -0.1414
   },
   "Osnabruck": {
-    "home": -0.8069,
-    "away": -0.7328
+    "home": -0.7651,
+    "away": -0.6909
   },
   "Le Mans": {
     "home": 0.2498,
@@ -1824,8 +1824,8 @@
     "away": -0.5288
   },
   "AmaZulu": {
-    "home": 0.2617,
-    "away": 0.0386
+    "home": 0.285,
+    "away": 0.0549
   },
   "Bidvest Wits": {
     "home": 0.0443,
@@ -1868,12 +1868,12 @@
     "away": -0.4458
   },
   "Salford": {
-    "home": -0.2409,
-    "away": -0.1705
+    "home": -0.228,
+    "away": -0.1651
   },
   "Gil Vicente": {
-    "home": 0.3813,
-    "away": 0.1466
+    "home": 0.4031,
+    "away": 0.1778
   },
   "Famalicao": {
     "home": 0.5991,
@@ -1884,16 +1884,16 @@
     "away": -0.5598
   },
   "Real Racing Club de Santander": {
-    "home": 0.5366,
-    "away": 0.1785
+    "home": 0.488,
+    "away": 0.1091
   },
   "Ponferradina": {
     "home": -0.1456,
     "away": -0.3803
   },
   "Juve Stabia": {
-    "home": -0.1342,
-    "away": -0.3847
+    "home": -0.145,
+    "away": -0.3923
   },
   "Pordenone": {
     "home": -0.6462,
@@ -1912,24 +1912,24 @@
     "away": 0.383
   },
   "Dundee United": {
-    "home": 0.0092,
-    "away": 0.0048
+    "home": -0.0559,
+    "away": -0.0639
   },
   "Beerschot VA": {
     "home": -0.4527,
     "away": -0.6678
   },
   "Oud-Heverlee Leuven": {
-    "home": 0.1126,
-    "away": -0.1206
+    "home": 0.0972,
+    "away": -0.1427
   },
   "Dunkerque": {
     "home": 0.0064,
     "away": -0.1358
   },
   "Pau": {
-    "home": -0.2966,
-    "away": -0.4557
+    "home": -0.2818,
+    "away": -0.4454
   },
   "Barrow": {
     "home": -0.8675,
@@ -1940,8 +1940,8 @@
     "away": -0.7866
   },
   "Castellon": {
-    "home": 0.6874,
-    "away": 0.4948
+    "home": 0.6908,
+    "away": 0.4972
   },
   "Logrones": {
     "home": -0.3736,
@@ -1952,16 +1952,16 @@
     "away": -0.8868
   },
   "Sabadell": {
-    "home": -0.14,
-    "away": -0.1973
+    "home": -0.1092,
+    "away": -0.1777
   },
   "Farense": {
     "home": -0.0953,
     "away": -0.076
   },
   "Monza": {
-    "home": 0.3888,
-    "away": 0.0697
+    "home": 0.4575,
+    "away": 0.1679
   },
   "Reggina": {
     "home": -0.2401,
@@ -1976,12 +1976,12 @@
     "away": -0.1962
   },
   "Golden Arrows": {
-    "home": 0.0645,
-    "away": -0.1005
+    "home": 0.1251,
+    "away": -0.014
   },
   "Kaizer Chiefs": {
-    "home": 0.1719,
-    "away": 0.0015
+    "home": 0.165,
+    "away": -0.0084
   },
   "Austin": {
     "home": -0.3277,
@@ -1996,8 +1996,8 @@
     "away": -0.7539
   },
   "St. Gilloise": {
-    "home": 1.3168,
-    "away": 1.1835
+    "home": 1.3583,
+    "away": 1.2427
   },
   "Vizela": {
     "home": -0.2704,
@@ -2016,40 +2016,40 @@
     "away": -0.4477
   },
   "Sociedad B": {
-    "home": -0.5305,
-    "away": -0.4985
+    "home": -0.5191,
+    "away": -0.4905
   },
   "Cambuur": {
-    "home": -0.454,
-    "away": -0.367
+    "home": -0.4771,
+    "away": -0.3831
   },
   "Burgos": {
-    "home": 0.2925,
-    "away": -0.1195
+    "home": 0.3427,
+    "away": -0.0844
   },
   "TT Madzivhandila": {
     "home": -0.0335,
     "away": -0.0488
   },
   "Sekhukhune United": {
-    "home": 0.2798,
-    "away": 0.0492
+    "home": 0.2254,
+    "away": 0.0111
   },
   "Alessandria": {
     "home": -0.4064,
     "away": -0.4579
   },
   "Como": {
-    "home": 1.2012,
-    "away": 1.0642
+    "home": 1.2142,
+    "away": 1.0828
   },
   "Treaty United": {
     "home": -0.0566,
     "away": -0.0295
   },
   "Charlotte": {
-    "home": 0.6091,
-    "away": 0.1753
+    "home": 0.5742,
+    "away": 0.1255
   },
   "Ham-Kam": {
     "home": -0.1703,
@@ -2064,20 +2064,20 @@
     "away": -0.8743
   },
   "Stockport County": {
-    "home": 0.5555,
-    "away": 0.4906
+    "home": 0.5872,
+    "away": 0.5059
   },
   "Annecy": {
     "home": -0.0217,
     "away": -0.1211
   },
   "Richards Bay": {
-    "home": -0.2818,
-    "away": -0.4899
+    "home": -0.2296,
+    "away": -0.4533
   },
   "Marumo Gallants": {
-    "home": -0.2802,
-    "away": -0.465
+    "home": -0.2704,
+    "away": -0.4581
   },
   "Moroka Swallows": {
     "home": -0.1855,
@@ -2092,36 +2092,36 @@
     "away": -0.4099
   },
   "TS Galaxy": {
-    "home": 0.2419,
-    "away": -0.1023
+    "home": 0.2079,
+    "away": -0.1261
   },
   "Volendam": {
     "home": -0.3663,
     "away": -0.532
   },
   "Casa Pia": {
-    "home": -0.2557,
-    "away": -0.2456
+    "home": -0.2439,
+    "away": -0.2288
   },
   "Villarreal B": {
     "home": -0.2944,
     "away": -0.538
   },
   "Sudtirol": {
-    "home": -0.325,
-    "away": -0.3717
+    "home": -0.2726,
+    "away": -0.3231
   },
   "Modena": {
-    "home": 0.2589,
-    "away": 0.1002
+    "home": 0.2931,
+    "away": 0.149
   },
   "Andorra": {
-    "home": -0.1666,
-    "away": -0.3237
+    "home": -0.1218,
+    "away": -0.2764
   },
   "Kongsvinger": {
-    "home": -0.0355,
-    "away": -0.0641
+    "home": -0.0352,
+    "away": -0.0639
   },
   "St. Louis City": {
     "home": 0.1449,
@@ -2148,24 +2148,24 @@
     "away": -0.5411
   },
   "07 Elversberg": {
-    "home": 0.5245,
-    "away": 0.3811
+    "home": 0.5083,
+    "away": 0.3698
   },
   "RWD Molenbeek": {
     "home": -0.4228,
     "away": -0.4468
   },
   "Wrexham": {
-    "home": 0.5303,
-    "away": 0.2614
+    "home": 0.5484,
+    "away": 0.2741
   },
   "Concarneau": {
     "home": -0.3717,
     "away": -0.3803
   },
   "Polokwane City": {
-    "home": -0.0689,
-    "away": -0.1879
+    "home": -0.1011,
+    "away": -0.2104
   },
   "Ferrol": {
     "home": -0.6534,
@@ -2176,24 +2176,24 @@
     "away": -0.3961
   },
   "Estrela": {
-    "home": -0.0196,
-    "away": -0.1972
+    "home": -0.0418,
+    "away": -0.2127
   },
   "Eldense": {
-    "home": -0.3417,
-    "away": -0.4389
+    "home": -0.3729,
+    "away": -0.4607
   },
   "Catanzaro": {
-    "home": 0.0145,
-    "away": -0.1372
+    "home": 0.0061,
+    "away": -0.1431
   },
   "FeralpiSalo": {
     "home": -0.3887,
     "away": -0.3704
   },
   "HamKam": {
-    "home": -0.1277,
-    "away": -0.208
+    "home": -0.1453,
+    "away": -0.2331
   },
   "Fredrikstad": {
     "home": 0.1839,
@@ -2220,20 +2220,20 @@
     "away": -0.3331
   },
   "Bromley": {
-    "home": -0.3666,
-    "away": -0.4204
+    "home": -0.3862,
+    "away": -0.4292
   },
   "AVS": {
     "home": -0.4654,
     "away": -0.5479
   },
   "Carrarese": {
-    "home": -0.094,
-    "away": -0.3427
+    "home": -0.0951,
+    "away": -0.3366
   },
   "Mantova": {
-    "home": -0.0494,
-    "away": -0.1771
+    "home": -0.0379,
+    "away": -0.1522
   },
   "Martigues": {
     "home": -0.3842,
@@ -2264,40 +2264,40 @@
     "away": -0.1737
   },
   "RAAL La Louviere": {
-    "home": -0.1717,
-    "away": -0.2563
+    "home": -0.1642,
+    "away": -0.2456
   },
   "Falkirk": {
-    "home": 0.1599,
-    "away": 0.1786
+    "home": 0.1317,
+    "away": 0.1527
   },
   "Telstar": {
-    "home": -0.0583,
-    "away": -0.0439
+    "home": -0.0199,
+    "away": -0.017
   },
   "Alverca": {
-    "home": 0.1225,
-    "away": 0.1362
+    "home": 0.0914,
+    "away": 0.1144
   },
   "Boulogne": {
     "home": -0.2385,
     "away": -0.1893
   },
   "Ceuta": {
-    "home": -0.4665,
-    "away": -0.6353
+    "home": -0.4972,
+    "away": -0.6468
   },
   "Paris": {
     "home": 0.6246,
     "away": 0.5618
   },
   "Siwelele": {
-    "home": -0.0049,
-    "away": -0.1173
+    "home": -0.0415,
+    "away": -0.1696
   },
   "Kruger United": {
-    "home": -0.0623,
-    "away": -0.1386
+    "home": -0.0786,
+    "away": -0.1618
   },
   "The Bees": {
     "home": 0.0299,
@@ -2332,8 +2332,8 @@
     "away": 0.02
   },
   "Milford": {
-    "home": 0.287,
-    "away": 0.1224
+    "home": 0.3108,
+    "away": 0.1564
   },
   "Highbury": {
     "home": -0.0221,
@@ -2380,59 +2380,59 @@
     "away": 0.0251
   },
   "Lommel": {
-    "home": 0.0736,
-    "away": 0.0769
+    "home": 0.0495,
+    "away": 0.0502
   },
   "Cottbus": {
-    "home": -0.2035,
-    "away": -0.2154
+    "home": -0.1723,
+    "away": -0.1936
   },
   "Beveren": {
-    "home": 0.0741,
-    "away": -0.0612
+    "home": 0.0609,
+    "away": -0.0704
   },
   "Acad\u00e9mico de Viseu": {
     "home": 0.0587,
     "away": 0.101
   },
   "York": {
-    "home": 0.0148,
-    "away": -0.1306
+    "home": 0.0253,
+    "away": -0.1513
   },
   "Celta B": {
-    "home": -0.174,
-    "away": -0.1918
+    "home": -0.1621,
+    "away": -0.1748
   },
   "Arezzo": {
-    "home": -0.234,
-    "away": -0.2567
+    "home": -0.2097,
+    "away": -0.222
   },
   "Hamarkameratene": {
-    "home": -0.0212,
-    "away": -0.0299
+    "home": -0.0204,
+    "away": -0.0287
   },
   "Sporting de Gij\u00f3n": {
-    "home": -0.0082,
-    "away": -0.0057
+    "home": 0.0509,
+    "away": 0.0356
   },
   "Lausanne-Sport": {
-    "home": -0.0285,
-    "away": -0.0507
+    "home": -0.0171,
+    "away": -0.0422
   },
   "Celta Fortuna": {
-    "home": 0.0082,
-    "away": 0.0118
+    "home": 0.0078,
+    "away": 0.0112
   },
   "Bod\u00f8/Glimt": {
-    "home": 0.0295,
-    "away": 0.0206
+    "home": 0.0303,
+    "away": 0.0212
   },
   "Sint-Truiden": {
-    "home": 0.0175,
-    "away": 0.025
+    "home": 0.0851,
+    "away": 0.072
   },
   "Union Saint-Gilloise": {
-    "home": 0.0523,
-    "away": 0.0747
+    "home": 0.05,
+    "away": 0.0729
   }
 }
