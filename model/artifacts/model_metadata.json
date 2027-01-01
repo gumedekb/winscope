@@ -1,8 +1,8 @@
 {
   "model_version": "3.2-club-odds",
-  "trained_at": "2026-12-03 19:27 UTC",
-  "data_range": "2016-03-04 -> 2026-12-02",
-  "n_matches": 77473,
+  "trained_at": "2027-01-01 11:45 UTC",
+  "data_range": "2016-03-04 -> 2026-12-30",
+  "n_matches": 78162,
   "warmup_seasons": [
     "2016/17",
     "2017/18"
@@ -12,10 +12,10 @@
     "2026/27"
   ],
   "test_metrics": {
-    "accuracy": 0.5117,
-    "log_loss": 1.0015,
-    "brier": 0.1995,
-    "n": 10910
+    "accuracy": 0.5098,
+    "log_loss": 1.002,
+    "brier": 0.1996,
+    "n": 11599
   },
   "best_iteration": 241,
   "n_seeds": 5,
@@ -154,24 +154,9 @@
     "odds_p_away"
   ],
   "gate": {
-    "accuracy": 0.5272,
-    "basis": "5,220 held-out rows from the 11 leagues both models cover",
-    "deployed_accuracy": 0.5243,
-    "added_leagues": [
-      "2. Bundesliga",
-      "Danish Superliga",
-      "Eliteserien",
-      "Jupiler Pro League",
-      "League Two",
-      "League of Ireland",
-      "Ligue 2",
-      "MLS",
-      "Segunda Division",
-      "Serie B",
-      "Swiss Super League"
-    ]
-  },
-  "stores_refreshed_at": "2026-12-28 11:25 UTC",
-  "stores_data_range": "2016-03-04 -> 2026-12-27",
-  "stores_n_matches": 78095
+    "accuracy": 0.5098,
+    "basis": "all held-out rows",
+    "deployed_accuracy": 0.5117,
+    "added_leagues": []
+  }
 }

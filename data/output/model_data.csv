@@ -76930,6 +76930,7 @@ date,season,league,country,home_team,away_team,home_score,away_score,outcome,odd
 2026-11-07,2026/27,La Liga,Spain,Osasuna,Athletic Club,1,1,2,3.6,3.5,2.05,17,16,5,4,6,4,19,10,3,1,0,0,0,0,football-data.co.uk
 2026-11-07,2026/27,La Liga,Spain,Valencia,Real Madrid,0,3,3,8.5,6.25,1.29,4,19,2,11,2,5,26,6,4,3,1,0,0,2,football-data.co.uk
 2026-11-07,2026/27,League of Ireland,Ireland,UC Dublin,Drogheda,2,1,1,4.11,3.81,1.85,,,,,,,,,,,,,,,football-data.co.uk
+2026-11-07,2026/27,League of Ireland,Ireland,UCD,Drogheda,1,2,3,,,,,,,,,,,,,,,,,,TheSportsDB
 2026-11-07,2026/27,Liga Portugal,Portugal,Alverca,Casa Pia,1,1,2,1.71,3.8,4.33,15,11,5,4,9,2,16,13,1,1,0,0,0,1,football-data.co.uk
 2026-11-07,2026/27,Liga Portugal,Portugal,Sporting CP,Moreirense,1,0,1,1.15,7.5,13.0,19,9,5,2,8,4,10,8,3,1,0,0,0,0,football-data.co.uk
 2026-11-07,2026/27,Ligue 1,France,Auxerre,Paris Saint Germain,0,1,3,4.33,4.0,1.75,7,10,2,3,1,5,24,14,3,1,0,0,0,0,football-data.co.uk
@@ -77650,6 +77651,7 @@ date,season,league,country,home_team,away_team,home_score,away_score,outcome,odd
 2026-12-06,2026/27,Swiss Super League,Switzerland,Lausanne-Sport,Sion,2,2,2,,,,,,,,,,,,,,,,,,TheSportsDB
 2026-12-06,2026/27,Swiss Super League,Switzerland,St. Gallen,Grasshoppers,3,1,1,1.37,5.0,6.25,,,,,,,,,,,,,,,football-data.co.uk
 2026-12-07,2026/27,Danish Superliga,Denmark,Viborg,Sonderjyske,2,0,1,1.35,5.0,6.5,,,,,,,,,,,,,,,football-data.co.uk
+2026-12-07,2026/27,Danish Superliga,Denmark,Viborg,Sønderjyske,2,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
 2026-12-07,2026/27,La Liga,Spain,Sevilla,Malaga,6,1,1,1.42,4.5,7.5,17,9,9,1,5,4,18,11,2,3,0,0,2,1,football-data.co.uk
 2026-12-07,2026/27,Liga Portugal,Portugal,Alverca,Moreirense,4,2,1,1.9,3.3,4.0,12,12,6,4,0,4,15,20,3,3,0,0,2,0,football-data.co.uk
 2026-12-07,2026/27,Ligue 2,France,Rodez,Reims,0,1,3,2.88,3.4,2.15,11,19,4,7,6,6,18,8,2,1,0,0,0,1,football-data.co.uk
@@ -78022,75 +78024,140 @@ date,season,league,country,home_team,away_team,home_score,away_score,outcome,odd
 2026-12-22,2026/27,League One,England,Mansfield Town,Leyton Orient,1,1,2,2.0,3.5,3.4,14,15,5,5,7,8,14,10,1,1,0,0,1,0,football-data.co.uk
 2026-12-22,2026/27,Liga Portugal,Portugal,Braga,Académico de Viseu,3,2,1,1.45,4.5,6.5,23,7,8,3,10,5,10,8,1,1,0,0,1,0,football-data.co.uk
 2026-12-22,2026/27,Liga Portugal,Portugal,Sporting CP,Estoril,3,1,1,1.15,7.0,13.0,19,9,7,4,6,5,14,4,2,5,0,0,0,1,football-data.co.uk
-2026-12-26,2026/27,Championship,England,Blackburn Rovers,Birmingham City,0,2,3,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Bolton Wanderers,Burnley,2,1,1,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Cardiff City,Millwall,0,1,3,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Charlton Athletic,Southampton,2,1,1,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Lincoln City,West Bromwich Albion,0,0,2,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Portsmouth,Watford,4,4,2,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Preston North End,Derby County,1,1,2,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Queens Park Rangers,Bristol City,1,1,2,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Sheffield United,Middlesbrough,1,0,1,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Stoke City,Wrexham,1,2,3,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,West Ham United,Norwich City,1,1,2,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Championship,England,Wolverhampton Wanderers,Swansea City,2,2,2,,,,,,,,,,,,,,,,,,football-data.org
+2026-12-26,2026/27,Championship,England,Blackburn Rovers,Birmingham City,0,2,3,3.6,3.5,2.0,19,13,5,6,8,4,12,10,2,5,1,0,0,1,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Bolton Wanderers,Burnley,2,1,1,2.3,3.6,2.88,22,8,8,2,6,3,4,7,1,3,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Cardiff City,Millwall,0,1,3,2.1,3.7,3.1,16,11,6,6,12,4,5,16,0,2,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Charlton Athletic,Southampton,2,1,1,3.75,3.6,1.91,14,21,7,7,3,7,10,7,4,4,0,0,1,1,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Lincoln City,West Bromwich Albion,0,0,2,4.2,3.3,1.9,11,13,1,3,1,5,18,11,1,6,0,1,0,0,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Portsmouth,Watford,4,4,2,1.91,3.4,4.0,12,15,6,6,4,4,11,14,2,5,0,0,3,1,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Preston North End,Derby County,1,1,2,2.45,3.25,2.88,24,14,3,6,6,2,5,14,0,2,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Queens Park Rangers,Bristol City,1,1,2,1.67,3.8,5.0,14,21,3,7,11,10,12,4,1,1,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Sheffield United,Middlesbrough,1,0,1,3.25,3.4,2.15,7,10,3,0,4,3,11,15,1,1,0,0,1,0,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Stoke City,Wrexham,1,2,3,2.2,3.1,3.5,21,10,6,4,7,1,6,6,1,1,0,0,0,2,football-data.co.uk
+2026-12-26,2026/27,Championship,England,West Ham United,Norwich City,1,1,2,1.73,4.1,4.33,23,12,5,1,8,3,8,12,1,4,0,0,1,1,football-data.co.uk
+2026-12-26,2026/27,Championship,England,Wolverhampton Wanderers,Swansea City,2,2,2,1.55,4.0,6.0,13,12,4,4,4,4,14,15,2,3,0,0,1,0,football-data.co.uk
 2026-12-26,2026/27,Jupiler Pro League,Belgium,Cercle Brugge,Charleroi,2,2,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,Jupiler Pro League,Belgium,Kortrijk,Cercle Brugge,0,1,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,Jupiler Pro League,Belgium,Oud-Heverlee Leuven,Westerlo,0,0,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,Jupiler Pro League,Belgium,RAAL La Louviere,Beveren,0,1,3,,,,,,,,,,,,,,,,,,TheSportsDB
+2026-12-26,2026/27,Jupiler Pro League,Belgium,Club Brugge,Charleroi,2,2,2,1.38,4.75,7.0,12,20,5,5,6,0,10,8,4,2,0,0,1,0,football-data.co.uk
+2026-12-26,2026/27,Jupiler Pro League,Belgium,Kortrijk,Cercle Brugge,0,1,3,2.35,3.7,2.6,5,14,1,5,2,4,11,15,3,3,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,Jupiler Pro League,Belgium,Oud-Heverlee Leuven,Westerlo,0,0,2,1.9,3.8,3.5,17,11,2,2,6,4,12,14,3,1,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,Jupiler Pro League,Belgium,RAAL La Louviere,Beveren,0,1,3,2.75,3.5,2.35,17,10,2,3,5,4,10,7,2,1,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,Jupiler Pro League,Belgium,Standard,St. Gilloise,0,3,3,5.75,4.2,1.5,3,30,0,9,2,13,7,9,1,1,0,0,0,0,football-data.co.uk
 2026-12-26,2026/27,Jupiler Pro League,Belgium,Standard,Union Saint-Gilloise,0,3,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Bradford,Stockport County,0,2,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Burton,Sheffield Wednesday,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Doncaster,Wigan Athletic,2,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Huddersfield Town,Blackpool,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Leicester City,Wimbledon,4,1,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Luton Town,Bromley,5,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,MK Dons,Leyton Orient,3,1,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Mansfield Town,Barnsley,1,3,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Notts County,Cambridge,2,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Oxford United,Plymouth Argyle,0,2,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Peterborough United,Wycombe Wanderers,2,1,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League One,England,Stevenage,Reading,0,3,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Barnet,Colchester,2,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Bristol Rvs,Walsall,1,2,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Cheltenham,Port Vale,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Chesterfield,Northampton,3,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Crawley Town,Gillingham,2,2,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Exeter,Newport County,0,2,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Fleetwood Town,Crewe,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Oldham,York,5,1,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Rotherham United,Rochdale,2,3,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Salford,Grimsby,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Shrewsbury Town,Swindon,0,1,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,League Two,England,Tranmere,Accrington,3,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,Premier League,England,Aston Villa,Leeds United,2,0,1,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Premier League,England,Everton,Sunderland,0,2,3,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Premier League,England,Fulham,Brighton & Hove Albion,0,4,3,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Premier League,England,Hull City,Liverpool,1,1,2,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Premier League,England,Ipswich Town,Brentford,0,0,2,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Premier League,England,Newcastle United,Manchester City,1,2,3,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Premier League,England,Tottenham Hotspur,Bournemouth,1,0,1,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-26,2026/27,Scottish Premiership,Scotland,Celtic,Motherwell,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
+2026-12-26,2026/27,League One,England,Bradford,Stockport County,0,2,3,3.2,3.3,2.2,5,9,2,3,4,4,8,13,1,0,0,0,0,2,football-data.co.uk
+2026-12-26,2026/27,League One,England,Burton,Sheffield Wednesday,1,1,2,3.5,3.5,2.0,9,21,2,3,8,4,8,15,1,3,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,League One,England,Doncaster,Wigan Athletic,2,0,1,2.15,3.3,3.3,10,19,6,2,1,8,7,16,2,3,0,0,1,0,football-data.co.uk
+2026-12-26,2026/27,League One,England,Huddersfield Town,Blackpool,1,1,2,1.33,5.25,7.5,33,3,10,2,15,3,10,18,1,2,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,League One,England,Leicester City,Wimbledon,4,1,1,1.29,5.5,9.0,26,6,11,2,8,3,10,11,2,3,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,League One,England,Luton Town,Bromley,5,0,1,1.25,6.0,9.5,19,9,9,3,5,5,9,18,2,2,0,0,2,0,football-data.co.uk
+2026-12-26,2026/27,League One,England,MK Dons,Leyton Orient,3,1,1,1.8,3.6,4.2,12,14,6,4,3,5,9,10,1,3,0,0,1,1,football-data.co.uk
+2026-12-26,2026/27,League One,England,Mansfield Town,Barnsley,1,3,3,1.95,3.7,3.4,23,11,3,3,8,4,9,11,2,2,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,League One,England,Notts County,Cambridge,2,0,1,1.85,3.4,4.1,10,14,4,3,3,8,12,12,1,2,0,0,1,0,football-data.co.uk
+2026-12-26,2026/27,League One,England,Oxford United,Plymouth Argyle,0,2,3,1.85,3.5,4.0,21,16,3,6,13,3,10,11,1,4,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,League One,England,Peterborough United,Wycombe Wanderers,2,1,1,2.63,3.6,2.4,9,19,6,4,2,4,7,13,1,3,0,0,2,0,football-data.co.uk
+2026-12-26,2026/27,League One,England,Stevenage,Reading,0,3,3,3.4,3.4,2.05,8,14,2,6,4,3,13,12,2,2,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Barnet,Colchester,2,0,1,1.53,4.0,5.75,15,6,4,1,7,2,13,10,0,0,0,0,1,0,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Bristol Rvs,Walsall,1,2,3,2.5,3.4,2.63,12,23,1,6,1,7,17,11,2,2,0,0,0,2,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Cheltenham,Port Vale,1,1,2,4.0,3.5,1.85,9,17,3,9,1,6,7,11,1,2,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Chesterfield,Northampton,3,0,1,1.57,3.9,5.5,12,5,5,0,7,2,12,11,2,2,0,0,3,0,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Crawley Town,Gillingham,2,2,2,3.0,3.3,2.3,10,8,3,3,5,6,19,14,1,2,0,1,2,1,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Exeter,Newport County,0,2,3,2.45,3.1,2.9,5,13,0,6,0,6,17,15,3,4,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Fleetwood Town,Crewe,1,1,2,1.85,3.5,4.0,10,13,2,4,3,2,11,11,2,2,1,0,1,0,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Oldham,York,5,1,1,2.75,3.5,2.38,18,10,9,4,9,8,12,9,1,3,0,0,3,1,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Rotherham United,Rochdale,2,3,3,1.91,3.6,3.7,15,9,5,4,6,3,19,5,4,2,0,0,1,1,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Salford,Grimsby,1,1,2,2.25,3.5,2.9,20,14,4,3,7,6,7,12,3,2,1,0,1,1,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Shrewsbury Town,Swindon,0,1,3,1.95,3.5,3.6,19,8,5,3,9,0,3,13,0,1,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,League Two,England,Tranmere,Accrington,3,0,1,2.0,3.4,3.5,13,17,8,4,7,5,16,10,1,2,0,0,3,0,football-data.co.uk
+2026-12-26,2026/27,Premier League,England,Aston Villa,Leeds United,2,0,1,2.15,3.5,3.25,19,9,6,4,5,5,9,13,3,2,0,0,2,0,football-data.co.uk
+2026-12-26,2026/27,Premier League,England,Everton,Sunderland,0,2,3,1.85,3.5,4.33,18,11,2,5,11,4,10,8,3,2,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,Premier League,England,Fulham,Brighton & Hove Albion,0,4,3,3.9,3.7,1.91,4,21,3,8,4,11,7,18,3,3,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,Premier League,England,Hull City,Liverpool,1,1,2,5.5,4.5,1.57,11,21,3,7,2,8,8,10,3,1,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,Premier League,England,Ipswich Town,Brentford,0,0,2,4.75,4.1,1.65,11,13,1,1,2,3,10,14,1,0,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,Premier League,England,Newcastle United,Manchester City,1,2,3,3.9,3.9,1.85,12,12,5,6,6,4,14,15,0,1,0,0,1,2,football-data.co.uk
+2026-12-26,2026/27,Premier League,England,Tottenham Hotspur,Bournemouth,1,0,1,2.25,3.6,3.0,14,11,4,3,5,4,18,12,2,2,0,0,1,0,football-data.co.uk
+2026-12-26,2026/27,Scottish Premiership,Scotland,Celtic,Motherwell,1,1,2,1.2,7.0,11.0,22,9,7,2,7,4,10,5,1,1,0,0,0,0,football-data.co.uk
+2026-12-26,2026/27,Scottish Premiership,Scotland,Dundee,St Mirren,3,2,1,2.55,3.5,2.6,10,11,3,2,4,5,8,17,0,6,0,0,1,1,football-data.co.uk
 2026-12-26,2026/27,Scottish Premiership,Scotland,Dundee United,St Mirren,3,2,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,Scottish Premiership,Scotland,Falkirk,Dundee United,0,1,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,Scottish Premiership,Scotland,Kilmarnock,Rangers,1,4,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,Scottish Premiership,Scotland,St Johnstone,Aberdeen,2,3,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-26,2026/27,Serie B,Italy,Avellino,Juve Stabia,6,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
+2026-12-26,2026/27,Scottish Premiership,Scotland,Falkirk,Dundee United,0,1,3,2.6,3.6,2.5,18,15,3,3,4,9,9,15,3,3,0,0,0,1,football-data.co.uk
+2026-12-26,2026/27,Scottish Premiership,Scotland,Kilmarnock,Rangers,1,4,3,8.0,5.75,1.3,13,24,3,7,7,13,15,3,2,0,0,0,0,2,football-data.co.uk
+2026-12-26,2026/27,Scottish Premiership,Scotland,St Johnstone,Aberdeen,2,3,3,2.35,3.6,2.8,11,14,3,7,6,5,12,11,2,0,0,0,2,1,football-data.co.uk
+2026-12-26,2026/27,Serie B,Italy,Avellino,Juve Stabia,6,0,1,1.81,3.5,4.1,17,18,10,4,3,5,14,11,1,2,0,0,3,0,football-data.co.uk
+2026-12-27,2026/27,Jupiler Pro League,Belgium,Anderlecht,St Truiden,2,2,2,1.9,3.8,3.5,16,20,7,7,5,4,8,13,1,1,0,0,2,1,football-data.co.uk
 2026-12-27,2026/27,Jupiler Pro League,Belgium,Anderlecht,Sint-Truiden,2,2,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Jupiler Pro League,Belgium,Genk,Lommel,0,1,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Jupiler Pro League,Belgium,Gent,Antwerp,3,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Jupiler Pro League,Belgium,Mechelen,Waregem,2,1,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Liga Portugal,Portugal,Santa Clara,Estrela,4,0,1,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-27,2026/27,Premier League,England,Coventry City,Chelsea,1,3,3,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-27,2026/27,Premier League,England,Crystal Palace,Arsenal,1,1,2,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-27,2026/27,Premier League,England,Manchester United,Nottingham Forest,2,0,1,,,,,,,,,,,,,,,,,,football-data.org
-2026-12-27,2026/27,Scottish Premiership,Scotland,Heart of Midlothian,Hibernian,1,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Arezzo,Vicenza,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Catanzaro,Empoli,0,0,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Cesena,Pisa,2,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Cremonese,Ascoli,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Mantova,Padova,1,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Modena,Palermo,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Sampdoria,Hellas Verona,2,3,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Sudtirol,Carrarese,0,3,3,,,,,,,,,,,,,,,,,,TheSportsDB
-2026-12-27,2026/27,Serie B,Italy,Virtus Entella,Benevento,1,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
+2026-12-27,2026/27,Jupiler Pro League,Belgium,Genk,Lommel,0,1,3,1.38,4.75,7.0,22,6,5,3,10,1,16,11,3,2,0,0,0,0,football-data.co.uk
+2026-12-27,2026/27,Jupiler Pro League,Belgium,Gent,Antwerp,3,0,1,1.67,3.8,4.75,22,9,9,1,6,0,9,10,1,0,0,1,1,0,football-data.co.uk
+2026-12-27,2026/27,Jupiler Pro League,Belgium,Mechelen,Waregem,2,1,1,2.8,3.5,2.3,17,12,6,4,5,5,5,16,0,3,0,0,0,0,football-data.co.uk
+2026-12-27,2026/27,Liga Portugal,Portugal,Santa Clara,Estrela,4,0,1,1.9,3.4,3.9,13,6,7,0,6,2,15,10,3,2,0,0,1,0,football-data.co.uk
+2026-12-27,2026/27,Premier League,England,Coventry City,Chelsea,1,3,3,4.5,4.5,1.65,11,13,4,4,5,1,15,11,2,3,0,0,0,1,football-data.co.uk
+2026-12-27,2026/27,Premier League,England,Crystal Palace,Arsenal,1,1,2,7.0,4.75,1.44,6,9,1,7,1,9,14,13,2,3,0,0,0,0,football-data.co.uk
+2026-12-27,2026/27,Premier League,England,Manchester United,Nottingham Forest,2,0,1,1.95,3.8,3.6,16,13,3,4,7,2,9,14,2,2,0,0,0,0,football-data.co.uk
+2026-12-27,2026/27,Scottish Premiership,Scotland,Heart of Midlothian,Hibernian,1,0,1,1.57,4.2,5.25,17,10,6,2,5,6,19,14,4,4,0,0,0,0,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Arezzo,Vicenza,1,1,2,2.2,3.1,3.4,16,18,6,5,5,5,14,17,1,3,0,0,1,1,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Catanzaro,Empoli,0,0,2,1.76,3.6,4.5,25,17,4,4,7,8,13,17,2,4,1,0,0,0,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Cesena,Pisa,2,0,1,3.4,3.3,2.1,11,16,7,4,4,4,16,7,1,1,0,0,1,0,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Cremonese,Ascoli,1,1,2,2.05,3.4,3.4,18,11,2,2,10,5,8,10,2,3,0,0,0,0,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Mantova,Padova,1,0,1,1.46,4.1,6.5,13,7,4,2,7,4,16,16,2,2,1,0,0,0,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Modena,Palermo,1,1,2,2.15,3.3,3.25,19,10,5,2,3,1,11,17,2,1,0,0,0,1,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Sampdoria,Hellas Verona,2,3,3,2.8,3.1,2.45,17,20,5,8,6,8,8,14,1,0,0,0,1,0,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Sudtirol,Carrarese,0,3,3,2.7,3.1,2.6,15,17,1,5,1,4,8,25,3,2,1,0,0,2,football-data.co.uk
+2026-12-27,2026/27,Serie B,Italy,Virtus Entella,Benevento,1,0,1,3.6,3.1,2.1,10,11,3,3,4,5,13,10,2,3,0,0,1,0,football-data.co.uk
+2026-12-28,2026/27,Liga Portugal,Portugal,FC Porto,Nacional,3,1,1,1.08,11.0,19.0,13,7,4,2,8,2,8,7,0,1,0,0,2,1,football-data.co.uk
+2026-12-28,2026/27,Liga Portugal,Portugal,Gil Vicente,Arouca,1,1,2,2.0,3.4,3.6,14,16,3,5,8,4,13,15,1,3,0,0,1,1,football-data.co.uk
+2026-12-28,2026/27,Liga Portugal,Portugal,Maritimo,Braga,0,2,3,5.0,3.8,1.61,17,18,4,5,4,3,13,12,4,1,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Birmingham City,Cardiff City,3,4,3,1.85,4.1,3.6,18,14,6,6,6,2,10,10,2,1,0,1,1,2,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Bristol City,Stoke City,0,3,3,3.1,3.3,2.3,12,13,0,7,6,4,5,16,1,5,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Burnley,Lincoln City,1,0,1,2.15,3.4,3.25,13,16,3,4,4,3,14,12,4,0,1,0,0,0,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Derby County,Sheffield United,2,2,2,3.2,3.4,2.2,13,15,4,4,3,5,8,7,0,2,0,0,2,0,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Middlesbrough,Bolton Wanderers,3,2,1,1.4,4.75,6.5,21,14,8,4,5,6,5,10,2,1,0,0,1,1,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Millwall,Portsmouth,4,2,1,1.85,3.5,4.2,14,13,8,4,4,9,11,10,1,2,0,0,1,1,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Norwich City,Charlton Athletic,1,0,1,1.55,4.2,5.5,22,8,3,3,8,6,8,9,3,4,0,0,1,0,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Southampton,West Ham United,0,3,3,2.55,3.75,2.55,6,15,1,8,3,1,12,16,1,4,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Swansea City,Queens Park Rangers,2,2,2,2.0,3.7,3.4,19,10,6,4,8,3,18,8,1,2,0,0,1,1,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Watford,Wolverhampton Wanderers,0,0,2,4.75,3.9,1.67,12,15,4,3,4,8,11,9,3,5,0,1,0,0,football-data.co.uk
+2026-12-29,2026/27,Championship,England,West Bromwich Albion,Preston North End,0,6,3,1.42,4.75,7.0,14,15,2,9,8,7,5,10,1,3,0,0,0,4,football-data.co.uk
+2026-12-29,2026/27,Championship,England,Wrexham,Blackburn Rovers,0,1,3,1.8,3.5,4.5,15,5,4,1,7,2,15,8,2,2,1,0,0,0,football-data.co.uk
+2026-12-29,2026/27,League One,England,Barnsley,Burton,4,1,1,1.62,4.0,4.75,16,5,7,2,2,2,16,8,4,2,0,0,1,0,football-data.co.uk
+2026-12-29,2026/27,League One,England,Blackpool,Bradford,0,3,3,3.5,3.6,1.95,4,22,1,8,3,13,7,12,2,1,1,0,0,2,football-data.co.uk
+2026-12-29,2026/27,League One,England,Bromley,Oxford United,2,1,1,4.75,3.9,1.67,17,12,5,5,5,7,18,17,3,0,0,1,0,1,football-data.co.uk
+2026-12-29,2026/27,League One,England,Cambridge,Doncaster,1,0,1,2.05,3.5,3.4,13,12,6,5,6,2,12,12,1,1,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,League One,England,Leyton Orient,Leicester City,1,1,2,4.1,3.9,1.73,16,8,5,5,8,2,7,13,3,2,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,League One,England,Plymouth Argyle,MK Dons,1,2,3,2.4,3.5,2.7,15,16,4,7,9,5,6,10,0,0,0,0,0,2,football-data.co.uk
+2026-12-29,2026/27,League One,England,Reading,Peterborough United,1,2,3,1.53,4.1,5.5,25,14,7,7,5,5,9,8,2,2,0,0,1,0,football-data.co.uk
+2026-12-29,2026/27,League One,England,Sheffield Wednesday,Mansfield Town,5,0,1,2.3,3.5,2.8,21,15,9,7,4,6,8,9,2,3,0,0,1,0,football-data.co.uk
+2026-12-29,2026/27,League One,England,Stockport County,Huddersfield Town,1,1,2,2.05,3.3,3.5,6,14,2,4,3,5,14,9,2,2,2,0,1,0,football-data.co.uk
+2026-12-29,2026/27,League One,England,Wigan Athletic,Notts County,1,1,2,3.0,3.3,2.3,13,12,2,3,4,6,15,17,4,4,0,0,0,1,football-data.co.uk
+2026-12-29,2026/27,League One,England,Wimbledon,Luton Town,1,3,3,6.5,4.33,1.44,8,15,2,9,3,4,14,7,1,1,0,0,0,2,football-data.co.uk
+2026-12-29,2026/27,League One,England,Wycombe Wanderers,Stevenage,4,0,1,1.8,3.6,4.1,18,2,6,1,7,3,13,7,2,2,0,1,1,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Accrington,Rotherham United,3,3,2,2.0,3.3,3.6,13,13,6,6,4,5,10,13,1,2,0,0,2,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Colchester,Crawley Town,3,0,1,1.91,3.5,3.7,10,13,5,2,0,3,10,14,1,2,0,1,1,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Crewe,Tranmere,1,0,1,2.63,3.5,2.4,13,15,2,3,4,7,19,9,1,0,0,0,1,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Gillingham,Barnet,3,1,1,3.5,3.6,1.95,15,7,9,2,3,4,14,7,0,1,0,0,2,1,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Grimsby,Oldham,2,1,1,1.75,4.0,4.1,17,9,5,5,4,4,10,17,2,3,0,1,2,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Newport County,Shrewsbury Town,0,0,2,1.9,3.5,3.9,8,17,1,3,3,9,15,19,1,3,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Northampton,Cheltenham,1,0,1,1.95,3.3,3.8,15,5,5,2,6,6,7,15,1,5,0,1,0,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Port Vale,Bristol Rvs,1,0,1,1.75,3.5,4.33,9,5,2,1,5,6,7,12,1,0,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Rochdale,Salford,0,0,2,3.5,4.0,1.85,6,17,1,4,4,3,9,12,0,1,1,0,0,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Swindon,Exeter,0,1,3,2.6,3.3,2.6,10,13,0,3,5,7,7,5,1,2,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,League Two,England,Walsall,Chesterfield,2,1,1,2.6,3.6,2.5,5,20,2,4,3,10,11,18,3,5,0,1,0,1,football-data.co.uk
+2026-12-29,2026/27,League Two,England,York,Fleetwood Town,2,2,2,2.05,3.7,3.2,10,10,2,5,7,9,7,14,1,0,0,0,1,0,football-data.co.uk
+2026-12-29,2026/27,Liga Portugal,Portugal,Benfica,Sporting CP,3,1,1,1.66,4.0,4.75,18,13,7,4,5,4,14,24,3,5,0,0,2,1,football-data.co.uk
+2026-12-29,2026/27,Liga Portugal,Portugal,Casa Pia,Famalicao,2,2,2,2.75,3.3,2.45,21,8,4,3,14,0,13,9,0,2,0,0,1,1,football-data.co.uk
+2026-12-29,2026/27,Premier League,England,Everton,Manchester City,0,0,2,5.0,4.33,1.57,11,9,3,1,4,4,11,9,0,2,0,0,0,0,football-data.co.uk
+2026-12-29,2026/27,Premier League,England,Hull City,Leeds United,0,5,3,4.75,3.6,1.8,2,15,2,6,2,7,13,4,3,0,0,0,0,3,football-data.co.uk
+2026-12-29,2026/27,Premier League,England,Tottenham Hotspur,Brighton & Hove Albion,1,1,2,3.2,3.4,2.25,11,15,3,5,3,4,8,17,4,4,0,0,1,1,football-data.co.uk
+2026-12-30,2026/27,Liga Portugal,Portugal,Estoril,Alverca,1,1,2,2.5,3.3,2.65,13,12,4,4,5,5,7,16,1,1,0,0,1,0,football-data.co.uk
+2026-12-30,2026/27,Liga Portugal,Portugal,Estoril Praia,Alverca,1,1,2,,,,,,,,,,,,,,,,,,TheSportsDB
+2026-12-30,2026/27,Liga Portugal,Portugal,GD Estoril Praia,Alverca,1,1,2,,,,,,,,,,,,,,,,,,football-data.org
+2026-12-30,2026/27,Premier League,England,Aston Villa,Liverpool,2,5,3,2.55,3.8,2.5,18,22,7,10,9,5,9,12,2,2,1,0,2,1,football-data.co.uk
+2026-12-30,2026/27,Premier League,England,Coventry City,Brentford,1,3,3,4.2,4.1,1.75,14,17,5,8,2,9,11,9,3,1,1,0,1,2,football-data.co.uk
+2026-12-30,2026/27,Premier League,England,Crystal Palace,Bournemouth,0,2,3,3.6,3.75,2.0,8,20,1,6,3,7,14,11,4,2,0,0,0,0,football-data.co.uk
+2026-12-30,2026/27,Premier League,England,Fulham,Arsenal,1,2,3,6.5,4.33,1.5,8,15,1,8,1,5,10,11,1,1,0,0,1,2,football-data.co.uk
+2026-12-30,2026/27,Premier League,England,Ipswich Town,Chelsea,0,4,3,5.25,4.33,1.6,4,22,1,13,1,8,10,8,2,2,0,0,0,1,football-data.co.uk
+2026-12-30,2026/27,Premier League,England,Manchester United,Sunderland,2,0,1,1.57,4.33,5.5,9,6,4,0,1,5,16,14,5,2,0,0,1,0,football-data.co.uk
+2026-12-30,2026/27,Premier League,England,Newcastle United,Nottingham Forest,2,2,2,2.1,3.5,3.4,12,22,7,10,10,9,9,8,2,2,1,0,2,0,football-data.co.uk
+2026-12-30,2026/27,Scottish Premiership,Scotland,Aberdeen,Motherwell,1,1,2,2.15,3.7,3.0,14,12,4,2,7,4,11,9,1,1,0,1,1,1,football-data.co.uk
+2026-12-30,2026/27,Scottish Premiership,Scotland,Dundee United,Celtic,1,2,3,5.25,4.75,1.5,12,24,7,7,5,7,7,8,1,2,0,0,1,1,football-data.co.uk
+2026-12-30,2026/27,Scottish Premiership,Scotland,Hibernian,St Mirren,1,0,1,1.7,4.0,4.5,7,22,1,7,3,9,11,13,0,2,0,0,1,0,football-data.co.uk
+2026-12-30,2026/27,Scottish Premiership,Scotland,Kilmarnock,Falkirk,2,1,1,2.1,3.75,3.1,10,10,5,4,4,4,7,8,4,1,0,0,2,0,football-data.co.uk
+2026-12-30,2026/27,Scottish Premiership,Scotland,Rangers,Dundee,3,0,1,1.14,7.5,17.0,23,1,5,0,13,1,9,10,2,2,0,1,2,0,football-data.co.uk
+2026-12-30,2026/27,Scottish Premiership,Scotland,Rangers,Dundee United,3,0,1,,,,,,,,,,,,,,,,,,TheSportsDB
+2026-12-30,2026/27,Scottish Premiership,Scotland,St Johnstone,Heart of Midlothian,0,0,2,4.75,4.33,1.57,10,14,5,5,2,7,8,15,2,1,0,0,0,0,football-data.co.uk
